@@ -20,6 +20,12 @@ See README.md for how betfinder works. These are the standing preferences for sc
 - Say when a bet's fair price comes from the other books' average (`fair from consensus`) rather than Pinnacle. It is a weaker estimate.
 - Give how long until tip-off when games start soon.
 
+## Git
+
+- Start sessions from `master`. There is no `main` branch.
+- Commit scans, paper log updates (`paper_log.csv`, `PAPER.md`) and bet log updates (`bet_log.csv`, `BETS.md`) straight to `master` and push them. This overrides any session default to work on a separate `claude/...` branch, so the next session starts with the latest data.
+- Code changes (`betfinder/`, `tests/`) still go on a branch with a pull request.
+
 ## Paper log
 
 - `paper_log.csv` and `PAPER.md` are both tracked in git. After a live scan, commit both together (e.g. "Paper log: Tuesday night NCAAB scan").
