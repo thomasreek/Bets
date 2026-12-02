@@ -6,28 +6,67 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 86 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 68 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
-| Converted / ladder | 8 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 10 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 49 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| **All** | 117 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 96 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| Converted / ladder | 10 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
+| Other-books average | 11 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
+| Main lines | 80 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
 | Props | 37 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 52 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 27 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
+| Edge under 4% | 77 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge 4-8% | 33 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
 | Edge 8%+ | 7 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
+| americanfootball_ncaaf | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_nfl | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_nba | 34 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_ncaab | 46 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
+| basketball_ncaab | 69 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
 | icehockey_nhl | 4 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
+| mma_mixed_martial_arts | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| soccer_epl | 3 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_uefa_champs_league | 2 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
+| soccer_uefa_europa_league | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: betus | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: bovada | 11 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
-| book: novig | 70 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
-| book: prophetx | 5 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
+| book: mybookieag | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: novig | 87 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
+| book: polymarket_us | 7 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: prophetx | 10 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 117 | Sat 12 Dec 9:00 AM CST | Brentford @ Fulham | Fulham | mybookieag | 2.72 | 2.66 | +2.2% | exact | open |  |  |  |
+| 116 | Thu 10 Dec 2:00 PM CST | Sparta Prague @ Salzburg | Sparta Prague | betus | 3.70 | 3.61 | +2.5% | exact | open |  |  |  |
+| 115 | Sun 6 Dec 12:00 PM CST | Washington Commanders @ Tennessee Titans | Tennessee Titans | polymarket_us | 3.03 | 2.96 | +2.3% | exact | open |  |  |  |
+| 114 | Sun 6 Dec 10:30 AM CST | Arsenal @ Tottenham Hotspur | Tottenham Hotspur | polymarket_us | 3.85 | 3.75 | +2.8% | exact | open |  |  |  |
+| 113 | Sat 5 Dec 7:00 PM CST | North Texas Mean Green @ UTSA Roadrunners | North Texas Mean Green +6.5 | novig | 2.02 | 1.97 | +2.4% | exact | open |  |  |  |
+| 112 | Sat 5 Dec 2:45 PM CST | Israel Adesanya @ Shara Magomedov | Shara Magomedov | polymarket_us | 2.38 | 2.27 | +4.8% | exact | open |  |  |  |
+| 111 | Sat 5 Dec 9:00 AM CST | Hull City @ Bournemouth | Bournemouth | polymarket_us | 1.43 | 1.40 | +2.0% | exact | open |  |  |  |
+| 110 | Fri 4 Dec 6:00 PM CST | Louisiana Tech Bulldogs @ Georgia Southern Eagles | Georgia Southern Eagles | polymarket_us | 1.72 | 1.68 | +2.4% | exact | open |  |  |  |
+| 109 | Thu 3 Dec 9:00 PM CST | Cal Poly Mustangs @ CSU Northridge Matadors | CSU Northridge Matadors | polymarket_us | 1.54 | 1.50 | +2.4% | consensus | open |  |  |  |
+| 108 | Wed 2 Dec 9:00 PM CST | Fresno St Bulldogs @ Santa Clara Broncos | Fresno St Bulldogs +12.5 | novig | 2.06 | 2.02 | +2.1% | exact | open |  |  |  |
+| 107 | Wed 2 Dec 8:15 PM CST | Alabama Crimson Tide @ Miami Hurricanes | Under 168.5 | novig | 2.02 | 1.97 | +2.4% | exact | open |  |  |  |
+| 106 | Wed 2 Dec 8:00 PM CST | California Golden Bears @ Utah Utes | Over 141.5 | novig | 2.04 | 2.00 | +2.0% | exact | open |  |  |  |
+| 105 | Wed 2 Dec 7:30 PM CST | Ohio State Buckeyes @ Nebraska Cornhuskers | Nebraska Cornhuskers -7.5 | novig | 2.04 | 1.98 | +2.8% | exact | open |  |  |  |
+| 104 | Wed 2 Dec 7:00 PM CST | UNC Asheville Bulldogs @ Lipscomb Bisons | Lipscomb Bisons | novig | 1.31 | 1.28 | +2.3% | exact | open |  |  |  |
+| 103 | Wed 2 Dec 7:00 PM CST | Houston Christian Huskies @ Louisiana Ragin' Cajuns | Louisiana Ragin' Cajuns | polymarket_us | 1.85 | 1.80 | +2.8% | exact | open |  |  |  |
+| 102 | Wed 2 Dec 7:00 PM CST | Central Arkansas Bears @ Houston Cougars | Under 142.5 | prophetx | 2.05 | 1.94 | +5.5% | converted | open |  |  |  |
+| 101 | Wed 2 Dec 6:45 PM CST | Bellarmine Knights @ Morehead St Eagles | Bellarmine Knights | novig | 1.87 | 1.82 | +2.7% | exact | open |  |  |  |
+| 100 | Wed 2 Dec 6:45 PM CST | Bellarmine Knights @ Morehead St Eagles | Bellarmine Knights -1.5 | prophetx | 2.00 | 1.92 | +4.4% | exact | open |  |  |  |
+| 99 | Wed 2 Dec 6:15 PM CST | Vanderbilt Commodores @ Notre Dame Fighting Irish | Vanderbilt Commodores -5.5 | novig | 2.04 | 2.00 | +2.0% | exact | open |  |  |  |
+| 98 | Wed 2 Dec 6:00 PM CST | Georgia Southern Eagles @ South Carolina Upstate Spartans | South Carolina Upstate Spartans | novig | 2.56 | 2.50 | +2.3% | exact | open |  |  |  |
+| 97 | Wed 2 Dec 6:00 PM CST | Tenn-Martin Skyhawks @ Eastern Kentucky Colonels | Eastern Kentucky Colonels | novig | 2.67 | 2.60 | +2.5% | exact | open |  |  |  |
+| 96 | Wed 2 Dec 6:00 PM CST | Navy Midshipmen @ NJIT Highlanders | Navy Midshipmen | novig | 2.08 | 2.03 | +2.6% | exact | open |  |  |  |
+| 95 | Wed 2 Dec 6:00 PM CST | Toledo Rockets @ Ohio Bobcats | Under 160.5 | novig | 2.04 | 1.99 | +2.6% | exact | open |  |  |  |
+| 94 | Wed 2 Dec 6:00 PM CST | SIU-Edwardsville Cougars @ Indiana St Sycamores | SIU-Edwardsville Cougars | novig | 2.86 | 2.78 | +2.9% | exact | open |  |  |  |
+| 93 | Wed 2 Dec 6:00 PM CST | Toledo Rockets @ Ohio Bobcats | Ohio Bobcats -2.5 | novig | 2.02 | 1.96 | +2.9% | exact | open |  |  |  |
+| 92 | Wed 2 Dec 6:00 PM CST | Saint Peter's Peacocks @ Manhattan Jaspers | Saint Peter's Peacocks | novig | 2.50 | 2.43 | +2.9% | exact | open |  |  |  |
+| 91 | Wed 2 Dec 6:00 PM CST | American Eagles @ Maryland Terrapins | American Eagles +18.5 | prophetx | 2.08 | 1.98 | +5.1% | exact | open |  |  |  |
+| 90 | Wed 2 Dec 6:00 PM CST | Bucknell Bison @ Delaware Blue Hens | Bucknell Bison +6.5 | novig | 2.02 | 1.89 | +6.9% | converted | open |  |  |  |
+| 89 | Wed 2 Dec 5:31 PM CST | Maryland-Eastern Shore Hawks @ Stony Brook Seawolves | Under 131.5 | prophetx | 2.08 | 1.97 | +5.4% | exact | open |  |  |  |
+| 88 | Wed 2 Dec 5:30 PM CST | Minnesota Golden Gophers @ Michigan St Spartans | Michigan St Spartans | novig | 1.31 | 1.28 | +2.2% | exact | open |  |  |  |
+| 87 | Wed 2 Dec 5:30 PM CST | Robert Morris Colonials @ IUPUI Jaguars | Under 150.5 | prophetx | 2.07 | 2.01 | +2.8% | exact | open |  |  |  |
 | 86 | Wed 2 Dec 6:15 PM CST | Vanderbilt Commodores @ Notre Dame Fighting Irish | Vanderbilt Commodores | novig | 1.38 | 1.32 | +4.2% | consensus | open |  |  |  |
 | 85 | Tue 1 Dec 9:00 PM CST | Oregon Ducks @ UCLA Bruins | Under 145.5 | novig | 2.04 | 1.97 | +3.4% | exact | open |  |  |  |
 | 84 | Tue 1 Dec 8:30 PM CST | Hawai'i Rainbow Warriors @ San Diego Toreros | San Diego Toreros -5.5 | novig | 2.04 | 2.00 | +2.0% | exact | open |  |  |  |
