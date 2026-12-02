@@ -27,10 +27,11 @@ See README.md for how betfinder works. These are the standing preferences for sc
 
 List the bets that clear the bars in one table, soonest tip-off first, with these columns:
 
-| Bet | Book | Price now | Price as % | Fair chance | Edge | Take it down to | Stake to win $8 | Tip (CST) |
-|---|---|---|---|---|---|---|---|---|
-| UMES/Stony Brook **Under 131.5** | ProphetX | +110 | 47.6% | 50.7% | 5.4% | **+109 (47.8%)** | $7.42 | 5:31 PM |
+| Game | Bet | Book | Price now | Price as % | Fair chance | Edge | Take it down to | Stake to win $8 | Tip (CST) |
+|---|---|---|---|---|---|---|---|---|---|
+| Maryland-Eastern Shore @ Stony Brook | **Under 131.5** | ProphetX | +110 | 47.6% | 50.7% | 5.4% | **+109 (47.8%)** | $7.42 | 5:31 PM |
 
+- **Game:** away @ home, short team names (league too when the report mixes sports).
 - **Price now / Price as %:** the book's displayed price, before fees, in American odds and as its implied chance (1 / decimal odds).
 - **Fair chance:** 1 / fair odds from the scan (Pinnacle de-vigged, converted or consensus).
 - **Edge:** the scan's EV after fees (fair chance × net decimal odds − 1).
