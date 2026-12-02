@@ -6,36 +6,212 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 117 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 96 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
-| Converted / ladder | 10 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 11 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 80 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Props | 37 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 77 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 33 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
-| Edge 8%+ | 7 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| **All** | 293 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 226 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| Converted / ladder | 23 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
+| Other-books average | 44 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
+| Main lines | 152 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Props | 141 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| Edge under 4% | 182 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge 4-8% | 91 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
+| Edge 8%+ | 20 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
 | americanfootball_ncaaf | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | americanfootball_nfl | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_nba | 34 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_ncaab | 69 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
+| basketball_nba | 158 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| basketball_ncaab | 121 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
 | icehockey_nhl | 4 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
 | mma_mixed_martial_arts | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_epl | 3 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_uefa_champs_league | 2 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 | soccer_uefa_europa_league | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: betus | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: bovada | 11 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
+| book: bovada | 33 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
 | book: mybookieag | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: novig | 87 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
-| book: polymarket_us | 7 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: prophetx | 10 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
+| book: novig | 216 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
+| book: polymarket_us | 24 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: prophetx | 18 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 293 | Wed 2 Dec 9:40 PM CST | Minnesota Timberwolves @ Los Angeles Clippers | Darius Garland Over 2.5 | novig | 2.11 | 2.07 | +2.1% | exact | open |  |  |  |
+| 292 | Wed 2 Dec 9:40 PM CST | Minnesota Timberwolves @ Los Angeles Clippers | Jaden McDaniels Over 5.5 | novig | 1.90 | 1.85 | +2.8% | exact | open |  |  |  |
+| 291 | Wed 2 Dec 9:40 PM CST | Minnesota Timberwolves @ Los Angeles Clippers | Jaden McDaniels Over 1.5 | novig | 2.00 | 1.94 | +3.2% | exact | open |  |  |  |
+| 290 | Wed 2 Dec 9:40 PM CST | Minnesota Timberwolves @ Los Angeles Clippers | Darius Garland Over 2.5 | novig | 1.96 | 1.89 | +3.5% | exact | open |  |  |  |
+| 289 | Wed 2 Dec 9:40 PM CST | Minnesota Timberwolves @ Los Angeles Clippers | Rudy Gobert Over 10.5 | novig | 2.06 | 1.99 | +3.6% | exact | open |  |  |  |
+| 288 | Wed 2 Dec 9:40 PM CST | Minnesota Timberwolves @ Los Angeles Clippers | Under 215.5 | novig | 2.15 | 2.07 | +3.9% | exact | open |  |  |  |
+| 287 | Wed 2 Dec 9:40 PM CST | Minnesota Timberwolves @ Los Angeles Clippers | Ayo Dosunmu Over 4.5 | novig | 2.02 | 1.94 | +4.3% | exact | open |  |  |  |
+| 286 | Wed 2 Dec 9:40 PM CST | Minnesota Timberwolves @ Los Angeles Clippers | Los Angeles Clippers -11.5 | polymarket_us | 10.00 | 9.56 | +4.6% | consensus | open |  |  |  |
+| 285 | Wed 2 Dec 9:40 PM CST | Minnesota Timberwolves @ Los Angeles Clippers | Brook Lopez Under 4.5 | bovada | 2.40 | 2.29 | +4.9% | exact | open |  |  |  |
+| 284 | Wed 2 Dec 9:40 PM CST | Minnesota Timberwolves @ Los Angeles Clippers | Ayo Dosunmu Under 4.5 | bovada | 2.00 | 1.88 | +6.2% | exact | open |  |  |  |
+| 283 | Wed 2 Dec 9:00 PM CST | Pacific Tigers @ Nevada Wolf Pack | Pacific Tigers +12.5 | novig | 1.89 | 1.84 | +2.9% | exact | open |  |  |  |
+| 282 | Wed 2 Dec 8:15 PM CST | Georgia Tech Yellow Jackets @ Mississippi St Bulldogs | Georgia Tech Yellow Jackets +15.5 | novig | 1.79 | 1.73 | +3.4% | exact | open |  |  |  |
+| 281 | Wed 2 Dec 8:10 PM CST | Sacramento Kings @ Phoenix Suns | Domantas Sabonis Over 11.5 | novig | 2.08 | 2.04 | +2.1% | exact | open |  |  |  |
+| 280 | Wed 2 Dec 8:10 PM CST | Sacramento Kings @ Phoenix Suns | Collin Gillespie Under 11.5 | novig | 2.02 | 1.98 | +2.2% | exact | open |  |  |  |
+| 279 | Wed 2 Dec 8:10 PM CST | Sacramento Kings @ Phoenix Suns | Phoenix Suns | novig | 1.42 | 1.39 | +2.5% | exact | open |  |  |  |
+| 278 | Wed 2 Dec 8:10 PM CST | Sacramento Kings @ Phoenix Suns | Over 235.5 | polymarket_us | 4.76 | 4.62 | +2.9% | consensus | open |  |  |  |
+| 277 | Wed 2 Dec 8:10 PM CST | Sacramento Kings @ Phoenix Suns | Sacramento Kings +20.5 | polymarket_us | 1.27 | 1.23 | +3.1% | consensus | open |  |  |  |
+| 276 | Wed 2 Dec 8:10 PM CST | Sacramento Kings @ Phoenix Suns | De'Andre Hunter Over 4.5 | novig | 2.20 | 2.13 | +3.2% | exact | open |  |  |  |
+| 275 | Wed 2 Dec 8:10 PM CST | Sacramento Kings @ Phoenix Suns | Darius Acuff Jr. Under 25.5 | novig | 2.00 | 1.94 | +3.2% | exact | open |  |  |  |
+| 274 | Wed 2 Dec 8:10 PM CST | Sacramento Kings @ Phoenix Suns | Darius Acuff Jr. Under 7.5 | novig | 1.83 | 1.76 | +3.7% | exact | open |  |  |  |
+| 273 | Wed 2 Dec 8:10 PM CST | Sacramento Kings @ Phoenix Suns | Jalen Green Under 1.5 | novig | 1.79 | 1.72 | +4.0% | exact | open |  |  |  |
+| 272 | Wed 2 Dec 8:10 PM CST | Sacramento Kings @ Phoenix Suns | Domantas Sabonis Under 29.5 | novig | 2.04 | 1.95 | +4.4% | exact | open |  |  |  |
+| 271 | Wed 2 Dec 8:10 PM CST | Sacramento Kings @ Phoenix Suns | Miles Bridges Under 14.5 | bovada | 2.10 | 1.95 | +7.5% | exact | open |  |  |  |
+| 270 | Wed 2 Dec 8:10 PM CST | Sacramento Kings @ Phoenix Suns | Precious Achiuwa Under 14.5 | novig | 2.25 | 2.07 | +8.9% | consensus | open |  |  |  |
+| 269 | Wed 2 Dec 8:10 PM CST | Sacramento Kings @ Phoenix Suns | Collin Gillespie Over 4.5 | bovada | 2.55 | 2.33 | +9.6% | consensus | open |  |  |  |
+| 268 | Wed 2 Dec 8:10 PM CST | Sacramento Kings @ Phoenix Suns | Devin Booker Under 24.5 | bovada | 2.55 | 2.29 | +11.2% | converted | open |  |  |  |
+| 267 | Wed 2 Dec 8:00 PM CST | Austin Peay Governors @ Wyoming Cowboys | Under 149.5 | novig | 1.94 | 1.90 | +2.2% | exact | open |  |  |  |
+| 266 | Wed 2 Dec 7:30 PM CST | Ohio State Buckeyes @ Nebraska Cornhuskers | Under 151.5 | novig | 2.08 | 2.02 | +2.8% | exact | open |  |  |  |
+| 265 | Wed 2 Dec 7:10 PM CST | Los Angeles Lakers @ New Orleans Pelicans | Los Angeles Lakers +1.5 | polymarket_us | 1.32 | 1.29 | +2.0% | consensus | open |  |  |  |
+| 264 | Wed 2 Dec 7:10 PM CST | Brooklyn Nets @ Oklahoma City Thunder | Over 207.5 | polymarket_us | 1.22 | 1.20 | +2.1% | consensus | open |  |  |  |
+| 263 | Wed 2 Dec 7:10 PM CST | Orlando Magic @ Dallas Mavericks | Naji Marshall Over 10.5 | novig | 2.13 | 2.09 | +2.1% | exact | open |  |  |  |
+| 262 | Wed 2 Dec 7:10 PM CST | Orlando Magic @ Dallas Mavericks | Anthony Black Under 1.5 | novig | 1.59 | 1.56 | +2.1% | exact | open |  |  |  |
+| 261 | Wed 2 Dec 7:10 PM CST | Los Angeles Lakers @ New Orleans Pelicans | Luka Doncic Over 6.5 | novig | 2.11 | 2.07 | +2.1% | exact | open |  |  |  |
+| 260 | Wed 2 Dec 7:10 PM CST | New York Knicks @ Milwaukee Bucks | New York Knicks -13.5 | polymarket_us | 3.23 | 3.16 | +2.1% | consensus | open |  |  |  |
+| 259 | Wed 2 Dec 7:10 PM CST | Orlando Magic @ Dallas Mavericks | Under 217.5 | novig | 2.06 | 2.02 | +2.2% | exact | open |  |  |  |
+| 258 | Wed 2 Dec 7:10 PM CST | Indiana Pacers @ Atlanta Hawks | Kingston Flemings Over 9.5 | novig | 2.47 | 2.42 | +2.2% | exact | open |  |  |  |
+| 257 | Wed 2 Dec 7:10 PM CST | New York Knicks @ Milwaukee Bucks | Tyler Herro Under 20.5 | novig | 2.02 | 1.98 | +2.2% | exact | open |  |  |  |
+| 256 | Wed 2 Dec 7:10 PM CST | Los Angeles Lakers @ New Orleans Pelicans | Sandro Mamukelashvili Over 4.5 | novig | 2.20 | 2.15 | +2.2% | exact | open |  |  |  |
+| 255 | Wed 2 Dec 7:10 PM CST | Brooklyn Nets @ Oklahoma City Thunder | Oklahoma City Thunder -17.5 | polymarket_us | 3.12 | 3.05 | +2.4% | consensus | open |  |  |  |
+| 254 | Wed 2 Dec 7:10 PM CST | Indiana Pacers @ Atlanta Hawks | Atlanta Hawks -11.5 | polymarket_us | 3.23 | 3.15 | +2.4% | consensus | open |  |  |  |
+| 253 | Wed 2 Dec 7:10 PM CST | New York Knicks @ Milwaukee Bucks | Karl-Anthony Towns Under 1.5 | novig | 2.27 | 2.21 | +2.5% | exact | open |  |  |  |
+| 252 | Wed 2 Dec 7:10 PM CST | Los Angeles Lakers @ New Orleans Pelicans | Austin Reaves Under 21.5 | novig | 2.27 | 2.21 | +2.5% | exact | open |  |  |  |
+| 251 | Wed 2 Dec 7:10 PM CST | Brooklyn Nets @ Oklahoma City Thunder | Kenrich Williams Over 8.5 | novig | 2.20 | 2.15 | +2.5% | exact | open |  |  |  |
+| 250 | Wed 2 Dec 7:10 PM CST | Indiana Pacers @ Atlanta Hawks | Jalen Johnson Over 9.5 | novig | 1.89 | 1.84 | +2.5% | exact | open |  |  |  |
+| 249 | Wed 2 Dec 7:10 PM CST | Brooklyn Nets @ Oklahoma City Thunder | Isaiah Hartenstein Over 3.5 | novig | 1.85 | 1.80 | +2.6% | exact | open |  |  |  |
+| 248 | Wed 2 Dec 7:10 PM CST | Los Angeles Lakers @ New Orleans Pelicans | Trey Murphy III Under 2.5 | novig | 1.80 | 1.75 | +2.6% | exact | open |  |  |  |
+| 247 | Wed 2 Dec 7:10 PM CST | Toronto Raptors @ San Antonio Spurs | Victor Wembanyama Over 1.5 | novig | 1.67 | 1.63 | +2.6% | exact | open |  |  |  |
+| 246 | Wed 2 Dec 7:10 PM CST | Orlando Magic @ Dallas Mavericks | Franz Wagner Over 6.5 | novig | 1.96 | 1.91 | +2.7% | exact | open |  |  |  |
+| 245 | Wed 2 Dec 7:10 PM CST | Brooklyn Nets @ Oklahoma City Thunder | Noah Clowney Over 7.5 | novig | 1.96 | 1.91 | +2.7% | exact | open |  |  |  |
+| 244 | Wed 2 Dec 7:10 PM CST | New York Knicks @ Milwaukee Bucks | OG Anunoby Under 5.5 | novig | 1.72 | 1.67 | +2.8% | exact | open |  |  |  |
+| 243 | Wed 2 Dec 7:10 PM CST | Orlando Magic @ Dallas Mavericks | Orlando Magic +9.5 | polymarket_us | 1.35 | 1.31 | +2.9% | consensus | open |  |  |  |
+| 242 | Wed 2 Dec 7:10 PM CST | Toronto Raptors @ San Antonio Spurs | Allen Graves Under 1.5 | novig | 1.82 | 1.77 | +3.0% | exact | open |  |  |  |
+| 241 | Wed 2 Dec 7:10 PM CST | Brooklyn Nets @ Oklahoma City Thunder | Shai Gilgeous-Alexander Over 5.5 | novig | 1.94 | 1.88 | +3.0% | exact | open |  |  |  |
+| 240 | Wed 2 Dec 7:10 PM CST | Indiana Pacers @ Atlanta Hawks | Onyeka Okongwu Over 8.5 | novig | 2.13 | 2.07 | +3.0% | exact | open |  |  |  |
+| 239 | Wed 2 Dec 7:10 PM CST | Toronto Raptors @ San Antonio Spurs | Dylan Harper Under 27.5 | novig | 1.98 | 1.92 | +3.1% | exact | open |  |  |  |
+| 238 | Wed 2 Dec 7:10 PM CST | Los Angeles Lakers @ New Orleans Pelicans | Saddiq Bey Over 14.5 | novig | 2.00 | 1.94 | +3.2% | exact | open |  |  |  |
+| 237 | Wed 2 Dec 7:10 PM CST | Toronto Raptors @ San Antonio Spurs | De'Aaron Fox Over 3.5 | novig | 2.02 | 1.95 | +3.4% | exact | open |  |  |  |
+| 236 | Wed 2 Dec 7:10 PM CST | Brooklyn Nets @ Oklahoma City Thunder | Julius Randle Over 4.5 | novig | 2.27 | 2.19 | +3.5% | exact | open |  |  |  |
+| 235 | Wed 2 Dec 7:10 PM CST | Brooklyn Nets @ Oklahoma City Thunder | Mikel Brown Jr. Over 3.5 | novig | 1.77 | 1.71 | +3.6% | exact | open |  |  |  |
+| 234 | Wed 2 Dec 7:10 PM CST | Toronto Raptors @ San Antonio Spurs | Scottie Barnes Over 25.5 | novig | 2.13 | 2.05 | +3.7% | exact | open |  |  |  |
+| 233 | Wed 2 Dec 7:10 PM CST | Indiana Pacers @ Atlanta Hawks | Jalen Johnson Over 6.5 | bovada | 2.05 | 1.98 | +3.7% | exact | open |  |  |  |
+| 232 | Wed 2 Dec 7:10 PM CST | New York Knicks @ Milwaukee Bucks | Jalen Brunson Under 3.5 | novig | 1.71 | 1.65 | +3.7% | exact | open |  |  |  |
+| 231 | Wed 2 Dec 7:10 PM CST | Orlando Magic @ Dallas Mavericks | Desmond Bane Over 3.5 | novig | 1.82 | 1.75 | +3.7% | exact | open |  |  |  |
+| 230 | Wed 2 Dec 7:10 PM CST | Toronto Raptors @ San Antonio Spurs | Toronto Raptors +15.5 | novig | 2.02 | 1.95 | +3.8% | exact | open |  |  |  |
+| 229 | Wed 2 Dec 7:10 PM CST | Brooklyn Nets @ Oklahoma City Thunder | Aday Mara Under 8.5 | novig | 2.38 | 2.29 | +3.8% | exact | open |  |  |  |
+| 228 | Wed 2 Dec 7:10 PM CST | Toronto Raptors @ San Antonio Spurs | Dylan Harper Under 17.5 | novig | 2.04 | 1.97 | +3.8% | exact | open |  |  |  |
+| 227 | Wed 2 Dec 7:10 PM CST | Toronto Raptors @ San Antonio Spurs | Jakob Poeltl Over 8.5 | novig | 2.50 | 2.41 | +3.9% | exact | open |  |  |  |
+| 226 | Wed 2 Dec 7:10 PM CST | Los Angeles Lakers @ New Orleans Pelicans | Austin Reaves Over 4.5 | prophetx | 1.83 | 1.76 | +3.9% | exact | open |  |  |  |
+| 225 | Wed 2 Dec 7:10 PM CST | Los Angeles Lakers @ New Orleans Pelicans | Jeremiah Fears Over 16.5 | novig | 2.22 | 2.13 | +4.1% | exact | open |  |  |  |
+| 224 | Wed 2 Dec 7:10 PM CST | Toronto Raptors @ San Antonio Spurs | Victor Wembanyama Over 11.5 | novig | 2.11 | 2.02 | +4.2% | exact | open |  |  |  |
+| 223 | Wed 2 Dec 7:10 PM CST | Indiana Pacers @ Atlanta Hawks | Dyson Daniels Over 24.5 | novig | 2.02 | 1.94 | +4.3% | exact | open |  |  |  |
+| 222 | Wed 2 Dec 7:10 PM CST | Orlando Magic @ Dallas Mavericks | Desmond Bane Under 2.5 | bovada | 2.65 | 2.54 | +4.5% | exact | open |  |  |  |
+| 221 | Wed 2 Dec 7:10 PM CST | Indiana Pacers @ Atlanta Hawks | Onyeka Okongwu Under 27.5 | bovada | 1.69 | 1.61 | +5.2% | exact | open |  |  |  |
+| 220 | Wed 2 Dec 7:10 PM CST | Toronto Raptors @ San Antonio Spurs | Devin Vassell Under 3.5 | bovada | 2.35 | 2.23 | +5.3% | converted | open |  |  |  |
+| 219 | Wed 2 Dec 7:10 PM CST | Orlando Magic @ Dallas Mavericks | Kyrie Irving Over 2.5 | prophetx | 1.73 | 1.64 | +5.3% | exact | open |  |  |  |
+| 218 | Wed 2 Dec 7:10 PM CST | Brooklyn Nets @ Oklahoma City Thunder | Bennett Stirtz Over 7.5 | novig | 1.96 | 1.86 | +5.5% | exact | open |  |  |  |
+| 217 | Wed 2 Dec 7:10 PM CST | Indiana Pacers @ Atlanta Hawks | Ivica Zubac Over 13.5 | novig | 2.11 | 2.00 | +5.7% | converted | open |  |  |  |
+| 216 | Wed 2 Dec 7:10 PM CST | New York Knicks @ Milwaukee Bucks | Karl-Anthony Towns Under 38.5 | bovada | 2.05 | 1.94 | +5.8% | exact | open |  |  |  |
+| 215 | Wed 2 Dec 7:10 PM CST | Los Angeles Lakers @ New Orleans Pelicans | Jordan Poole Under 2.5 | novig | 1.96 | 1.85 | +6.0% | consensus | open |  |  |  |
+| 214 | Wed 2 Dec 7:10 PM CST | Brooklyn Nets @ Oklahoma City Thunder | Noah Clowney Over 13.5 | novig | 2.22 | 2.09 | +6.1% | consensus | open |  |  |  |
+| 213 | Wed 2 Dec 7:10 PM CST | Indiana Pacers @ Atlanta Hawks | Luguentz Dort Under 3.5 | novig | 1.82 | 1.71 | +6.1% | consensus | open |  |  |  |
+| 212 | Wed 2 Dec 7:10 PM CST | Toronto Raptors @ San Antonio Spurs | Dylan Harper Over 4.5 | novig | 1.94 | 1.83 | +6.2% | exact | open |  |  |  |
+| 211 | Wed 2 Dec 7:10 PM CST | Indiana Pacers @ Atlanta Hawks | Aaron Nesmith Over 12.5 | novig | 2.30 | 2.17 | +6.2% | exact | open |  |  |  |
+| 210 | Wed 2 Dec 7:10 PM CST | Los Angeles Lakers @ New Orleans Pelicans | Trey Murphy III Over 4.5 | novig | 2.06 | 1.94 | +6.3% | exact | open |  |  |  |
+| 209 | Wed 2 Dec 7:10 PM CST | Los Angeles Lakers @ New Orleans Pelicans | Quentin Grimes Over 14.5 | prophetx | 2.41 | 2.26 | +6.6% | consensus | open |  |  |  |
+| 208 | Wed 2 Dec 7:10 PM CST | Orlando Magic @ Dallas Mavericks | Daniel Gafford Over 5.5 | novig | 1.98 | 1.86 | +6.6% | exact | open |  |  |  |
+| 207 | Wed 2 Dec 7:10 PM CST | Los Angeles Lakers @ New Orleans Pelicans | Zion Williamson Under 30.5 | prophetx | 2.18 | 2.04 | +6.6% | converted | open |  |  |  |
+| 206 | Wed 2 Dec 7:10 PM CST | Indiana Pacers @ Atlanta Hawks | Andrew Nembhard Under 7.5 | novig | 1.90 | 1.78 | +6.7% | exact | open |  |  |  |
+| 205 | Wed 2 Dec 7:10 PM CST | Brooklyn Nets @ Oklahoma City Thunder | Mikel Brown Jr. Over 2.5 | novig | 2.44 | 2.28 | +6.9% | consensus | open |  |  |  |
+| 204 | Wed 2 Dec 7:10 PM CST | Indiana Pacers @ Atlanta Hawks | Dyson Daniels Over 7.5 | novig | 1.87 | 1.75 | +7.2% | exact | open |  |  |  |
+| 203 | Wed 2 Dec 7:10 PM CST | New York Knicks @ Milwaukee Bucks | Over 235.5 | polymarket_us | 4.55 | 4.24 | +7.3% | consensus | open |  |  |  |
+| 202 | Wed 2 Dec 7:10 PM CST | Brooklyn Nets @ Oklahoma City Thunder | Julius Randle Over 1.5 | prophetx | 1.95 | 1.81 | +7.6% | exact | open |  |  |  |
+| 201 | Wed 2 Dec 7:10 PM CST | Toronto Raptors @ San Antonio Spurs | Ja'Kobe Walter Over 4.5 | novig | 2.33 | 2.17 | +7.6% | exact | open |  |  |  |
+| 200 | Wed 2 Dec 7:10 PM CST | Los Angeles Lakers @ New Orleans Pelicans | Over 241.5 | polymarket_us | 4.17 | 3.87 | +7.8% | consensus | open |  |  |  |
+| 199 | Wed 2 Dec 7:10 PM CST | Orlando Magic @ Dallas Mavericks | Goga Bitadze Under 5.5 | bovada | 2.35 | 2.18 | +7.8% | converted | open |  |  |  |
+| 198 | Wed 2 Dec 7:10 PM CST | Orlando Magic @ Dallas Mavericks | Jalen Suggs Under 9.5 | bovada | 2.75 | 2.53 | +8.8% | converted | open |  |  |  |
+| 197 | Wed 2 Dec 7:10 PM CST | Indiana Pacers @ Atlanta Hawks | Over 238.5 | polymarket_us | 4.35 | 3.95 | +10.0% | consensus | open |  |  |  |
+| 196 | Wed 2 Dec 7:10 PM CST | New York Knicks @ Milwaukee Bucks | Brayden Burries Over 1.5 | bovada | 3.10 | 2.82 | +10.1% | consensus | open |  |  |  |
+| 195 | Wed 2 Dec 7:10 PM CST | Los Angeles Lakers @ New Orleans Pelicans | New Orleans Pelicans -5.5 | polymarket_us | 8.33 | 7.40 | +12.5% | consensus | open |  |  |  |
+| 194 | Wed 2 Dec 7:10 PM CST | Toronto Raptors @ San Antonio Spurs | Jakob Poeltl Under 12.5 | bovada | 1.74 | 1.52 | +14.6% | converted | open |  |  |  |
+| 193 | Wed 2 Dec 7:00 PM CST | Illinois St Redbirds @ Eastern Illinois Panthers | Under 140.5 | novig | 1.98 | 1.93 | +2.4% | exact | open |  |  |  |
+| 192 | Wed 2 Dec 7:00 PM CST | Illinois St Redbirds @ Eastern Illinois Panthers | Illinois St Redbirds -16.5 | novig | 1.79 | 1.74 | +2.9% | exact | open |  |  |  |
+| 191 | Wed 2 Dec 7:00 PM CST | Chicago St Cougars @ Murray St Racers | Chicago St Cougars +27.5 | novig | 1.92 | 1.86 | +3.2% | exact | open |  |  |  |
+| 190 | Wed 2 Dec 7:00 PM CST | Chicago St Cougars @ Murray St Racers | Under 149.5 | novig | 2.04 | 1.97 | +3.7% | exact | open |  |  |  |
+| 189 | Wed 2 Dec 7:00 PM CST | Grand Canyon Antelopes @ Oklahoma St Cowboys | Grand Canyon Antelopes +6.5 | novig | 1.83 | 1.76 | +3.8% | exact | open |  |  |  |
+| 188 | Wed 2 Dec 7:00 PM CST | Houston Christian Huskies @ Louisiana Ragin' Cajuns | Louisiana Ragin' Cajuns -1.5 | novig | 1.94 | 1.86 | +4.2% | exact | open |  |  |  |
+| 187 | Wed 2 Dec 7:00 PM CST | Arkansas-Pine Bluff Golden Lions @ Saint Louis Billikens | Arkansas-Pine Bluff Golden Lions +43.5 | novig | 2.02 | 1.93 | +4.9% | exact | open |  |  |  |
+| 186 | Wed 2 Dec 7:00 PM CST | Houston Christian Huskies @ Louisiana Ragin' Cajuns | Over 133.5 | novig | 2.67 | 2.52 | +5.9% | converted | open |  |  |  |
+| 185 | Wed 2 Dec 6:40 PM CST | Charlotte Hornets @ Boston Celtics | Brandon Miller Over 2.5 | novig | 2.00 | 1.95 | +2.4% | exact | open |  |  |  |
+| 184 | Wed 2 Dec 6:40 PM CST | Charlotte Hornets @ Boston Celtics | Under 195.5 | polymarket_us | 3.70 | 3.61 | +2.4% | consensus | open |  |  |  |
+| 183 | Wed 2 Dec 6:40 PM CST | Charlotte Hornets @ Boston Celtics | Boston Celtics -17.5 | polymarket_us | 3.03 | 2.95 | +2.6% | consensus | open |  |  |  |
+| 182 | Wed 2 Dec 6:40 PM CST | Charlotte Hornets @ Boston Celtics | Paul George Over 16.5 | novig | 1.92 | 1.87 | +2.8% | exact | open |  |  |  |
+| 181 | Wed 2 Dec 6:40 PM CST | Charlotte Hornets @ Boston Celtics | Paul George Over 3.5 | novig | 2.11 | 2.05 | +3.0% | exact | open |  |  |  |
+| 180 | Wed 2 Dec 6:40 PM CST | Charlotte Hornets @ Boston Celtics | Paul George Under 2.5 | bovada | 2.15 | 2.09 | +3.0% | exact | open |  |  |  |
+| 179 | Wed 2 Dec 6:40 PM CST | Charlotte Hornets @ Boston Celtics | Coby White Under 16.5 | novig | 2.15 | 2.09 | +3.0% | exact | open |  |  |  |
+| 178 | Wed 2 Dec 6:40 PM CST | Charlotte Hornets @ Boston Celtics | Grayson Allen Over 11.5 | novig | 2.25 | 2.15 | +4.9% | exact | open |  |  |  |
+| 177 | Wed 2 Dec 6:40 PM CST | Charlotte Hornets @ Boston Celtics | Grayson Allen Over 2.5 | novig | 2.41 | 2.27 | +6.4% | exact | open |  |  |  |
+| 176 | Wed 2 Dec 6:40 PM CST | Charlotte Hornets @ Boston Celtics | Neemias Queta Under 8.5 | novig | 2.08 | 1.95 | +6.5% | exact | open |  |  |  |
+| 175 | Wed 2 Dec 6:40 PM CST | Charlotte Hornets @ Boston Celtics | Neemias Queta Over 1.5 | novig | 1.89 | 1.74 | +8.4% | consensus | open |  |  |  |
+| 174 | Wed 2 Dec 6:40 PM CST | Charlotte Hornets @ Boston Celtics | Brandon Miller Over 19.5 | novig | 2.60 | 2.32 | +12.1% | converted | open |  |  |  |
+| 173 | Wed 2 Dec 6:30 PM CST | Samford Bulldogs @ UAB Blazers | Over 159.5 | novig | 2.00 | 1.95 | +2.6% | exact | open |  |  |  |
+| 172 | Wed 2 Dec 6:15 PM CST | Kentucky Wildcats @ Virginia Cavaliers | Kentucky Wildcats +14.5 | novig | 1.80 | 1.75 | +2.8% | exact | open |  |  |  |
+| 171 | Wed 2 Dec 6:15 PM CST | Vanderbilt Commodores @ Notre Dame Fighting Irish | Under 152.5 | novig | 2.02 | 1.94 | +3.9% | exact | open |  |  |  |
+| 170 | Wed 2 Dec 6:10 PM CST | Memphis Grizzlies @ Detroit Pistons | Ty Jerome Over 20.5 | novig | 2.27 | 2.21 | +2.8% | exact | open |  |  |  |
+| 169 | Wed 2 Dec 6:10 PM CST | Denver Nuggets @ Philadelphia 76ers | Aaron Gordon Under 1.5 | novig | 1.57 | 1.53 | +2.8% | exact | open |  |  |  |
+| 168 | Wed 2 Dec 6:10 PM CST | Memphis Grizzlies @ Detroit Pistons | Cam Spencer Over 4.5 | novig | 1.75 | 1.70 | +3.0% | exact | open |  |  |  |
+| 167 | Wed 2 Dec 6:10 PM CST | Denver Nuggets @ Philadelphia 76ers | Cameron Johnson Over 1.5 | novig | 1.63 | 1.58 | +3.1% | exact | open |  |  |  |
+| 166 | Wed 2 Dec 6:10 PM CST | Denver Nuggets @ Philadelphia 76ers | Over 242.5 | polymarket_us | 5.00 | 4.83 | +3.6% | consensus | open |  |  |  |
+| 165 | Wed 2 Dec 6:10 PM CST | Denver Nuggets @ Philadelphia 76ers | Nikola Jokic Under 24.5 | novig | 1.94 | 1.87 | +3.8% | exact | open |  |  |  |
+| 164 | Wed 2 Dec 6:10 PM CST | Denver Nuggets @ Philadelphia 76ers | VJ Edgecombe Over 6.5 | novig | 2.13 | 2.05 | +4.0% | exact | open |  |  |  |
+| 163 | Wed 2 Dec 6:10 PM CST | Denver Nuggets @ Philadelphia 76ers | Jamal Murray Over 23.5 | novig | 2.06 | 1.97 | +4.8% | exact | open |  |  |  |
+| 162 | Wed 2 Dec 6:10 PM CST | Denver Nuggets @ Philadelphia 76ers | Nikola Jokic Under 11.5 | novig | 2.17 | 2.07 | +5.0% | exact | open |  |  |  |
+| 161 | Wed 2 Dec 6:10 PM CST | Denver Nuggets @ Philadelphia 76ers | Nikola Jokic Under 46.5 | bovada | 1.77 | 1.68 | +5.6% | converted | open |  |  |  |
+| 160 | Wed 2 Dec 6:10 PM CST | Denver Nuggets @ Philadelphia 76ers | Jamal Murray Under 5.5 | novig | 1.79 | 1.69 | +5.7% | exact | open |  |  |  |
+| 159 | Wed 2 Dec 6:10 PM CST | Memphis Grizzlies @ Detroit Pistons | Kris Murray Over 6.5 | novig | 2.06 | 1.95 | +5.9% | converted | open |  |  |  |
+| 158 | Wed 2 Dec 6:10 PM CST | Denver Nuggets @ Philadelphia 76ers | Tyrese Maxey Under 5.5 | bovada | 2.70 | 2.53 | +6.8% | converted | open |  |  |  |
+| 157 | Wed 2 Dec 6:10 PM CST | Denver Nuggets @ Philadelphia 76ers | Denver Nuggets -21.5 | polymarket_us | 7.69 | 7.03 | +9.4% | consensus | open |  |  |  |
+| 156 | Wed 2 Dec 6:10 PM CST | Memphis Grizzlies @ Detroit Pistons | John Collins Under 0.5 | bovada | 3.00 | 2.71 | +10.7% | converted | open |  |  |  |
+| 155 | Wed 2 Dec 6:10 PM CST | Denver Nuggets @ Philadelphia 76ers | Nikola Jokic Under 8.5 | prophetx | 2.37 | 2.13 | +11.2% | exact | open |  |  |  |
+| 154 | Wed 2 Dec 6:00 PM CST | Buffalo Bulls @ Western Michigan Broncos | Over 145.5 | novig | 2.00 | 1.96 | +2.0% | exact | open |  |  |  |
+| 153 | Wed 2 Dec 6:00 PM CST | Holy Cross Crusaders @ Northeastern Huskies | Northeastern Huskies -12.5 | novig | 1.74 | 1.71 | +2.0% | exact | open |  |  |  |
+| 152 | Wed 2 Dec 6:00 PM CST | UL Monroe Warhawks @ Lamar Cardinals | Over 163.5 | bovada | 2.05 | 2.01 | +2.1% | consensus | open |  |  |  |
+| 151 | Wed 2 Dec 6:00 PM CST | Texas Southern Tigers @ Xavier Musketeers | Xavier Musketeers -35.5 | novig | 1.94 | 1.90 | +2.1% | exact | open |  |  |  |
+| 150 | Wed 2 Dec 6:00 PM CST | Detroit Mercy Titans @ Fort Wayne Mastodons | Fort Wayne Mastodons -10.5 | novig | 1.90 | 1.86 | +2.1% | exact | open |  |  |  |
+| 149 | Wed 2 Dec 6:00 PM CST | Bowling Green Falcons @ Kent State Golden Flashes | Over 146 | prophetx | 2.13 | 2.08 | +2.1% | exact | open |  |  |  |
+| 148 | Wed 2 Dec 6:00 PM CST | George Mason Patriots @ High Point Panthers | High Point Panthers -8.5 | novig | 2.99 | 2.92 | +2.2% | consensus | open |  |  |  |
+| 147 | Wed 2 Dec 6:00 PM CST | West Florida Argonauts @ South Florida Bulls | West Florida Argonauts +19.5 | novig | 1.79 | 1.75 | +2.2% | exact | open |  |  |  |
+| 146 | Wed 2 Dec 6:00 PM CST | Florida Atlantic Owls @ Florida Int'l Golden Panthers | Florida Atlantic Owls +3.5 | novig | 1.67 | 1.63 | +2.3% | exact | open |  |  |  |
+| 145 | Wed 2 Dec 6:00 PM CST | Ball State Cardinals @ Akron Zips | Under 139.5 | novig | 1.92 | 1.88 | +2.3% | exact | open |  |  |  |
+| 144 | Wed 2 Dec 6:00 PM CST | Cornell Big Red @ LIU Sharks | LIU Sharks +5.5 | novig | 1.45 | 1.42 | +2.3% | consensus | open |  |  |  |
+| 143 | Wed 2 Dec 6:00 PM CST | Coastal Carolina Chanticleers @ Queens University Royals | Queens University Royals +2.5 | bovada | 1.41 | 1.38 | +2.3% | consensus | open |  |  |  |
+| 142 | Wed 2 Dec 6:00 PM CST | UL Monroe Warhawks @ Lamar Cardinals | Under 161.5 | novig | 2.17 | 2.12 | +2.5% | consensus | open |  |  |  |
+| 141 | Wed 2 Dec 6:00 PM CST | Presbyterian Blue Hose @ Butler Bulldogs | Presbyterian Blue Hose +20.5 | novig | 1.74 | 1.70 | +2.5% | exact | open |  |  |  |
+| 140 | Wed 2 Dec 6:00 PM CST | Holy Cross Crusaders @ Northeastern Huskies | Over 154.5 | novig | 2.04 | 1.99 | +2.6% | exact | open |  |  |  |
+| 139 | Wed 2 Dec 6:00 PM CST | UL Monroe Warhawks @ Lamar Cardinals | UL Monroe Warhawks +19.5 | novig | 1.72 | 1.68 | +2.6% | consensus | open |  |  |  |
+| 138 | Wed 2 Dec 6:00 PM CST | Central Michigan Chippewas @ Miami (OH) RedHawks | Central Michigan Chippewas +14.5 | novig | 1.77 | 1.73 | +2.6% | exact | open |  |  |  |
+| 137 | Wed 2 Dec 6:00 PM CST | Florida Atlantic Owls @ Florida Int'l Golden Panthers | Under 165.5 | novig | 1.92 | 1.87 | +2.8% | exact | open |  |  |  |
+| 136 | Wed 2 Dec 6:00 PM CST | Dartmouth Big Green @ Davidson Wildcats | Over 139 | prophetx | 1.99 | 1.93 | +2.9% | exact | open |  |  |  |
+| 135 | Wed 2 Dec 6:00 PM CST | Buffalo Bulls @ Western Michigan Broncos | Western Michigan Broncos +3.5 | bovada | 1.26 | 1.22 | +3.0% | consensus | open |  |  |  |
+| 134 | Wed 2 Dec 6:00 PM CST | Cornell Big Red @ LIU Sharks | Cornell Big Red +3 | bovada | 1.74 | 1.69 | +3.2% | exact | open |  |  |  |
+| 133 | Wed 2 Dec 6:00 PM CST | Monmouth Hawks @ Cincinnati Bearcats | Cincinnati Bearcats -25.5 | novig | 2.04 | 1.97 | +3.4% | exact | open |  |  |  |
+| 132 | Wed 2 Dec 6:00 PM CST | Loyola (MD) Greyhounds @ Dayton Flyers | Over 140.5 | novig | 2.20 | 2.13 | +3.5% | exact | open |  |  |  |
+| 131 | Wed 2 Dec 6:00 PM CST | Northern Kentucky Norse @ Oakland Golden Grizzlies | Under 149.5 | novig | 2.02 | 1.94 | +3.9% | exact | open |  |  |  |
+| 130 | Wed 2 Dec 6:00 PM CST | SIU-Edwardsville Cougars @ Indiana St Sycamores | SIU-Edwardsville Cougars +5.5 | novig | 1.90 | 1.83 | +3.9% | exact | open |  |  |  |
+| 129 | Wed 2 Dec 6:00 PM CST | George Mason Patriots @ High Point Panthers | Under 145.5 | novig | 1.98 | 1.90 | +4.3% | exact | open |  |  |  |
+| 128 | Wed 2 Dec 6:00 PM CST | Dartmouth Big Green @ Davidson Wildcats | Davidson Wildcats -12.5 | novig | 1.74 | 1.66 | +4.5% | exact | open |  |  |  |
+| 127 | Wed 2 Dec 6:00 PM CST | SIU-Edwardsville Cougars @ Indiana St Sycamores | Under 139.5 | novig | 1.89 | 1.81 | +4.6% | exact | open |  |  |  |
+| 126 | Wed 2 Dec 6:00 PM CST | Ball State Cardinals @ Akron Zips | Ball State Cardinals +14.5 | novig | 1.74 | 1.66 | +4.7% | exact | open |  |  |  |
+| 125 | Wed 2 Dec 6:00 PM CST | Tenn-Martin Skyhawks @ Eastern Kentucky Colonels | Eastern Kentucky Colonels +5.5 | novig | 1.79 | 1.71 | +4.8% | exact | open |  |  |  |
+| 124 | Wed 2 Dec 6:00 PM CST | Coastal Carolina Chanticleers @ Queens University Royals | Under 158.5 | novig | 2.11 | 2.01 | +4.9% | exact | open |  |  |  |
+| 123 | Wed 2 Dec 6:00 PM CST | Cornell Big Red @ LIU Sharks | Under 157.5 | novig | 2.25 | 2.14 | +5.1% | exact | open |  |  |  |
+| 122 | Wed 2 Dec 6:00 PM CST | Presbyterian Blue Hose @ Butler Bulldogs | Over 152.5 | novig | 2.11 | 1.97 | +7.0% | exact | open |  |  |  |
+| 121 | Wed 2 Dec 5:31 PM CST | Maryland-Eastern Shore Hawks @ Stony Brook Seawolves | Over 131.5 | novig | 2.02 | 1.91 | +5.8% | exact | open |  |  |  |
+| 120 | Wed 2 Dec 5:31 PM CST | Maryland-Eastern Shore Hawks @ Stony Brook Seawolves | Stony Brook Seawolves -14.5 | novig | 1.75 | 1.65 | +5.8% | exact | open |  |  |  |
+| 119 | Wed 2 Dec 5:30 PM CST | Massachusetts Minutemen @ Eastern Michigan Eagles | Over 135.5 | novig | 2.13 | 2.03 | +4.7% | exact | open |  |  |  |
+| 118 | Wed 2 Dec 5:30 PM CST | UMass Lowell River Hawks @ Georgetown Hoyas | UMass Lowell River Hawks +20.5 | novig | 1.82 | 1.72 | +5.9% | exact | open |  |  |  |
 | 117 | Sat 12 Dec 9:00 AM CST | Brentford @ Fulham | Fulham | mybookieag | 2.72 | 2.66 | +2.2% | exact | open |  |  |  |
 | 116 | Thu 10 Dec 2:00 PM CST | Sparta Prague @ Salzburg | Sparta Prague | betus | 3.70 | 3.61 | +2.5% | exact | open |  |  |  |
 | 115 | Sun 6 Dec 12:00 PM CST | Washington Commanders @ Tennessee Titans | Tennessee Titans | polymarket_us | 3.03 | 2.96 | +2.3% | exact | open |  |  |  |

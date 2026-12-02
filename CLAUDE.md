@@ -20,6 +20,7 @@ See README.md for how betfinder works. These are the standing preferences for sc
   Scan with the default `--min-ev` so the paper log still records everything. Apply the bars when reporting.
 - Say when a bet's fair price comes from the other books' average (`fair from consensus`) rather than Pinnacle. It is a weaker estimate.
 - Give how long until tip-off when games start soon.
+- **Include alternate lines and props.** A scan for tonight is two runs: the main-line scan above, then `python -m betfinder scan --props --sports <tonight's sports> --hours <until 6 AM> --books mine --unit 8` (about 15 credits a game; check the estimate and say it). Report them together, one bet per side of a market (the best book), with Pinnacle-exact props first and props priced from a ladder or the other books' average marked as weaker.
 - **"Tonight" means today only.** When asked to scan for tonight (or today), recommend only games that start before 6 AM Houston time tomorrow and haven't started yet. Leave later games (weekend fights, next week's soccer) out of the report entirely. The paper log can still record them.
 
 ## Reporting format
