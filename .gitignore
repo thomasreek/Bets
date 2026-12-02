@@ -4,3 +4,4 @@ __pycache__/
 raw*.json
 .env
 !bet_log.csv
+!paper_log.csv

@@ -1,0 +1,87 @@
+id,logged,sport_key,event,start,market,line,selection,book,odds,fair_odds,ev,source,stake,status,close_pin,clv_pin,close_cons,clv_cons,taken
+1,2026-11-24T15:19:12Z,basketball_ncaab,New Mexico St Aggies @ Ohio Bobcats,2026-11-24T16:00:00Z,totals,151.5,Under 151.5,novig,1.79,1.75,0.021,pinnacle,10.13,open,1.7936,-0.002,1.8191,-0.016,
+2,2026-11-24T17:52:00Z,basketball_ncaab,UIC Flames @ Rice Owls,2026-11-24T18:30:00Z,totals,142.5,Under 142.5,novig,2.15,2.08,0.032,pinnacle,6.96,won,2.0733,0.037,2.0535,0.047,
+3,2026-11-24T17:52:00Z,basketball_ncaab,Pittsburgh Panthers @ Oklahoma Sooners,2026-11-24T18:30:00Z,totals,147.5,Over 147.5,novig,1.92,1.87,0.025,pinnacle,8.7,lost,1.8824,0.02,1.8935,0.014,
+4,2026-11-24T19:13:00Z,soccer_uefa_champs_league,AEK Athens @ Como,2026-11-24T20:00:00Z,totals,3.5,Over 3.5,prophetx,2.03,1.94,0.047,pinnacle,7.77,lost,2.0382,-0.004,2.0361,-0.003,153
+5,2026-11-24T19:17:03Z,basketball_ncaab,Ole Miss Rebels @ BYU Cougars,2026-11-24T19:30:00Z,totals,158.5,Under 158.5,novig,1.92,1.86,0.03,pinnacle,8.7,won,1.8768,0.023,1.9672,-0.024,
+6,2026-11-24T19:17:03Z,basketball_ncaab,Ole Miss Rebels @ BYU Cougars,2026-11-24T19:30:00Z,spreads,10.5,BYU Cougars +10.5,novig,1.3,1.27,0.022,consensus,20.0,won,,,,,
+7,2026-11-24T19:17:03Z,basketball_ncaab,Tennessee Volunteers @ Maryland Terrapins,2026-11-24T20:00:00Z,totals,149.5,Under 149.5,novig,1.87,1.8,0.04,pinnacle,9.2,won,1.916,-0.024,1.8946,-0.013,154
+8,2026-11-24T19:17:03Z,basketball_ncaab,North Dakota Fighting Hawks @ Detroit Mercy Titans,2026-11-24T20:00:00Z,spreads,-2.5,North Dakota Fighting Hawks -2.5,novig,1.71,1.66,0.028,pinnacle,11.27,won,1.7134,-0.002,1.736,-0.015,
+9,2026-11-24T19:17:03Z,basketball_ncaab,Miami Hurricanes @ TCU Horned Frogs,2026-11-24T20:00:00Z,spreads,4.5,Miami Hurricanes +4.5,bovada,1.28,1.25,0.024,consensus,20.0,lost,,,,,
+10,2026-11-24T19:17:03Z,basketball_ncaab,Arkansas St Red Wolves @ Long Beach St 49ers,2026-11-24T20:30:00Z,spreads,-3.5,Arkansas St Red Wolves -3.5,novig,1.82,1.75,0.039,pinnacle,9.76,won,1.7756,0.025,1.7931,0.015,155
+11,2026-11-24T20:50:05Z,basketball_ncaab,New Haven Chargers @ Lindenwood Lions,2026-11-24T21:00:00Z,totals,134.5,Under 134.5,novig,1.92,1.87,0.025,pinnacle,8.7,open,1.8805,0.021,1.9794,-0.03,
+12,2026-11-24T20:50:05Z,basketball_ncaab,Illinois St Redbirds @ Tulsa Golden Hurricane,2026-11-24T21:30:00Z,totals,144.5,Over 144.5,novig,2.17,2.13,0.02,pinnacle,6.84,won,2.1171,0.025,2.1295,0.019,
+13,2026-11-25T00:08:49Z,basketball_nba,Detroit Pistons @ Orlando Magic,2026-11-25T00:11:00Z,player_unknown,"[""Ausar Thompson"", 7.5]",Ausar Thompson Over 7.5,prophetx,1.78,1.69,0.053,pinnacle converted,10.26,ungraded,,,,,
+14,2026-11-25T00:08:49Z,basketball_nba,Detroit Pistons @ Orlando Magic,2026-11-25T00:11:00Z,player_unknown,"[""Jalen Suggs"", 3.5]",Jalen Suggs Over 3.5,novig,2.04,2.0,0.02,pinnacle,7.69,ungraded,,,,,
+15,2026-11-25T00:08:49Z,basketball_ncaab,Houston Christian Huskies @ UL Monroe Warhawks,2026-11-25T00:30:00Z,totals,149.5,Over 149.5,novig,2.02,1.93,0.045,pinnacle,7.84,lost,1.9293,0.047,2.006,0.007,156
+16,2026-11-25T00:08:49Z,basketball_ncaab,Fort Wayne Mastodons @ SE Missouri St Redhawks,2026-11-25T00:30:00Z,totals,149.5,Over 149.5,novig,2.0,1.94,0.031,pinnacle,8.0,won,1.9512,0.025,1.99,0.005,
+17,2026-11-25T00:08:49Z,basketball_ncaab,Alcorn St Braves @ Louisiana Tech Bulldogs,2026-11-25T00:30:00Z,spreads,-15.5,Louisiana Tech Bulldogs -15.5,novig,1.9,1.84,0.031,pinnacle,8.89,won,1.8868,0.007,1.9019,-0.001,
+18,2026-11-25T00:08:49Z,basketball_ncaab,Fort Wayne Mastodons @ SE Missouri St Redhawks,2026-11-25T00:30:00Z,spreads,-2.5,SE Missouri St Redhawks -2.5,novig,1.87,1.83,0.023,pinnacle,9.2,lost,1.8775,-0.004,1.8775,-0.004,
+19,2026-11-25T00:08:49Z,basketball_ncaab,High Point Panthers @ Duquesne Dukes,2026-11-25T00:30:00Z,totals,140.5,Over 140.5,novig,1.92,1.88,0.023,pinnacle,8.7,won,1.9048,0.008,1.9692,-0.025,
+20,2026-11-25T00:08:49Z,basketball_ncaab,Green Bay Phoenix @ UMKC Kangaroos,2026-11-25T01:00:00Z,spreads,-4.5,Green Bay Phoenix -4.5,novig,2.94,2.78,0.058,pinnacle converted,4.12,won,,,,,
+21,2026-11-25T00:08:49Z,basketball_ncaab,Army Knights @ Air Force Falcons,2026-11-25T01:00:00Z,totals,154.5,Under 154.5,novig,2.13,2.05,0.038,pinnacle,7.08,lost,2.052,0.038,2.052,0.038,
+22,2026-11-25T00:08:49Z,basketball_ncaab,Florida A&M Rattlers @ South Alabama Jaguars,2026-11-25T01:00:00Z,spreads,-16.5,South Alabama Jaguars -16.5,novig,1.82,1.76,0.032,pinnacle,9.76,won,1.8328,-0.007,1.8218,-0.001,
+23,2026-11-25T00:08:49Z,basketball_ncaab,Bucknell Bison @ Cornell Big Red,2026-11-25T01:00:00Z,spreads,13.5,Bucknell Bison +13.5,novig,1.74,1.7,0.025,pinnacle,10.81,lost,1.7523,-0.007,1.7558,-0.009,
+24,2026-11-25T00:08:49Z,basketball_ncaab,Lipscomb Bisons @ Auburn Tigers,2026-11-25T01:00:00Z,spreads,-24.5,Auburn Tigers -24.5,novig,1.89,1.84,0.025,pinnacle,8.99,won,1.8787,0.006,1.9091,-0.01,
+25,2026-11-25T00:08:49Z,basketball_ncaab,Clemson Tigers @ Washington Huskies,2026-11-25T01:00:00Z,totals,150.5,Over 150.5,novig,2.02,1.94,0.039,pinnacle,7.84,lost,1.9631,0.029,1.9941,0.013,161
+26,2026-11-25T00:08:49Z,basketball_ncaab,Clemson Tigers @ Washington Huskies,2026-11-25T01:00:00Z,spreads,2.5,Washington Huskies +2.5,novig,1.87,1.82,0.028,pinnacle,9.2,won,1.9062,-0.019,1.914,-0.023,
+27,2026-11-25T00:08:49Z,basketball_nba,Boston Celtics @ Washington Wizards,2026-11-25T01:10:00Z,player_unknown,"[""Kyshawn George"", 3.5]",Kyshawn George Under 3.5,bovada,2.5,2.21,0.131,pinnacle converted,5.33,open,,,,,
+28,2026-11-25T00:08:49Z,basketball_nba,Boston Celtics @ Washington Wizards,2026-11-25T01:10:00Z,player_unknown,"[""Sam Hauser"", 3.5]",Sam Hauser Over 3.5,novig,2.99,2.73,0.096,consensus,4.02,open,,,,,
+29,2026-11-25T00:08:49Z,basketball_nba,Boston Celtics @ Washington Wizards,2026-11-25T01:10:00Z,player_unknown,"[""Sam Hauser"", 1.5]",Sam Hauser Under 1.5,bovada,2.65,2.43,0.092,consensus,4.85,open,,,,,
+30,2026-11-25T00:08:49Z,basketball_nba,Boston Celtics @ Washington Wizards,2026-11-25T01:10:00Z,player_unknown,"[""Neemias Queta"", 1.5]",Neemias Queta Under 1.5,bovada,2.55,2.34,0.092,consensus,5.16,open,,,,,
+31,2026-11-25T00:08:49Z,basketball_nba,Boston Celtics @ Washington Wizards,2026-11-25T01:10:00Z,player_points,"[""Anthony Davis"", 21.5]",Anthony Davis Over 21.5,novig,2.25,2.07,0.085,pinnacle,6.4,open,,,,,160
+32,2026-11-25T00:08:49Z,basketball_nba,Boston Celtics @ Washington Wizards,2026-11-25T01:10:00Z,player_rebounds,"[""Neemias Queta"", 8.5]",Neemias Queta Over 8.5,novig,2.0,1.87,0.068,pinnacle,8.0,open,,,,,157
+33,2026-11-25T00:08:49Z,basketball_nba,Boston Celtics @ Washington Wizards,2026-11-25T01:10:00Z,player_unknown,"[""Payton Pritchard"", 4.5]",Payton Pritchard Over 4.5,bovada,2.45,2.3,0.063,pinnacle converted,5.52,open,,,,,
+34,2026-11-25T00:08:49Z,basketball_nba,Boston Celtics @ Washington Wizards,2026-11-25T01:10:00Z,player_unknown,"[""Hugo Gonzalez"", 5.5]",Hugo Gonzalez Over 5.5,novig,2.22,2.1,0.058,consensus,6.56,open,,,,,
+35,2026-11-25T00:08:49Z,basketball_nba,Boston Celtics @ Washington Wizards,2026-11-25T01:10:00Z,player_points,"[""Alex Sarr"", 9.5]",Alex Sarr Over 9.5,novig,2.2,2.08,0.058,pinnacle,6.67,open,,,,,158
+36,2026-11-25T00:08:49Z,basketball_nba,Boston Celtics @ Washington Wizards,2026-11-25T01:10:00Z,player_unknown,"[""Trae Young"", 1.5]",Trae Young Under 1.5,bovada,2.75,2.6,0.058,pinnacle,4.57,open,,,,,
+37,2026-11-25T00:08:49Z,basketball_nba,Boston Celtics @ Washington Wizards,2026-11-25T01:10:00Z,player_assists,"[""Trae Young"", 7.5]",Trae Young Over 7.5,novig,2.13,2.02,0.055,pinnacle,7.08,open,,,,,159
+38,2026-11-25T00:08:49Z,basketball_nba,Boston Celtics @ Washington Wizards,2026-11-25T01:10:00Z,player_unknown,"[""Sam Hauser"", 1.5]",Sam Hauser Over 1.5,novig,1.71,1.63,0.05,consensus,11.27,open,,,,,
+39,2026-11-25T00:08:49Z,basketball_nba,Boston Celtics @ Washington Wizards,2026-11-25T01:10:00Z,player_unknown,"[""Derrick White"", 4.5]",Derrick White Over 4.5,bovada,2.0,1.9,0.05,pinnacle,8.0,open,,,,,
+40,2026-11-25T00:08:49Z,basketball_nba,Boston Celtics @ Washington Wizards,2026-11-25T01:10:00Z,player_unknown,"[""Bilal Coulibaly"", 6.5]",Bilal Coulibaly Over 6.5,novig,2.13,2.03,0.049,pinnacle,7.08,open,,,,,
+41,2026-11-25T00:08:49Z,basketball_nba,Boston Celtics @ Washington Wizards,2026-11-25T01:10:00Z,player_unknown,"[""Kyshawn George"", 14.5]",Kyshawn George Over 14.5,novig,1.98,1.92,0.031,pinnacle,8.16,open,,,,,
+42,2026-11-25T00:08:49Z,basketball_nba,Boston Celtics @ Washington Wizards,2026-11-25T01:10:00Z,player_unknown,"[""Paul George"", 2.5]",Paul George Under 2.5,novig,2.27,2.21,0.028,pinnacle,6.3,open,,,,,
+43,2026-11-25T00:08:49Z,basketball_nba,Boston Celtics @ Washington Wizards,2026-11-25T01:10:00Z,player_unknown,"[""Trae Young"", 2.5]",Trae Young Under 2.5,novig,1.8,1.75,0.026,pinnacle,10.0,open,,,,,
+44,2026-11-25T00:08:49Z,basketball_nba,Boston Celtics @ Washington Wizards,2026-11-25T01:10:00Z,player_unknown,"[""Kyshawn George"", 2.5]",Kyshawn George Under 2.5,prophetx,1.74,1.71,0.023,pinnacle,10.81,open,,,,,
+45,2026-11-25T00:08:49Z,basketball_nba,Boston Celtics @ Washington Wizards,2026-11-25T01:10:00Z,player_unknown,"[""AJ Dybantsa"", 2.5]",AJ Dybantsa Over 2.5,bovada,1.77,1.73,0.022,pinnacle,10.39,open,,,,,
+46,2026-11-25T00:19:58Z,icehockey_nhl,Vegas Golden Knights @ Edmonton Oilers,2026-11-25T01:10:00Z,player_unknown,"[""Connor McDavid"", 1.5]",Connor McDavid Under 1.5,novig,2.08,1.97,0.059,pinnacle,7.41,open,,,,,
+47,2026-11-25T00:19:58Z,icehockey_nhl,Vegas Golden Knights @ Edmonton Oilers,2026-11-25T01:10:00Z,player_unknown,"[""Ivan Barbashev"", 0.5]",Ivan Barbashev Under 0.5,novig,1.64,1.57,0.045,pinnacle,12.5,open,,,,,
+48,2026-11-25T00:19:58Z,icehockey_nhl,Vegas Golden Knights @ Edmonton Oilers,2026-11-25T01:10:00Z,totals,5.5,Under 5.5,novig,2.78,2.7,0.03,pinnacle,4.49,lost,3.1448,-0.116,3.1131,-0.107,
+49,2026-11-25T00:19:58Z,icehockey_nhl,Vegas Golden Knights @ Edmonton Oilers,2026-11-25T01:10:00Z,player_unknown,"[""Trevor Connelly"", 0.5]",Trevor Connelly Under 0.5,novig,1.72,1.68,0.021,pinnacle,11.11,open,,,,,
+50,2026-11-25T02:43:48Z,basketball_ncaab,VCU Rams @ Colorado St Rams,2026-11-25T03:30:00Z,totals,149.5,Over 149.5,novig,2.08,1.98,0.052,pinnacle,7.41,won,2.0233,0.028,2.0077,0.036,162
+51,2026-11-25T02:43:48Z,basketball_ncaab,Oregon Ducks @ St. John's Red Storm,2026-11-25T03:30:00Z,totals,156.5,Under 156.5,novig,2.06,1.97,0.048,pinnacle,7.55,lost,2.0787,-0.009,2.0256,0.017,163
+52,2026-11-25T02:43:48Z,basketball_ncaab,VCU Rams @ Colorado St Rams,2026-11-25T03:30:00Z,spreads,6.5,Colorado St Rams +6.5,novig,1.96,1.92,0.024,pinnacle,8.33,won,1.9444,0.008,1.9444,0.008,
+53,2026-11-25T02:47:57Z,basketball_nba,Dallas Mavericks @ Denver Nuggets,2026-11-25T03:10:00Z,player_unknown,"[""Nikola Jokic"", 49.5]",Nikola Jokic Over 49.5,novig,2.33,2.11,0.103,pinnacle converted,6.02,open,,,,,
+54,2026-11-25T02:47:57Z,basketball_nba,Dallas Mavericks @ Denver Nuggets,2026-11-25T03:10:00Z,player_unknown,"[""Kyrie Irving"", 2.5]",Kyrie Irving Under 2.5,bovada,2.65,2.43,0.092,pinnacle converted,4.85,open,,,,,
+55,2026-11-25T02:47:57Z,basketball_nba,Dallas Mavericks @ Denver Nuggets,2026-11-25T03:10:00Z,player_threes,"[""Jamal Murray"", 2.5]",Jamal Murray Under 2.5,novig,2.11,1.97,0.074,pinnacle,7.21,open,,,,,164
+56,2026-11-25T02:47:57Z,basketball_nba,Dallas Mavericks @ Denver Nuggets,2026-11-25T03:10:00Z,player_unknown,"[""P.J. Washington"", 5.5]",P.J. Washington Over 5.5,prophetx,2.53,2.37,0.065,consensus,5.23,open,,,,,
+57,2026-11-25T02:47:57Z,basketball_nba,Dallas Mavericks @ Denver Nuggets,2026-11-25T03:10:00Z,player_unknown,"[""Cooper Flagg"", 34.5]",Cooper Flagg Over 34.5,novig,1.61,1.51,0.065,pinnacle converted,13.11,open,,,,,
+58,2026-11-25T02:47:57Z,basketball_nba,Dallas Mavericks @ Denver Nuggets,2026-11-25T03:10:00Z,player_unknown,"[""Jamal Murray"", 24.5]",Jamal Murray Under 24.5,novig,1.77,1.67,0.061,pinnacle converted,10.39,open,,,,,
+59,2026-11-25T02:47:57Z,basketball_nba,Dallas Mavericks @ Denver Nuggets,2026-11-25T03:10:00Z,player_unknown,"[""Zaccharie Risacher"", 0.5]",Zaccharie Risacher Under 0.5,bovada,3.0,2.84,0.055,consensus,4.0,open,,,,,
+60,2026-11-25T02:47:57Z,basketball_nba,Dallas Mavericks @ Denver Nuggets,2026-11-25T03:10:00Z,player_points,"[""Aaron Gordon"", 13.5]",Aaron Gordon Over 13.5,novig,2.02,1.93,0.046,pinnacle,7.84,open,,,,,165
+61,2026-11-25T02:47:57Z,basketball_nba,Dallas Mavericks @ Denver Nuggets,2026-11-25T03:10:00Z,player_assists,"[""Cooper Flagg"", 6.5]",Cooper Flagg Over 6.5,novig,2.3,2.21,0.041,pinnacle,6.15,open,,,,,166
+62,2026-11-25T02:47:57Z,basketball_nba,Dallas Mavericks @ Denver Nuggets,2026-11-25T03:10:00Z,player_unknown,"[""Christian Braun"", 12.5]",Christian Braun Over 12.5,novig,1.92,1.86,0.031,pinnacle,8.7,open,,,,,
+63,2026-11-25T02:47:57Z,basketball_nba,Dallas Mavericks @ Denver Nuggets,2026-11-25T03:10:00Z,player_unknown,"[""Cameron Johnson"", 12.5]",Cameron Johnson Over 12.5,novig,1.96,1.9,0.029,pinnacle,8.33,open,,,,,
+64,2026-11-25T02:47:57Z,basketball_nba,Dallas Mavericks @ Denver Nuggets,2026-11-25T03:10:00Z,player_unknown,"[""Cooper Flagg"", 23.5]",Cooper Flagg Under 23.5,novig,2.11,2.05,0.027,pinnacle,7.21,open,,,,,
+65,2026-11-25T02:47:57Z,basketball_nba,Dallas Mavericks @ Denver Nuggets,2026-11-25T03:10:00Z,player_unknown,"[""Nikola Jokic"", 25.5]",Nikola Jokic Over 25.5,novig,2.02,1.98,0.022,pinnacle,7.84,open,,,,,
+66,2026-11-25T15:52:04Z,basketball_ncaab,Northern Iowa Panthers @ Charlotte 49ers,2026-11-25T16:00:00Z,totals,144.5,Under 144.5,novig,1.89,1.82,0.038,pinnacle,8.99,open,,,,,
+67,2026-11-25T15:52:04Z,basketball_ncaab,Rice Owls @ Ohio Bobcats,2026-11-25T16:00:00Z,totals,152.5,Under 152.5,prophetx,2.27,2.21,0.031,pinnacle,6.3,open,,,,,
+68,2026-11-25T15:52:04Z,basketball_ncaab,Northern Iowa Panthers @ Charlotte 49ers,2026-11-25T16:00:00Z,spreads,10.5,Northern Iowa Panthers +10.5,novig,1.71,1.67,0.026,pinnacle,11.27,open,,,,,
+69,2026-11-25T16:46:10Z,basketball_ncaab,N Colorado Bears @ Detroit Mercy Titans,2026-11-25T17:30:00Z,spreads,6.5,Detroit Mercy Titans +6.5,novig,1.82,1.74,0.045,pinnacle,9.76,open,,,,,167
+70,2026-11-25T16:46:10Z,basketball_ncaab,N Colorado Bears @ Detroit Mercy Titans,2026-11-25T17:30:00Z,totals,146.5,Under 146.5,novig,2.11,2.06,0.025,pinnacle,7.21,open,,,,,
+71,2026-11-25T16:49:07Z,soccer_uefa_champs_league,Villarreal @ Slavia Praha,2026-11-25T17:45:00Z,h2h,null,Villarreal,bovada,2.35,2.27,0.033,pinnacle,5.93,open,,,,,
+72,2026-11-30T23:00:29Z,basketball_ncaab,Florida A&M Rattlers @ Kennesaw St Owls,2026-12-01T00:00:00Z,totals,155.5,Under 155.5,novig,2.02,1.96,0.033,pinnacle,7.84,open,,,,,
+73,2026-11-30T23:00:29Z,basketball_ncaab,Chicago St Cougars @ Evansville Purple Aces,2026-12-01T01:00:00Z,spreads,8.5,Chicago St Cougars +8.5,novig,1.89,1.83,0.034,pinnacle,8.99,open,,,,,
+74,2026-11-30T23:00:29Z,basketball_ncaab,Lindenwood Lions @ Missouri St Bears,2026-12-01T01:00:00Z,spreads,9.5,Lindenwood Lions +9.5,novig,1.83,1.78,0.031,pinnacle,9.64,open,,,,,
+75,2026-11-30T23:00:29Z,basketball_ncaab,Washington St Cougars @ Murray St Racers,2026-12-01T01:00:00Z,spreads,12.5,Washington St Cougars +12.5,novig,1.79,1.74,0.031,pinnacle,10.13,open,,,,,
+76,2026-11-30T23:00:29Z,basketball_ncaab,Western Illinois Leathernecks @ Houston Christian Huskies,2026-12-01T01:00:00Z,spreads,15.5,Western Illinois Leathernecks +15.5,novig,1.72,1.68,0.025,pinnacle,11.11,open,,,,,
+77,2026-11-30T23:00:29Z,basketball_ncaab,Western Illinois Leathernecks @ Houston Christian Huskies,2026-12-01T01:00:00Z,totals,136.5,Over 136.5,novig,2.11,2.06,0.025,pinnacle,7.21,open,,,,,
+78,2026-11-30T23:00:29Z,basketball_ncaab,Lindenwood Lions @ Missouri St Bears,2026-12-01T01:00:00Z,totals,140.5,Over 140.5,novig,2.02,1.98,0.021,pinnacle,7.84,open,,,,,
+79,2026-12-02T01:46:43Z,basketball_ncaab,New Orleans Privateers @ Arizona Wildcats,2026-12-02T02:00:00Z,spreads,-36.5,Arizona Wildcats -36.5,novig,2.0,1.9309,0.0358,"pinnacle, others 50%(15)",8.0,open,,,,,
+80,2026-12-02T01:46:43Z,basketball_ncaab,UTEP Miners @ Colorado Buffaloes,2026-12-02T02:00:00Z,spreads,-8.5,Colorado Buffaloes -8.5,novig,2.06,2.0055,0.0272,"pinnacle, others 49%(18)",7.55,open,,,,,
+81,2026-12-02T01:46:43Z,basketball_ncaab,Wisconsin Badgers @ Northwestern Wildcats,2026-12-02T02:00:00Z,totals,140.5,Under 140.5,novig,1.98,1.9348,0.0234,"pinnacle, others 51%(9)",8.16,open,,,,,
+82,2026-12-02T01:46:43Z,basketball_ncaab,Syracuse Orange @ Oklahoma Sooners,2026-12-02T02:00:00Z,h2h,null,Oklahoma Sooners,novig,1.52,1.4864,0.0226,"pinnacle, others 67%(22)",15.38,open,,,,,
+83,2026-12-02T01:46:43Z,basketball_ncaab,Ole Miss Rebels @ Virginia Tech Hokies,2026-12-02T02:05:00Z,h2h,null,Ole Miss Rebels,novig,2.17,2.1214,0.0229,"pinnacle, others 46%(23)",6.84,open,,,,,
+84,2026-12-02T01:46:43Z,basketball_ncaab,Hawai'i Rainbow Warriors @ San Diego Toreros,2026-12-02T02:30:00Z,spreads,-5.5,San Diego Toreros -5.5,novig,2.04,2.0,0.02,"pinnacle, others 50%(19)",7.69,open,,,,,
+85,2026-12-02T01:46:43Z,basketball_ncaab,Oregon Ducks @ UCLA Bruins,2026-12-02T03:00:00Z,totals,145.5,Under 145.5,novig,2.04,1.9722,0.0344,"pinnacle, others 50%(13)",7.69,open,,,,,
+86,2026-12-02T01:46:43Z,basketball_ncaab,Vanderbilt Commodores @ Notre Dame Fighting Irish,2026-12-03T00:15:00Z,h2h,null,Vanderbilt Commodores,novig,1.38,1.3245,0.0419,consensus(16),20.0,open,,,,,
