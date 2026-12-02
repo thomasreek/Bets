@@ -6,103 +6,24 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 78 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.45 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 61 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
-| Converted / ladder | 8 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 9 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.93 |  |  |
-| Main lines | 41 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.45 | +0.6% (15/25) | -0.2% (11/25) |
-| Props | 37 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 45 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.38 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 26 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
-| Edge 8%+ | 7 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
-| basketball_nba | 34 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_ncaab | 38 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
-| icehockey_nhl | 4 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.14 | -11.6% (0/1) | -10.7% (0/1) |
-| soccer_uefa_champs_league | 2 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
-| book: bovada | 11 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
-| book: novig | 62 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.60 | +0.7% (15/24) | -0.2% (11/24) |
-| book: prophetx | 5 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
+| **All** | 8 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| Pinnacle exact line | 7 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| Other-books average | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| Main lines | 8 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| Edge under 4% | 7 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| Edge 4-8% | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| basketball_ncaab | 8 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: novig | 8 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 78 | Mon 30 Nov 7:00 PM CST | Lindenwood Lions @ Missouri St Bears | Over 140.5 | novig | 2.02 | 1.98 | +2.1% | exact | open |  |  |  |
-| 77 | Mon 30 Nov 7:00 PM CST | Western Illinois Leathernecks @ Houston Christian Huskies | Over 136.5 | novig | 2.11 | 2.06 | +2.5% | exact | open |  |  |  |
-| 76 | Mon 30 Nov 7:00 PM CST | Western Illinois Leathernecks @ Houston Christian Huskies | Western Illinois Leathernecks +15.5 | novig | 1.72 | 1.68 | +2.5% | exact | open |  |  |  |
-| 75 | Mon 30 Nov 7:00 PM CST | Washington St Cougars @ Murray St Racers | Washington St Cougars +12.5 | novig | 1.79 | 1.74 | +3.1% | exact | open |  |  |  |
-| 74 | Mon 30 Nov 7:00 PM CST | Lindenwood Lions @ Missouri St Bears | Lindenwood Lions +9.5 | novig | 1.83 | 1.78 | +3.1% | exact | open |  |  |  |
-| 73 | Mon 30 Nov 7:00 PM CST | Chicago St Cougars @ Evansville Purple Aces | Chicago St Cougars +8.5 | novig | 1.89 | 1.83 | +3.4% | exact | open |  |  |  |
-| 72 | Mon 30 Nov 6:00 PM CST | Florida A&M Rattlers @ Kennesaw St Owls | Under 155.5 | novig | 2.02 | 1.96 | +3.3% | exact | open |  |  |  |
-| 71 | Wed 25 Nov 11:45 AM CST | Villarreal @ Slavia Praha | Villarreal | bovada | 2.35 | 2.27 | +3.3% | exact | open |  |  |  |
-| 70 | Wed 25 Nov 11:30 AM CST | N Colorado Bears @ Detroit Mercy Titans | Under 146.5 | novig | 2.11 | 2.06 | +2.5% | exact | open |  |  |  |
-| 69 | Wed 25 Nov 11:30 AM CST | N Colorado Bears @ Detroit Mercy Titans | Detroit Mercy Titans +6.5 | novig | 1.82 | 1.74 | +4.5% | exact | open |  |  | #167 |
-| 68 | Wed 25 Nov 10:00 AM CST | Northern Iowa Panthers @ Charlotte 49ers | Northern Iowa Panthers +10.5 | novig | 1.71 | 1.67 | +2.6% | exact | open |  |  |  |
-| 67 | Wed 25 Nov 10:00 AM CST | Rice Owls @ Ohio Bobcats | Under 152.5 | prophetx | 2.27 | 2.21 | +3.1% | exact | open |  |  |  |
-| 66 | Wed 25 Nov 10:00 AM CST | Northern Iowa Panthers @ Charlotte 49ers | Under 144.5 | novig | 1.89 | 1.82 | +3.8% | exact | open |  |  |  |
-| 65 | Tue 24 Nov 9:10 PM CST | Dallas Mavericks @ Denver Nuggets | Nikola Jokic Over 25.5 | novig | 2.02 | 1.98 | +2.2% | exact | open |  |  |  |
-| 64 | Tue 24 Nov 9:10 PM CST | Dallas Mavericks @ Denver Nuggets | Cooper Flagg Under 23.5 | novig | 2.11 | 2.05 | +2.7% | exact | open |  |  |  |
-| 63 | Tue 24 Nov 9:10 PM CST | Dallas Mavericks @ Denver Nuggets | Cameron Johnson Over 12.5 | novig | 1.96 | 1.90 | +2.9% | exact | open |  |  |  |
-| 62 | Tue 24 Nov 9:10 PM CST | Dallas Mavericks @ Denver Nuggets | Christian Braun Over 12.5 | novig | 1.92 | 1.86 | +3.1% | exact | open |  |  |  |
-| 61 | Tue 24 Nov 9:10 PM CST | Dallas Mavericks @ Denver Nuggets | Cooper Flagg Over 6.5 | novig | 2.30 | 2.21 | +4.1% | exact | open |  |  | #166 |
-| 60 | Tue 24 Nov 9:10 PM CST | Dallas Mavericks @ Denver Nuggets | Aaron Gordon Over 13.5 | novig | 2.02 | 1.93 | +4.6% | exact | open |  |  | #165 |
-| 59 | Tue 24 Nov 9:10 PM CST | Dallas Mavericks @ Denver Nuggets | Zaccharie Risacher Under 0.5 | bovada | 3.00 | 2.84 | +5.5% | consensus | open |  |  |  |
-| 58 | Tue 24 Nov 9:10 PM CST | Dallas Mavericks @ Denver Nuggets | Jamal Murray Under 24.5 | novig | 1.77 | 1.67 | +6.1% | converted | open |  |  |  |
-| 57 | Tue 24 Nov 9:10 PM CST | Dallas Mavericks @ Denver Nuggets | Cooper Flagg Over 34.5 | novig | 1.61 | 1.51 | +6.5% | converted | open |  |  |  |
-| 56 | Tue 24 Nov 9:10 PM CST | Dallas Mavericks @ Denver Nuggets | P.J. Washington Over 5.5 | prophetx | 2.53 | 2.37 | +6.5% | consensus | open |  |  |  |
-| 55 | Tue 24 Nov 9:10 PM CST | Dallas Mavericks @ Denver Nuggets | Jamal Murray Under 2.5 | novig | 2.11 | 1.97 | +7.4% | exact | open |  |  | #164 |
-| 54 | Tue 24 Nov 9:10 PM CST | Dallas Mavericks @ Denver Nuggets | Kyrie Irving Under 2.5 | bovada | 2.65 | 2.43 | +9.2% | converted | open |  |  |  |
-| 53 | Tue 24 Nov 9:10 PM CST | Dallas Mavericks @ Denver Nuggets | Nikola Jokic Over 49.5 | novig | 2.33 | 2.11 | +10.3% | converted | open |  |  |  |
-| 52 | Tue 24 Nov 9:30 PM CST | VCU Rams @ Colorado St Rams | Colorado St Rams +6.5 | novig | 1.96 | 1.92 | +2.4% | exact | won | +0.8% | +0.8% |  |
-| 51 | Tue 24 Nov 9:30 PM CST | Oregon Ducks @ St. John's Red Storm | Under 156.5 | novig | 2.06 | 1.97 | +4.8% | exact | lost | -0.9% | +1.7% | #163 |
-| 50 | Tue 24 Nov 9:30 PM CST | VCU Rams @ Colorado St Rams | Over 149.5 | novig | 2.08 | 1.98 | +5.2% | exact | won | +2.8% | +3.6% | #162 |
-| 49 | Tue 24 Nov 7:10 PM CST | Vegas Golden Knights @ Edmonton Oilers | Trevor Connelly Under 0.5 | novig | 1.72 | 1.68 | +2.1% | exact | open |  |  |  |
-| 48 | Tue 24 Nov 7:10 PM CST | Vegas Golden Knights @ Edmonton Oilers | Under 5.5 | novig | 2.78 | 2.70 | +3.0% | exact | lost | -11.6% | -10.7% |  |
-| 47 | Tue 24 Nov 7:10 PM CST | Vegas Golden Knights @ Edmonton Oilers | Ivan Barbashev Under 0.5 | novig | 1.64 | 1.57 | +4.5% | exact | open |  |  |  |
-| 46 | Tue 24 Nov 7:10 PM CST | Vegas Golden Knights @ Edmonton Oilers | Connor McDavid Under 1.5 | novig | 2.08 | 1.97 | +5.9% | exact | open |  |  |  |
-| 45 | Tue 24 Nov 7:10 PM CST | Boston Celtics @ Washington Wizards | AJ Dybantsa Over 2.5 | bovada | 1.77 | 1.73 | +2.2% | exact | open |  |  |  |
-| 44 | Tue 24 Nov 7:10 PM CST | Boston Celtics @ Washington Wizards | Kyshawn George Under 2.5 | prophetx | 1.74 | 1.71 | +2.3% | exact | open |  |  |  |
-| 43 | Tue 24 Nov 7:10 PM CST | Boston Celtics @ Washington Wizards | Trae Young Under 2.5 | novig | 1.80 | 1.75 | +2.6% | exact | open |  |  |  |
-| 42 | Tue 24 Nov 7:10 PM CST | Boston Celtics @ Washington Wizards | Paul George Under 2.5 | novig | 2.27 | 2.21 | +2.8% | exact | open |  |  |  |
-| 41 | Tue 24 Nov 7:10 PM CST | Boston Celtics @ Washington Wizards | Kyshawn George Over 14.5 | novig | 1.98 | 1.92 | +3.1% | exact | open |  |  |  |
-| 40 | Tue 24 Nov 7:10 PM CST | Boston Celtics @ Washington Wizards | Bilal Coulibaly Over 6.5 | novig | 2.13 | 2.03 | +4.9% | exact | open |  |  |  |
-| 39 | Tue 24 Nov 7:10 PM CST | Boston Celtics @ Washington Wizards | Derrick White Over 4.5 | bovada | 2.00 | 1.90 | +5.0% | exact | open |  |  |  |
-| 38 | Tue 24 Nov 7:10 PM CST | Boston Celtics @ Washington Wizards | Sam Hauser Over 1.5 | novig | 1.71 | 1.63 | +5.0% | consensus | open |  |  |  |
-| 37 | Tue 24 Nov 7:10 PM CST | Boston Celtics @ Washington Wizards | Trae Young Over 7.5 | novig | 2.13 | 2.02 | +5.5% | exact | open |  |  | #159 |
-| 36 | Tue 24 Nov 7:10 PM CST | Boston Celtics @ Washington Wizards | Trae Young Under 1.5 | bovada | 2.75 | 2.60 | +5.8% | exact | open |  |  |  |
-| 35 | Tue 24 Nov 7:10 PM CST | Boston Celtics @ Washington Wizards | Alex Sarr Over 9.5 | novig | 2.20 | 2.08 | +5.8% | exact | open |  |  | #158 |
-| 34 | Tue 24 Nov 7:10 PM CST | Boston Celtics @ Washington Wizards | Hugo Gonzalez Over 5.5 | novig | 2.22 | 2.10 | +5.8% | consensus | open |  |  |  |
-| 33 | Tue 24 Nov 7:10 PM CST | Boston Celtics @ Washington Wizards | Payton Pritchard Over 4.5 | bovada | 2.45 | 2.30 | +6.3% | converted | open |  |  |  |
-| 32 | Tue 24 Nov 7:10 PM CST | Boston Celtics @ Washington Wizards | Neemias Queta Over 8.5 | novig | 2.00 | 1.87 | +6.8% | exact | open |  |  | #157 |
-| 31 | Tue 24 Nov 7:10 PM CST | Boston Celtics @ Washington Wizards | Anthony Davis Over 21.5 | novig | 2.25 | 2.07 | +8.5% | exact | open |  |  | #160 |
-| 30 | Tue 24 Nov 7:10 PM CST | Boston Celtics @ Washington Wizards | Neemias Queta Under 1.5 | bovada | 2.55 | 2.34 | +9.2% | consensus | open |  |  |  |
-| 29 | Tue 24 Nov 7:10 PM CST | Boston Celtics @ Washington Wizards | Sam Hauser Under 1.5 | bovada | 2.65 | 2.43 | +9.2% | consensus | open |  |  |  |
-| 28 | Tue 24 Nov 7:10 PM CST | Boston Celtics @ Washington Wizards | Sam Hauser Over 3.5 | novig | 2.99 | 2.73 | +9.6% | consensus | open |  |  |  |
-| 27 | Tue 24 Nov 7:10 PM CST | Boston Celtics @ Washington Wizards | Kyshawn George Under 3.5 | bovada | 2.50 | 2.21 | +13.1% | converted | open |  |  |  |
-| 26 | Tue 24 Nov 7:00 PM CST | Clemson Tigers @ Washington Huskies | Washington Huskies +2.5 | novig | 1.87 | 1.82 | +2.8% | exact | won | -1.9% | -2.3% |  |
-| 25 | Tue 24 Nov 7:00 PM CST | Clemson Tigers @ Washington Huskies | Over 150.5 | novig | 2.02 | 1.94 | +3.9% | exact | lost | +2.9% | +1.3% | #161 |
-| 24 | Tue 24 Nov 7:00 PM CST | Lipscomb Bisons @ Auburn Tigers | Auburn Tigers -24.5 | novig | 1.89 | 1.84 | +2.5% | exact | won | +0.6% | -1.0% |  |
-| 23 | Tue 24 Nov 7:00 PM CST | Bucknell Bison @ Cornell Big Red | Bucknell Bison +13.5 | novig | 1.74 | 1.70 | +2.5% | exact | lost | -0.7% | -0.9% |  |
-| 22 | Tue 24 Nov 7:00 PM CST | Florida A&M Rattlers @ South Alabama Jaguars | South Alabama Jaguars -16.5 | novig | 1.82 | 1.76 | +3.2% | exact | won | -0.7% | -0.1% |  |
-| 21 | Tue 24 Nov 7:00 PM CST | Army Knights @ Air Force Falcons | Under 154.5 | novig | 2.13 | 2.05 | +3.8% | exact | lost | +3.8% | +3.8% |  |
-| 20 | Tue 24 Nov 7:00 PM CST | Green Bay Phoenix @ UMKC Kangaroos | Green Bay Phoenix -4.5 | novig | 2.94 | 2.78 | +5.8% | converted | won |  |  |  |
-| 19 | Tue 24 Nov 6:30 PM CST | High Point Panthers @ Duquesne Dukes | Over 140.5 | novig | 1.92 | 1.88 | +2.3% | exact | won | +0.8% | -2.5% |  |
-| 18 | Tue 24 Nov 6:30 PM CST | Fort Wayne Mastodons @ SE Missouri St Redhawks | SE Missouri St Redhawks -2.5 | novig | 1.87 | 1.83 | +2.3% | exact | lost | -0.4% | -0.4% |  |
-| 17 | Tue 24 Nov 6:30 PM CST | Alcorn St Braves @ Louisiana Tech Bulldogs | Louisiana Tech Bulldogs -15.5 | novig | 1.90 | 1.84 | +3.1% | exact | won | +0.7% | -0.1% |  |
-| 16 | Tue 24 Nov 6:30 PM CST | Fort Wayne Mastodons @ SE Missouri St Redhawks | Over 149.5 | novig | 2.00 | 1.94 | +3.1% | exact | won | +2.5% | +0.5% |  |
-| 15 | Tue 24 Nov 6:30 PM CST | Houston Christian Huskies @ UL Monroe Warhawks | Over 149.5 | novig | 2.02 | 1.93 | +4.5% | exact | lost | +4.7% | +0.7% | #156 |
-| 14 | Tue 24 Nov 6:11 PM CST | Detroit Pistons @ Orlando Magic | Jalen Suggs Over 3.5 | novig | 2.04 | 2.00 | +2.0% | exact | ungraded |  |  |  |
-| 13 | Tue 24 Nov 6:11 PM CST | Detroit Pistons @ Orlando Magic | Ausar Thompson Over 7.5 | prophetx | 1.78 | 1.69 | +5.3% | converted | ungraded |  |  |  |
-| 12 | Tue 24 Nov 3:30 PM CST | Illinois St Redbirds @ Tulsa Golden Hurricane | Over 144.5 | novig | 2.17 | 2.13 | +2.0% | exact | won | +2.5% | +1.9% |  |
-| 11 | Tue 24 Nov 3:00 PM CST | New Haven Chargers @ Lindenwood Lions | Under 134.5 | novig | 1.92 | 1.87 | +2.5% | exact | open | +2.1% | -3.0% |  |
-| 10 | Tue 24 Nov 2:30 PM CST | Arkansas St Red Wolves @ Long Beach St 49ers | Arkansas St Red Wolves -3.5 | novig | 1.82 | 1.75 | +3.9% | exact | won | +2.5% | +1.5% | #155 |
-| 9 | Tue 24 Nov 2:00 PM CST | Miami Hurricanes @ TCU Horned Frogs | Miami Hurricanes +4.5 | bovada | 1.28 | 1.25 | +2.4% | consensus | lost |  |  |  |
-| 8 | Tue 24 Nov 2:00 PM CST | North Dakota Fighting Hawks @ Detroit Mercy Titans | North Dakota Fighting Hawks -2.5 | novig | 1.71 | 1.66 | +2.8% | exact | won | -0.2% | -1.5% |  |
-| 7 | Tue 24 Nov 2:00 PM CST | Tennessee Volunteers @ Maryland Terrapins | Under 149.5 | novig | 1.87 | 1.80 | +4.0% | exact | won | -2.4% | -1.3% | #154 |
-| 6 | Tue 24 Nov 1:30 PM CST | Ole Miss Rebels @ BYU Cougars | BYU Cougars +10.5 | novig | 1.30 | 1.27 | +2.2% | consensus | won |  |  |  |
-| 5 | Tue 24 Nov 1:30 PM CST | Ole Miss Rebels @ BYU Cougars | Under 158.5 | novig | 1.92 | 1.86 | +3.0% | exact | won | +2.3% | -2.4% |  |
-| 4 | Tue 24 Nov 2:00 PM CST | AEK Athens @ Como | Over 3.5 | prophetx | 2.03 | 1.94 | +4.7% | exact | lost | -0.4% | -0.3% | #153 |
-| 3 | Tue 24 Nov 12:30 PM CST | Pittsburgh Panthers @ Oklahoma Sooners | Over 147.5 | novig | 1.92 | 1.87 | +2.5% | exact | lost | +2.0% | +1.4% |  |
-| 2 | Tue 24 Nov 12:30 PM CST | UIC Flames @ Rice Owls | Under 142.5 | novig | 2.15 | 2.08 | +3.2% | exact | won | +3.7% | +4.7% |  |
-| 1 | Tue 24 Nov 10:00 AM CST | New Mexico St Aggies @ Ohio Bobcats | Under 151.5 | novig | 1.79 | 1.75 | +2.1% | exact | open | -0.2% | -1.6% |  |
+| 8 | Wed 2 Dec 6:15 PM CST | Vanderbilt Commodores @ Notre Dame Fighting Irish | Vanderbilt Commodores | novig | 1.38 | 1.32 | +4.2% | consensus | open |  |  |  |
+| 7 | Tue 1 Dec 9:00 PM CST | Oregon Ducks @ UCLA Bruins | Under 145.5 | novig | 2.04 | 1.97 | +3.4% | exact | open |  |  |  |
+| 6 | Tue 1 Dec 8:30 PM CST | Hawai'i Rainbow Warriors @ San Diego Toreros | San Diego Toreros -5.5 | novig | 2.04 | 2.00 | +2.0% | exact | open |  |  |  |
+| 5 | Tue 1 Dec 8:05 PM CST | Ole Miss Rebels @ Virginia Tech Hokies | Ole Miss Rebels | novig | 2.17 | 2.12 | +2.3% | exact | open |  |  |  |
+| 4 | Tue 1 Dec 8:00 PM CST | Syracuse Orange @ Oklahoma Sooners | Oklahoma Sooners | novig | 1.52 | 1.49 | +2.3% | exact | open |  |  |  |
+| 3 | Tue 1 Dec 8:00 PM CST | Wisconsin Badgers @ Northwestern Wildcats | Under 140.5 | novig | 1.98 | 1.93 | +2.3% | exact | open |  |  |  |
+| 2 | Tue 1 Dec 8:00 PM CST | UTEP Miners @ Colorado Buffaloes | Colorado Buffaloes -8.5 | novig | 2.06 | 2.01 | +2.7% | exact | open |  |  |  |
+| 1 | Tue 1 Dec 8:00 PM CST | New Orleans Privateers @ Arizona Wildcats | Arizona Wildcats -36.5 | novig | 2.00 | 1.93 | +3.6% | exact | open |  |  |  |
