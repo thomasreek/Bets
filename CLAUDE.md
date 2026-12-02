@@ -6,6 +6,7 @@ See README.md for how betfinder works. These are the standing preferences for sc
 
 - **API key:** use the 20K Odds API key, the one starting `9ef4cfcd` (`ODDS_API_KEY`). Never print or commit the full key.
 - **Books:** always pass `--books mine`.
+- **Unit:** $8 to win. Pass `--unit 8` so the stake column is the stake that wins $8, and quote that stake for each recommended bet.
 - **Times:** show game times in Houston time (`America/Chicago`, the default; don't override `BETFINDER_TZ`).
 - **Edge bars.** Only recommend bets at or above these. Show anything below as a pass, not a bet.
 
@@ -15,7 +16,7 @@ See README.md for how betfinder works. These are the standing preferences for sc
   | College basketball (NCAAB) | 4%+ |
   | Player props | 5%+ |
 
-  Example: `python -m betfinder scan --sports basketball_ncaab --markets h2h,spreads,totals --books mine`.
+  Example: `python -m betfinder scan --sports basketball_ncaab --markets h2h,spreads,totals --books mine --unit 8`.
   Scan with the default `--min-ev` so the paper log still records everything. Apply the bars when reporting.
 - Say when a bet's fair price comes from the other books' average (`fair from consensus`) rather than Pinnacle. It is a weaker estimate.
 - Give how long until tip-off when games start soon.
