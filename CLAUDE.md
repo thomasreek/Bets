@@ -27,12 +27,13 @@ See README.md for how betfinder works. These are the standing preferences for sc
 
 List the bets that clear the bars in one table, soonest tip-off first, with these columns:
 
-| Bet | Book | Price now | Price as % | Fair chance | Take it down to | Stake to win $8 | Tip (CST) |
-|---|---|---|---|---|---|---|---|
-| UMES/Stony Brook **Under 131.5** | ProphetX | +110 | 47.6% | 50.7% | **+109 (47.8%)** | $7.42 | 5:31 PM |
+| Bet | Book | Price now | Price as % | Fair chance | Edge | Take it down to | Stake to win $8 | Tip (CST) |
+|---|---|---|---|---|---|---|---|---|
+| UMES/Stony Brook **Under 131.5** | ProphetX | +110 | 47.6% | 50.7% | 5.4% | **+109 (47.8%)** | $7.42 | 5:31 PM |
 
 - **Price now / Price as %:** the book's displayed price, before fees, in American odds and as its implied chance (1 / decimal odds).
 - **Fair chance:** 1 / fair odds from the scan (Pinnacle de-vigged, converted or consensus).
+- **Edge:** the scan's EV after fees (fair chance × net decimal odds − 1).
 - **Take it down to:** the worst price that still clears the bar, in American odds and as %. Net decimal odds needed = (1 + bar) × fair odds. For ProphetX, convert back to the displayed price by adding its 2% fee on winnings: displayed = 1 + (net − 1) / 0.98. Read exact fair odds from `paper_log.csv`, not the rounded scan output.
 - **Stake to win $8:** at the current price, after fees.
 - The bar used: the table above, 5% for converted lines (`converted` in the source), and 3% for sports without their own bar.
