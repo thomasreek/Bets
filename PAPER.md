@@ -6,28 +6,36 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 78 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.45 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 61 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| **All** | 86 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 68 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
 | Converted / ladder | 8 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 9 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.93 |  |  |
-| Main lines | 41 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.45 | +0.6% (15/25) | -0.2% (11/25) |
+| Other-books average | 10 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
+| Main lines | 49 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
 | Props | 37 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 45 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.38 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 26 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
+| Edge under 4% | 52 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge 4-8% | 27 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
 | Edge 8%+ | 7 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
 | basketball_nba | 34 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_ncaab | 38 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
-| icehockey_nhl | 4 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.14 | -11.6% (0/1) | -10.7% (0/1) |
+| basketball_ncaab | 46 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
+| icehockey_nhl | 4 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
 | soccer_uefa_champs_league | 2 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 | book: bovada | 11 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
-| book: novig | 62 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.60 | +0.7% (15/24) | -0.2% (11/24) |
+| book: novig | 70 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
 | book: prophetx | 5 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 86 | Wed 2 Dec 6:15 PM CST | Vanderbilt Commodores @ Notre Dame Fighting Irish | Vanderbilt Commodores | novig | 1.38 | 1.32 | +4.2% | consensus | open |  |  |  |
+| 85 | Tue 1 Dec 9:00 PM CST | Oregon Ducks @ UCLA Bruins | Under 145.5 | novig | 2.04 | 1.97 | +3.4% | exact | open |  |  |  |
+| 84 | Tue 1 Dec 8:30 PM CST | Hawai'i Rainbow Warriors @ San Diego Toreros | San Diego Toreros -5.5 | novig | 2.04 | 2.00 | +2.0% | exact | open |  |  |  |
+| 83 | Tue 1 Dec 8:05 PM CST | Ole Miss Rebels @ Virginia Tech Hokies | Ole Miss Rebels | novig | 2.17 | 2.12 | +2.3% | exact | open |  |  |  |
+| 82 | Tue 1 Dec 8:00 PM CST | Syracuse Orange @ Oklahoma Sooners | Oklahoma Sooners | novig | 1.52 | 1.49 | +2.3% | exact | open |  |  |  |
+| 81 | Tue 1 Dec 8:00 PM CST | Wisconsin Badgers @ Northwestern Wildcats | Under 140.5 | novig | 1.98 | 1.93 | +2.3% | exact | open |  |  |  |
+| 80 | Tue 1 Dec 8:00 PM CST | UTEP Miners @ Colorado Buffaloes | Colorado Buffaloes -8.5 | novig | 2.06 | 2.01 | +2.7% | exact | open |  |  |  |
+| 79 | Tue 1 Dec 8:00 PM CST | New Orleans Privateers @ Arizona Wildcats | Arizona Wildcats -36.5 | novig | 2.00 | 1.93 | +3.6% | exact | open |  |  |  |
 | 78 | Mon 30 Nov 7:00 PM CST | Lindenwood Lions @ Missouri St Bears | Over 140.5 | novig | 2.02 | 1.98 | +2.1% | exact | open |  |  |  |
 | 77 | Mon 30 Nov 7:00 PM CST | Western Illinois Leathernecks @ Houston Christian Huskies | Over 136.5 | novig | 2.11 | 2.06 | +2.5% | exact | open |  |  |  |
 | 76 | Mon 30 Nov 7:00 PM CST | Western Illinois Leathernecks @ Houston Christian Huskies | Western Illinois Leathernecks +15.5 | novig | 1.72 | 1.68 | +2.5% | exact | open |  |  |  |
