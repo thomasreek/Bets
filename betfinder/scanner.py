@@ -69,8 +69,9 @@ BOOK_PRESETS: dict[str, tuple[tuple[str, ...], str]] = {
 FEE_RATES: dict[str, float] = {"kalshi": 0.07}
 
 
-# Commission charged on net winnings (shown on ProphetX trade slips).
-WINNINGS_FEES: dict[str, float] = {"prophetx": 0.02}
+# Commission charged on net winnings. ProphetX shows 2% on its trade slips. Novig's slips
+# pay about 3% less profit than the displayed price implies (7 slips, Dec 2026).
+WINNINGS_FEES: dict[str, float] = {"prophetx": 0.02, "novig": 0.03}
 
 
 def net_odds(book: str, odds: float) -> float:

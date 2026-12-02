@@ -164,7 +164,7 @@ class ConsensusSanityTest(unittest.TestCase):
 class FeeTest(unittest.TestCase):
     def test_kalshi_fee_lowers_odds(self):
         from betfinder.scanner import net_odds
-        self.assertEqual(net_odds("novig", 2.0), 2.0)
+        self.assertEqual(net_odds("polymarket_us", 2.0), 2.0)
         # 50c contract + 0.07*0.25 = 1.75c fee -> 1/0.5175
         self.assertAlmostEqual(net_odds("kalshi", 2.0), 1 / 0.5175)
 
@@ -335,6 +335,11 @@ class PropConversionTest(unittest.TestCase):
 
 
 class WinningsFeeTest(unittest.TestCase):
+    def test_novig_three_percent_on_winnings(self):
+        from betfinder.scanner import net_odds
+        # Bucknell +6.5 slip: 49.5% shown, $8.10 staked, pays $16.11.
+        self.assertAlmostEqual(8.10 * net_odds("novig", 1 / 0.495), 16.11, delta=0.02)
+
     def test_prophetx_two_percent_on_winnings(self):
         from betfinder.scanner import net_odds
         self.assertAlmostEqual(net_odds("prophetx", 2.46), 1 + 1.46 * 0.98)
