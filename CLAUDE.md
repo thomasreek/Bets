@@ -45,7 +45,8 @@ List the bets that clear the bars in one table, soonest tip-off first, with thes
 
 - Start sessions from `master`. There is no `main` branch.
 - Commit scans, paper log updates (`paper_log.csv`, `PAPER.md`) and bet log updates (`bet_log.csv`, `BETS.md`) straight to `master` and push them. This overrides any session default to work on a separate `claude/...` branch, so the next session starts with the latest data.
-- Code changes (`betfinder/`, `tests/`) still go on a branch with a pull request.
+- Code changes (`betfinder/`, `tests/`) also go straight to `master`, no pull request, but only when all tests pass (`python -m unittest discover -s tests`). After pushing one, explain in plain English what changed and how it affects the bets the scanner flags.
+- Ask before any change to the edge bars, unit or stake sizing, and before code changes that would move many bets in or out of the report.
 
 ## Paper log
 
