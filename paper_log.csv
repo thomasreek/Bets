@@ -298,3 +298,4 @@ id,logged,sport_key,event,start,market,line,selection,book,odds,fair_odds,ev,sou
 297,2026-12-05T00:33:51Z,americanfootball_ncaaf,North Dakota State Bison @ New Mexico Lobos,2026-12-05T02:00:00Z,totals,46.5,Under 46.5,polymarket_us,1.39,1.347,0.0319,consensus(7),20.0,open,,,,,
 298,2026-12-05T00:33:51Z,americanfootball_ncaaf,North Dakota State Bison @ New Mexico Lobos,2026-12-05T02:00:00Z,spreads,-1.5,North Dakota State Bison +1.5,polymarket_us,4.17,4.0675,0.0252,consensus(9),2.52,open,,,,,
 299,2026-12-05T13:46:15Z,soccer_italy_serie_b,Ascoli @ Mantova,2026-12-05T14:00:00Z,totals,3.0,Under 3,bovada,1.77,1.7338,0.0209,pinnacle,10.39,open,,,,,
+300,2026-12-05T14:43:49Z,soccer_england_league1,Oxford United @ Peterborough United,2026-12-05T15:00:00Z,totals,3.0,Under 3,betus,1.92,1.8722,0.0255,"pinnacle, others 52%(4)",8.7,open,,,,,
