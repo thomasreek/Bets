@@ -21,6 +21,9 @@ See README.md for how betfinder works. These are the standing preferences for sc
 - Say when a bet's fair price comes from the other books' average (`fair from consensus`) rather than Pinnacle. It is a weaker estimate.
 - Give how long until tip-off when games start soon.
 - **Include alternate lines and props.** A scan for tonight is two runs: the main-line scan above, then `python -m betfinder scan --props --sports <tonight's sports> --hours <until 6 AM> --books mine --unit 8` (about 15 credits a game; check the estimate and say it). Report them together, one bet per side of a market (the best book), with Pinnacle-exact props first and props priced from a ladder or the other books' average marked as weaker.
+- **Soccer.** Scan main lines only (no `--props`) for these 16 leagues, about 144 credits, and report only games kicking off in the window asked for:
+  `python -m betfinder scan --sports soccer_epl,soccer_spain_la_liga,soccer_italy_serie_a,soccer_germany_bundesliga,soccer_france_ligue_one,soccer_uefa_champs_league,soccer_uefa_europa_league,soccer_uefa_europa_conference_league,soccer_efl_champ,soccer_usa_mls,soccer_mexico_ligamx,soccer_italy_serie_b,soccer_england_league1,soccer_germany_bundesliga2,soccer_netherlands_eredivisie,soccer_portugal_primeira_liga --markets h2h,spreads,totals --books mine --unit 8 --max-cost 160`
+  Leagues out of season drop out by themselves. Soccer uses the 3% bar for sports without their own.
 - **"Tonight" means today only.** When asked to scan for tonight (or today), recommend only games that start before 6 AM Houston time tomorrow and haven't started yet. Leave later games (weekend fights, next week's soccer) out of the report entirely. The paper log can still record them.
 
 ## Reporting format
