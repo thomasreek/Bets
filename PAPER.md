@@ -6,17 +6,17 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 293 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 226 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| **All** | 298 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 227 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
 | Converted / ladder | 23 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 44 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 152 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Other-books average | 48 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
+| Main lines | 157 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
 | Props | 141 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 182 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge under 4% | 187 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
 | Edge 4-8% | 91 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
 | Edge 8%+ | 20 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
-| americanfootball_ncaaf | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_ncaaf | 7 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | americanfootball_nfl | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_nba | 158 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_ncaab | 121 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
@@ -29,13 +29,18 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 | book: bovada | 33 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
 | book: mybookieag | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: novig | 216 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
-| book: polymarket_us | 24 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: polymarket_us | 29 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: prophetx | 18 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 298 | Fri 4 Dec 8:00 PM CST | North Dakota State Bison @ New Mexico Lobos | North Dakota State Bison +1.5 | polymarket_us | 4.17 | 4.07 | +2.5% | consensus | open |  |  |  |
+| 297 | Fri 4 Dec 8:00 PM CST | North Dakota State Bison @ New Mexico Lobos | Under 46.5 | polymarket_us | 1.39 | 1.35 | +3.2% | consensus | open |  |  |  |
+| 296 | Fri 4 Dec 7:00 PM CST | Texas Tech Red Raiders @ Utah Utes | Texas Tech Red Raiders +2.5 | polymarket_us | 1.87 | 1.83 | +2.2% | exact | open |  |  |  |
+| 295 | Fri 4 Dec 7:00 PM CST | Texas Tech Red Raiders @ Utah Utes | Under 73.5 | polymarket_us | 1.39 | 1.36 | +2.5% | consensus | open |  |  |  |
+| 294 | Fri 4 Dec 7:00 PM CST | San Diego State Aztecs @ Boise State Broncos | Under 72.5 | polymarket_us | 1.20 | 1.17 | +2.6% | consensus | open |  |  |  |
 | 293 | Wed 2 Dec 9:40 PM CST | Minnesota Timberwolves @ Los Angeles Clippers | Darius Garland Over 2.5 | novig | 2.11 | 2.07 | +2.1% | exact | open |  |  |  |
 | 292 | Wed 2 Dec 9:40 PM CST | Minnesota Timberwolves @ Los Angeles Clippers | Jaden McDaniels Over 5.5 | novig | 1.90 | 1.85 | +2.8% | exact | open |  |  |  |
 | 291 | Wed 2 Dec 9:40 PM CST | Minnesota Timberwolves @ Los Angeles Clippers | Jaden McDaniels Over 1.5 | novig | 2.00 | 1.94 | +3.2% | exact | open |  |  |  |
