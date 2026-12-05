@@ -6,17 +6,17 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 300 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 229 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| **All** | 305 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 232 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
 | Converted / ladder | 23 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 48 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 159 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Props | 141 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 189 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 91 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
+| Other-books average | 50 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
+| Main lines | 161 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Props | 144 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| Edge under 4% | 191 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge 4-8% | 94 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
 | Edge 8%+ | 20 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
-| americanfootball_ncaaf | 7 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_ncaaf | 12 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | americanfootball_nfl | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_nba | 158 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_ncaab | 121 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
@@ -31,13 +31,18 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 | book: bovada | 34 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
 | book: mybookieag | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: novig | 216 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
-| book: polymarket_us | 29 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: prophetx | 18 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
+| book: polymarket_us | 30 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: prophetx | 22 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 305 | Sat 5 Dec 11:00 AM CST | Wake Forest Demon Deacons @ Miami Hurricanes | Antonio Meeks Under 33.5 | prophetx | 2.08 | 2.00 | +3.9% | exact | open |  |  |  |
+| 304 | Sat 5 Dec 11:00 AM CST | Wake Forest Demon Deacons @ Miami Hurricanes | Mark Fletcher Jr. Under 62.5 | prophetx | 2.04 | 1.95 | +4.4% | exact | open |  |  |  |
+| 303 | Sat 5 Dec 11:00 AM CST | Wake Forest Demon Deacons @ Miami Hurricanes | Under 45.5 | polymarket_us | 5.56 | 5.32 | +4.5% | consensus | open |  |  |  |
+| 302 | Sat 5 Dec 11:00 AM CST | Toledo Rockets @ Buffalo Bulls | Connor Walendzak Over 65.5 | prophetx | 2.07 | 1.95 | +6.1% | consensus | open |  |  |  |
+| 301 | Sat 5 Dec 7:00 PM CST | North Texas Mean Green @ UTSA Roadrunners | UTSA Roadrunners -4.5 | prophetx | 2.02 | 1.97 | +2.3% | exact | open |  |  |  |
 | 300 | Sat 5 Dec 9:00 AM CST | Oxford United @ Peterborough United | Under 3 | betus | 1.92 | 1.87 | +2.5% | exact | open |  |  |  |
 | 299 | Sat 5 Dec 8:00 AM CST | Ascoli @ Mantova | Under 3 | bovada | 1.77 | 1.73 | +2.1% | exact | open |  |  |  |
 | 298 | Fri 4 Dec 8:00 PM CST | North Dakota State Bison @ New Mexico Lobos | North Dakota State Bison +1.5 | polymarket_us | 4.17 | 4.07 | +2.5% | consensus | open |  |  |  |
