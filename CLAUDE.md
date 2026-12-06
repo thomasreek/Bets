@@ -24,6 +24,7 @@ See README.md for how betfinder works. These are the standing preferences for sc
 - **Soccer.** Scan main lines only (no `--props`) for these 16 leagues, about 144 credits, and report only games kicking off in the window asked for:
   `python -m betfinder scan --sports soccer_epl,soccer_spain_la_liga,soccer_italy_serie_a,soccer_germany_bundesliga,soccer_france_ligue_one,soccer_uefa_champs_league,soccer_uefa_europa_league,soccer_uefa_europa_conference_league,soccer_efl_champ,soccer_usa_mls,soccer_mexico_ligamx,soccer_italy_serie_b,soccer_england_league1,soccer_germany_bundesliga2,soccer_netherlands_eredivisie,soccer_portugal_primeira_liga --markets h2h,spreads,totals --books mine --unit 8 --max-cost 160`
   Leagues out of season drop out by themselves. Soccer uses the 3% bar for sports without their own.
+  **Wait for lineups.** Soccer lineups come out about an hour before kickoff, and prices before then can move a lot. Only recommend soccer bets on games whose lineups are out (kickoff within about 60 minutes). For a later window, say when to scan instead (about 55 minutes before the first kickoff).
 - **"Tonight" means today only.** When asked to scan for tonight (or today), recommend only games that start before 6 AM Houston time tomorrow and haven't started yet. Leave later games (weekend fights, next week's soccer) out of the report entirely. The paper log can still record them.
 
 ## Reporting format
