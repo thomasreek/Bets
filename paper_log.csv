@@ -310,3 +310,5 @@ id,logged,sport_key,event,start,market,line,selection,book,odds,fair_odds,ev,sou
 309,2026-12-06T13:35:41Z,soccer_uefa_europa_league,Torreense @ Real Sociedad,2026-12-10T20:00:00Z,h2h,null,Draw,kalshi,7.2486,6.8839,0.053,"pinnacle, others 13%(26)",1.28,open,,,,,
 310,2026-12-06T13:35:41Z,soccer_efl_champ,Middlesbrough @ Preston North End,2026-12-12T12:30:00Z,h2h,null,Middlesbrough,bovada,1.54,1.5062,0.0224,consensus(15),14.81,open,,,,,
 311,2026-12-06T13:35:41Z,soccer_efl_champ,Millwall @ Wolverhampton Wanderers,2026-12-12T15:00:00Z,h2h,null,Wolverhampton Wanderers,bovada,1.6,1.566,0.0217,consensus(13),13.33,open,,,,,
+312,2026-12-06T14:20:01Z,soccer_italy_serie_b,Arezzo @ Virtus Entella,2026-12-13T14:00:00Z,totals,2.5,Under 2.5,bovada,1.83,1.7476,0.0472,consensus(7),9.64,open,,,,,
+313,2026-12-06T14:20:01Z,soccer_italy_serie_b,Carrarese @ Cremonese,2026-12-13T14:00:00Z,totals,2.5,Under 2.5,bovada,2.08,1.9902,0.0451,consensus(7),7.41,open,,,,,
