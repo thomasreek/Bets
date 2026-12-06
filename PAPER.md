@@ -6,15 +6,15 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 305 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 232 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
-| Converted / ladder | 23 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 50 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 161 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| **All** | 311 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 235 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| Converted / ladder | 24 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
+| Other-books average | 52 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
+| Main lines | 167 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
 | Props | 144 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 191 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 94 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
-| Edge 8%+ | 20 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| Edge under 4% | 194 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge 4-8% | 96 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
+| Edge 8%+ | 21 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
 | americanfootball_ncaaf | 12 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | americanfootball_nfl | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
@@ -22,13 +22,15 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 | basketball_ncaab | 121 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
 | icehockey_nhl | 4 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
 | mma_mixed_martial_arts | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| soccer_england_league1 | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| soccer_efl_champ | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| soccer_england_league1 | 3 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_epl | 3 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| soccer_italy_serie_b | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| soccer_italy_serie_b | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_uefa_champs_league | 2 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
-| soccer_uefa_europa_league | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: betus | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: bovada | 34 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
+| soccer_uefa_europa_league | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: betus | 5 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: bovada | 36 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
+| book: kalshi | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: mybookieag | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: novig | 216 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
 | book: polymarket_us | 30 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
@@ -38,6 +40,12 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 311 | Sat 12 Dec 9:00 AM CST | Millwall @ Wolverhampton Wanderers | Wolverhampton Wanderers | bovada | 1.60 | 1.57 | +2.2% | consensus | open |  |  |  |
+| 310 | Sat 12 Dec 6:30 AM CST | Middlesbrough @ Preston North End | Middlesbrough | bovada | 1.54 | 1.51 | +2.2% | consensus | open |  |  |  |
+| 309 | Thu 10 Dec 2:00 PM CST | Torreense @ Real Sociedad | Draw | kalshi | 7.25 | 6.88 | +5.3% | exact | open |  |  |  |
+| 308 | Thu 10 Dec 2:00 PM CST | Sheffield Wednesday @ Leicester City | Leicester City | betus | 1.79 | 1.69 | +5.8% | exact | open |  |  |  |
+| 307 | Thu 10 Dec 2:00 PM CST | Sheffield Wednesday @ Leicester City | Leicester City -0.5 | betus | 1.88 | 1.72 | +9.5% | converted | open |  |  |  |
+| 306 | Sun 6 Dec 8:00 AM CST | US Catanzaro 1929 @ Cremonese | Under 2.5 | betus | 2.10 | 2.04 | +3.0% | exact | open |  |  |  |
 | 305 | Sat 5 Dec 11:00 AM CST | Wake Forest Demon Deacons @ Miami Hurricanes | Antonio Meeks Under 33.5 | prophetx | 2.08 | 2.00 | +3.9% | exact | open |  |  |  |
 | 304 | Sat 5 Dec 11:00 AM CST | Wake Forest Demon Deacons @ Miami Hurricanes | Mark Fletcher Jr. Under 62.5 | prophetx | 2.04 | 1.95 | +4.4% | exact | open |  |  |  |
 | 303 | Sat 5 Dec 11:00 AM CST | Wake Forest Demon Deacons @ Miami Hurricanes | Under 45.5 | polymarket_us | 5.56 | 5.32 | +4.5% | consensus | open |  |  |  |
