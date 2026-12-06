@@ -6,20 +6,20 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 313 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 235 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
-| Converted / ladder | 24 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 54 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 169 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Props | 144 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 194 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 98 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
+| **All** | 371 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 284 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| Converted / ladder | 28 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
+| Other-books average | 59 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
+| Main lines | 197 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Props | 174 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| Edge under 4% | 241 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge 4-8% | 109 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
 | Edge 8%+ | 21 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
 | americanfootball_ncaaf | 12 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| americanfootball_nfl | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_nfl | 48 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_nba | 158 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_ncaab | 121 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
+| basketball_ncaab | 132 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
 | icehockey_nhl | 4 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
 | mma_mixed_martial_arts | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_efl_champ | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
@@ -29,17 +29,75 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 | soccer_uefa_champs_league | 2 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 | soccer_uefa_europa_league | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: betus | 5 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: bovada | 38 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
+| book: bovada | 43 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
 | book: kalshi | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: mybookieag | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: novig | 216 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
-| book: polymarket_us | 30 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: prophetx | 22 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
+| book: mybookieag | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: novig | 235 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
+| book: polymarket_us | 55 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: prophetx | 30 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 371 | Sun 6 Dec 12:00 PM CST | Los Angeles Chargers @ Tampa Bay Buccaneers | Cade Otton No | novig | 1.24 | 1.22 | +2.0% | exact | open |  |  |  |
+| 370 | Sun 6 Dec 12:00 PM CST | Washington Commanders @ Tennessee Titans | Jacory Croskey-Merritt Over 1.5 | novig | 2.26 | 2.22 | +2.0% | exact | open |  |  |  |
+| 369 | Sun 6 Dec 12:00 PM CST | Wake Forest Demon Deacons @ Massachusetts Minutemen | Over 145 | prophetx | 1.91 | 1.87 | +2.0% | exact | open |  |  |  |
+| 368 | Sun 6 Dec 12:00 PM CST | American Eagles @ UCF Knights | Over 150.5 | prophetx | 1.91 | 1.87 | +2.0% | exact | open |  |  |  |
+| 367 | Sun 6 Dec 12:00 PM CST | Los Angeles Chargers @ Tampa Bay Buccaneers | Los Angeles Chargers +16.5 | polymarket_us | 1.27 | 1.24 | +2.1% | consensus | open |  |  |  |
+| 366 | Sun 6 Dec 12:00 PM CST | Los Angeles Chargers @ Tampa Bay Buccaneers | Tampa Bay Buccaneers +4.5 | polymarket_us | 1.20 | 1.18 | +2.1% | consensus | open |  |  |  |
+| 365 | Sun 6 Dec 12:00 PM CST | San Francisco 49ers @ New York Giants | Kyle Juszczyk Under 3.5 | prophetx | 1.90 | 1.86 | +2.2% | exact | open |  |  |  |
+| 364 | Sun 6 Dec 12:00 PM CST | Cincinnati Bengals @ Cleveland Browns | Under 46.5 | polymarket_us | 1.40 | 1.37 | +2.2% | exact | open |  |  |  |
+| 363 | Sun 6 Dec 12:00 PM CST | Washington Commanders @ Tennessee Titans | Washington Commanders -4.5 | polymarket_us | 2.13 | 2.08 | +2.2% | exact | open |  |  |  |
+| 362 | Sun 6 Dec 12:00 PM CST | Fairfield Stags @ Merrimack Warriors | Merrimack Warriors -4.5 | novig | 1.77 | 1.73 | +2.2% | exact | open |  |  |  |
+| 361 | Sun 6 Dec 12:00 PM CST | American Eagles @ UCF Knights | UCF Knights -13.5 | novig | 1.82 | 1.78 | +2.3% | exact | open |  |  |  |
+| 360 | Sun 6 Dec 12:00 PM CST | Jacksonville Jaguars @ Chicago Bears | Rome Odunze No | polymarket_us | 1.41 | 1.38 | +2.3% | exact | open |  |  |  |
+| 359 | Sun 6 Dec 12:00 PM CST | Jacksonville Jaguars @ Chicago Bears | Kyle Monangai No | polymarket_us | 1.47 | 1.44 | +2.3% | exact | open |  |  |  |
+| 358 | Sun 6 Dec 12:00 PM CST | Jacksonville Jaguars @ Chicago Bears | Travis Hunter Under 1.5 | novig | 2.34 | 2.28 | +2.4% | exact | open |  |  |  |
+| 357 | Sun 6 Dec 12:00 PM CST | Le Moyne Dolphins @ Clemson Tigers | Le Moyne Dolphins +26.5 | bovada | 1.95 | 1.90 | +2.4% | exact | open |  |  |  |
+| 356 | Sun 6 Dec 12:00 PM CST | Washington Commanders @ Tennessee Titans | Rachaad White Over 4.5 | novig | 2.05 | 2.00 | +2.4% | exact | open |  |  |  |
+| 355 | Sun 6 Dec 12:00 PM CST | Detroit Lions @ Atlanta Falcons | Jahmyr Gibbs Under 4.5 | bovada | 1.74 | 1.70 | +2.4% | exact | open |  |  |  |
+| 354 | Sun 6 Dec 12:00 PM CST | Detroit Lions @ Atlanta Falcons | Over 52.5 | polymarket_us | 1.77 | 1.73 | +2.4% | exact | open |  |  |  |
+| 353 | Sun 6 Dec 12:00 PM CST | Le Moyne Dolphins @ Clemson Tigers | Over 145.5 | novig | 2.10 | 2.05 | +2.5% | exact | open |  |  |  |
+| 352 | Sun 6 Dec 12:00 PM CST | Detroit Lions @ Atlanta Falcons | Kyle Pitts No | polymarket_us | 1.37 | 1.34 | +2.5% | exact | open |  |  |  |
+| 351 | Sun 6 Dec 12:00 PM CST | Detroit Lions @ Atlanta Falcons | Under 61.5 | novig | 1.44 | 1.40 | +2.5% | exact | open |  |  |  |
+| 350 | Sun 6 Dec 12:00 PM CST | San Francisco 49ers @ New York Giants | Isaiah Likely No | polymarket_us | 1.37 | 1.34 | +2.5% | exact | open |  |  |  |
+| 349 | Sun 6 Dec 12:00 PM CST | Los Angeles Chargers @ Tampa Bay Buccaneers | Ladd McConkey No | polymarket_us | 1.27 | 1.24 | +2.6% | exact | open |  |  |  |
+| 348 | Sun 6 Dec 12:00 PM CST | San Francisco 49ers @ New York Giants | Over 45.5 | polymarket_us | 1.74 | 1.70 | +2.6% | exact | open |  |  |  |
+| 347 | Sun 6 Dec 12:00 PM CST | Washington Commanders @ Tennessee Titans | Over 34.5 | novig | 1.33 | 1.29 | +2.7% | exact | open |  |  |  |
+| 346 | Sun 6 Dec 12:00 PM CST | Cincinnati Bengals @ Cleveland Browns | Cleveland Browns +9.5 | polymarket_us | 1.74 | 1.69 | +2.8% | exact | open |  |  |  |
+| 345 | Sun 6 Dec 12:00 PM CST | Green Bay Packers @ New Orleans Saints | Jordan Love Over 262.5 | novig | 1.99 | 1.93 | +2.8% | exact | open |  |  |  |
+| 344 | Sun 6 Dec 12:00 PM CST | Washington Commanders @ Tennessee Titans | Under 53.5 | polymarket_us | 1.25 | 1.22 | +2.9% | consensus | open |  |  |  |
+| 343 | Sun 6 Dec 12:00 PM CST | San Francisco 49ers @ New York Giants | Malik Nabers No | novig | 1.39 | 1.35 | +2.9% | exact | open |  |  |  |
+| 342 | Sun 6 Dec 12:00 PM CST | Green Bay Packers @ New Orleans Saints | Over 49.5 | polymarket_us | 2.78 | 2.70 | +2.9% | consensus | open |  |  |  |
+| 341 | Sun 6 Dec 12:00 PM CST | Green Bay Packers @ New Orleans Saints | Josh Jacobs Under 2.5 | bovada | 1.91 | 1.86 | +3.0% | exact | open |  |  |  |
+| 340 | Sun 6 Dec 12:00 PM CST | Los Angeles Chargers @ Tampa Bay Buccaneers | Under 53.5 | polymarket_us | 1.24 | 1.20 | +3.0% | consensus | open |  |  |  |
+| 339 | Sun 6 Dec 12:00 PM CST | Jacksonville Jaguars @ Chicago Bears | Chicago Bears -7.5 | polymarket_us | 3.17 | 3.08 | +3.1% | exact | open |  |  |  |
+| 338 | Sun 6 Dec 12:00 PM CST | Cincinnati Bengals @ Cleveland Browns | Mike Gesicki Over 2.5 | novig | 2.03 | 1.97 | +3.1% | exact | open |  |  |  |
+| 337 | Sun 6 Dec 12:00 PM CST | Cincinnati Bengals @ Cleveland Browns | Chase Brown No | novig | 1.57 | 1.52 | +3.1% | exact | open |  |  |  |
+| 336 | Sun 6 Dec 12:00 PM CST | Jacksonville Jaguars @ Chicago Bears | Chris Rodriguez Jr. Over 0.5 | novig | 1.69 | 1.64 | +3.1% | exact | open |  |  |  |
+| 335 | Sun 6 Dec 12:00 PM CST | Princeton Tigers @ Northeastern Huskies | Over 148 | prophetx | 1.91 | 1.85 | +3.1% | exact | open |  |  |  |
+| 334 | Sun 6 Dec 12:00 PM CST | Detroit Lions @ Atlanta Falcons | Sam LaPorta No | polymarket_us | 1.49 | 1.44 | +3.1% | exact | open |  |  |  |
+| 333 | Sun 6 Dec 12:00 PM CST | Detroit Lions @ Atlanta Falcons | Atlanta Falcons +14.5 | polymarket_us | 1.37 | 1.33 | +3.4% | exact | open |  |  |  |
+| 332 | Sun 6 Dec 12:00 PM CST | Washington Commanders @ Tennessee Titans | Carnell Tate No | polymarket_us | 1.35 | 1.30 | +3.5% | exact | open |  |  |  |
+| 331 | Sun 6 Dec 12:00 PM CST | Cincinnati Bengals @ Cleveland Browns | Ja'Marr Chase Over 6.5 | novig | 2.03 | 1.96 | +3.7% | exact | open |  |  |  |
+| 330 | Sun 6 Dec 12:00 PM CST | Washington Commanders @ Tennessee Titans | Tony Pollard Over 17.5 | prophetx | 2.03 | 1.96 | +3.7% | exact | open |  |  |  |
+| 329 | Sun 6 Dec 12:00 PM CST | Los Angeles Chargers @ Tampa Bay Buccaneers | Bucky Irving Over 2.5 | novig | 1.70 | 1.64 | +3.7% | exact | open |  |  |  |
+| 328 | Sun 6 Dec 12:00 PM CST | Washington Commanders @ Tennessee Titans | Rachaad White Over 9.5 | novig | 2.08 | 2.00 | +3.8% | exact | open |  |  |  |
+| 327 | Sun 6 Dec 12:00 PM CST | San Francisco 49ers @ New York Giants | New York Giants +14.5 | polymarket_us | 1.42 | 1.36 | +4.0% | exact | open |  |  |  |
+| 326 | Sun 6 Dec 12:00 PM CST | Detroit Lions @ Atlanta Falcons | Bijan Robinson Yes | polymarket_us | 1.52 | 1.46 | +4.3% | exact | open |  |  |  |
+| 325 | Sun 6 Dec 12:00 PM CST | Los Angeles Chargers @ Tampa Bay Buccaneers | Omarion Hampton Yes | polymarket_us | 2.38 | 2.28 | +4.5% | exact | open |  |  |  |
+| 324 | Sun 6 Dec 12:00 PM CST | Los Angeles Chargers @ Tampa Bay Buccaneers | Keaton Mitchell Over 9.5 | prophetx | 2.18 | 2.08 | +4.5% | exact | open |  |  |  |
+| 323 | Sun 6 Dec 12:00 PM CST | San Francisco 49ers @ New York Giants | Mike Evans Over 4.5 | novig | 2.23 | 2.13 | +4.8% | exact | open |  |  |  |
+| 322 | Sun 6 Dec 12:00 PM CST | San Francisco 49ers @ New York Giants | Brock Purdy Over 13.5 | novig | 2.13 | 2.03 | +5.2% | exact | open |  |  |  |
+| 321 | Sun 6 Dec 12:00 PM CST | Mt. St. Mary's Mountaineers @ Canisius Golden Griffins | Over 141 | prophetx | 1.94 | 1.83 | +6.1% | exact | open |  |  |  |
+| 320 | Sun 6 Dec 12:00 PM CST | Green Bay Packers @ New Orleans Saints | Christian Watson Under 70.5 | bovada | 2.05 | 1.92 | +6.7% | converted | open |  |  |  |
+| 319 | Sun 6 Dec 12:00 PM CST | Detroit Lions @ Atlanta Falcons | Bijan Robinson Under 31.5 | bovada | 2.20 | 2.06 | +7.0% | converted | open |  |  |  |
+| 318 | Sun 6 Dec 12:00 PM CST | Marist Red Foxes @ Iona Gaels | Over 127.5 | prophetx | 2.49 | 2.32 | +7.5% | converted | open |  |  |  |
+| 317 | Sun 6 Dec 1:00 PM CST | Louisiana Ragin' Cajuns @ Tulane Green Wave | Louisiana Ragin' Cajuns | polymarket_us | 2.94 | 2.86 | +2.8% | exact | open |  |  |  |
+| 316 | Sun 6 Dec 1:00 PM CST | Sacred Heart Pioneers @ Saint Peter's Peacocks | Sacred Heart Pioneers +1 | mybookieag | 1.91 | 1.80 | +6.1% | converted | open |  |  |  |
+| 315 | Sun 6 Dec 12:00 PM CST | San Francisco 49ers @ New York Giants | New York Giants | polymarket_us | 4.17 | 4.04 | +3.3% | exact | open |  |  |  |
+| 314 | Sun 6 Dec 12:00 PM CST | Detroit Lions @ Atlanta Falcons | Atlanta Falcons | polymarket_us | 3.77 | 3.63 | +3.8% | exact | open |  |  |  |
 | 313 | Sun 13 Dec 8:00 AM CST | Carrarese @ Cremonese | Under 2.5 | bovada | 2.08 | 1.99 | +4.5% | consensus | open |  |  |  |
 | 312 | Sun 13 Dec 8:00 AM CST | Arezzo @ Virtus Entella | Under 2.5 | bovada | 1.83 | 1.75 | +4.7% | consensus | open |  |  |  |
 | 311 | Sat 12 Dec 9:00 AM CST | Millwall @ Wolverhampton Wanderers | Wolverhampton Wanderers | bovada | 1.60 | 1.57 | +2.2% | consensus | open |  |  |  |
