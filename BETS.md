@@ -12,7 +12,7 @@ Expected profit is what the bets were worth at the fair price when placed. Over 
 
 ## Closing line value
 
-Beat Pinnacle's closing price on **115 of 148** bets, average CLV **+2.2%**.
+Beat Pinnacle's closing price on **118 of 158** bets, average CLV **+1.9%**.
 
 CLV compares each bet's price with Pinnacle's fair price just before the game. A positive average over 30-50+ bets is the clearest sign the edges are real; results take hundreds of bets to show it.
 
@@ -20,19 +20,19 @@ CLV compares each bet's price with Pinnacle's fair price just before the game. A
 
 | # | Game time (Houston) | Event | Bet | Book | Stake | Odds | To win | Edge | CLV | Result | Profit |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 179 | Sun 6 Dec 12:00 PM CST | Mt. St. Mary's Mountaineers @ Canisius Golden Griffins | Over 141 | prophetx | $8.40 | 1.933 (-107) | $7.84 | +5.7% |  | ❌ Lost | -$8.40 |
+| 179 | Sun 6 Dec 12:00 PM CST | Mt. St. Mary's Mountaineers @ Canisius Golden Griffins | Over 141 | prophetx | $8.40 | 1.933 (-107) | $7.84 | +5.7% | -0.0% | ❌ Lost | -$8.40 |
 | 178 | Sun 6 Dec 12:00 PM CST | San Francisco 49ers @ New York Giants | Brock Purdy 14+ rushing yards | novig | $7.05 | 2.139 (+114) | $8.03 | +5.4% |  | ❌ Lost | -$7.05 |
 | 177 | Thu 10 Dec 2:00 PM CST | Sheffield Wednesday @ Leicester City | Leicester City -0.5 | betus | $9.12 | 1.877 (-114) | $8.00 | +7.9% |  | ⏳ Open |  |
 | 176 | Wed 2 Dec 8:10 PM CST | Sacramento Kings @ Phoenix Suns | Miles Bridges Under 14.5 points | bovada | $7.27 | 2.100 (+110) | $8.00 | +7.5% |  | ✅ Won | $8.00 |
-| 175 | Wed 2 Dec 7:10 PM CST | Indiana Pacers @ Atlanta Hawks | Dyson Daniels 8+ rebounds | novig | $9.30 | 1.860 (-116) | $8.00 | +6.6% |  | ❌ Lost | -$9.30 |
-| 174 | Wed 2 Dec 7:10 PM CST | Brooklyn Nets @ Oklahoma City Thunder | Julius Randle 2+ threes | novig | $8.90 | 1.895 (-112) | $7.97 | +4.5% |  | ❌ Lost | -$8.90 |
-| 173 | Wed 2 Dec 7:10 PM CST | Toronto Raptors @ San Antonio Spurs | Dylan Harper 5+ assists | novig | $8.80 | 1.914 (-109) | $8.04 | +4.7% |  | ❌ Lost | -$8.80 |
-| 172 | Wed 2 Dec 7:00 PM CST | Arkansas-Pine Bluff Golden Lions @ Saint Louis Billikens | Arkansas-Pine Bluff Golden Lions +43.5 | novig | $7.32 | 2.094 (+109) | $8.01 | +8.7% |  | ❌ Lost | -$7.32 |
-| 171 | Wed 2 Dec 6:00 PM CST | SIU-Edwardsville Cougars @ Indiana St Sycamores | Under 139.5 | novig | $9.29 | 1.860 (-116) | $7.99 | +2.9% |  | ✅ Won | $7.99 |
-| 170 | Wed 2 Dec 6:00 PM CST | Presbyterian Blue Hose @ Butler Bulldogs | Over 152.5 | novig | $7.50 | 2.072 (+107) | $8.04 | +5.1% |  | ❌ Lost | -$7.50 |
-| 169 | Wed 2 Dec 7:00 PM CST | Central Arkansas Bears @ Houston Cougars | Under 142.5 | prophetx | $7.60 | 2.038 (+104) | $7.89 | +5.0% |  | ✅ Won | $7.89 |
-| 168 | Wed 2 Dec 6:00 PM CST | Bucknell Bison @ Delaware Blue Hens | Bucknell Bison +6.5 | novig | $8.10 | 1.989 (-101) | $8.01 | +5.3% |  | ❌ Lost | -$8.10 |
-| 167 | Wed 25 Nov 11:30 AM CST | N Colorado Bears @ Detroit Mercy Titans | Detroit Mercy Titans +6.5 | novig | $9.78 | 1.818 (-122) | $8.00 | +4.5% |  | ❌ Lost | -$9.78 |
+| 175 | Wed 2 Dec 7:10 PM CST | Indiana Pacers @ Atlanta Hawks | Dyson Daniels 8+ rebounds | novig | $9.30 | 1.860 (-116) | $8.00 | +6.6% | +0.1% | ❌ Lost | -$9.30 |
+| 174 | Wed 2 Dec 7:10 PM CST | Brooklyn Nets @ Oklahoma City Thunder | Julius Randle 2+ threes | novig | $8.90 | 1.895 (-112) | $7.97 | +4.5% | -4.4% | ❌ Lost | -$8.90 |
+| 173 | Wed 2 Dec 7:10 PM CST | Toronto Raptors @ San Antonio Spurs | Dylan Harper 5+ assists | novig | $8.80 | 1.914 (-109) | $8.04 | +4.7% | -13.6% | ❌ Lost | -$8.80 |
+| 172 | Wed 2 Dec 7:00 PM CST | Arkansas-Pine Bluff Golden Lions @ Saint Louis Billikens | Arkansas-Pine Bluff Golden Lions +43.5 | novig | $7.32 | 2.094 (+109) | $8.01 | +8.7% | -6.5% | ❌ Lost | -$7.32 |
+| 171 | Wed 2 Dec 6:00 PM CST | SIU-Edwardsville Cougars @ Indiana St Sycamores | Under 139.5 | novig | $9.29 | 1.860 (-116) | $7.99 | +2.9% | +2.4% | ✅ Won | $7.99 |
+| 170 | Wed 2 Dec 6:00 PM CST | Presbyterian Blue Hose @ Butler Bulldogs | Over 152.5 | novig | $7.50 | 2.072 (+107) | $8.04 | +5.1% | -1.4% | ❌ Lost | -$7.50 |
+| 169 | Wed 2 Dec 7:00 PM CST | Central Arkansas Bears @ Houston Cougars | Under 142.5 | prophetx | $7.60 | 2.038 (+104) | $7.89 | +5.0% | -4.4% | ✅ Won | $7.89 |
+| 168 | Wed 2 Dec 6:00 PM CST | Bucknell Bison @ Delaware Blue Hens | Bucknell Bison +6.5 | novig | $8.10 | 1.989 (-101) | $8.01 | +5.3% | -0.6% | ❌ Lost | -$8.10 |
+| 167 | Wed 25 Nov 11:30 AM CST | N Colorado Bears @ Detroit Mercy Titans | Detroit Mercy Titans +6.5 | novig | $9.78 | 1.818 (-122) | $8.00 | +4.5% | +5.1% | ❌ Lost | -$9.78 |
 | 166 | Tue 24 Nov 9:10 PM CST | Dallas Mavericks @ Denver Nuggets | Cooper Flagg 7+ assists | novig | $6.30 | 2.271 (+127) | $8.01 | +2.8% | +2.8% | ✅ Won | $8.01 |
 | 165 | Tue 24 Nov 9:10 PM CST | Dallas Mavericks @ Denver Nuggets | Aaron Gordon 14+ points | novig | $7.85 | 2.019 (+102) | $8.00 | +4.6% | +4.5% | ❌ Lost | -$7.85 |
 | 164 | Tue 24 Nov 9:10 PM CST | Dallas Mavericks @ Denver Nuggets | Jamal Murray under 3 threes | novig | $7.55 | 2.061 (+106) | $8.01 | +4.6% | -6.1% | ✅ Won | $8.01 |
