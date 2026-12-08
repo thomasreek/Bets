@@ -21,8 +21,8 @@ CLV compares each bet's price with Pinnacle's fair price just before the game. A
 | # | Game time (Houston) | Event | Bet | Book | Stake | Odds | To win | Edge | CLV | Result | Profit |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 183 | Mon 7 Dec 7:10 PM CST | Brooklyn Nets @ Chicago Bulls | Michael Porter Jr 3+ assists | novig | $7.20 | 2.115 (+112) | $8.03 | +4.5% |  | ⏳ Open |  |
-| 182 | Mon 7 Dec 7:10 PM CST | Golden State Warriors @ New Orleans Pelicans | Charles Bassey 9+ rebounds | novig | $3.80 | 3.111 (+211) | $8.02 | +28.0% |  | ⏳ Open |  |
-| 181 | Mon 7 Dec 7:10 PM CST | Golden State Warriors @ New Orleans Pelicans | Charles Bassey 11+ points | novig | $5.20 | 2.617 (+162) | $8.41 | +24.3% |  | ⏳ Open |  |
+| 182 | Mon 7 Dec 7:10 PM CST | Golden State Warriors @ New Orleans Pelicans | Charles Bassey 9+ rebounds | novig | $3.80 | 3.111 (+211) | $8.02 | +13.9% |  | ⏳ Open |  |
+| 181 | Mon 7 Dec 7:10 PM CST | Golden State Warriors @ New Orleans Pelicans | Charles Bassey 11+ points | novig | $5.20 | 2.617 (+162) | $8.41 | +15.3% |  | ⏳ Open |  |
 | 180 | Mon 7 Dec 7:10 PM CST | Golden State Warriors @ New Orleans Pelicans | Stephen Curry Under 29.5 pts+reb+ast | bovada | $8.00 | 2.250 (+125) | $10.00 | +12.5% |  | ⏳ Open |  |
 | 179 | Sun 6 Dec 12:00 PM CST | Mt. St. Mary's Mountaineers @ Canisius Golden Griffins | Over 141 | prophetx | $8.40 | 1.933 (-107) | $7.84 | +5.7% | -0.0% | ❌ Lost | -$8.40 |
 | 178 | Sun 6 Dec 12:00 PM CST | San Francisco 49ers @ New York Giants | Brock Purdy 14+ rushing yards | novig | $7.05 | 2.139 (+114) | $8.03 | +5.4% |  | ❌ Lost | -$7.05 |
