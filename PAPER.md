@@ -6,20 +6,20 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 371 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 284 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
-| Converted / ladder | 28 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 59 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 197 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Props | 174 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 241 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 109 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
-| Edge 8%+ | 21 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| **All** | 402 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 302 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| Converted / ladder | 34 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
+| Other-books average | 66 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
+| Main lines | 207 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Props | 195 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| Edge under 4% | 256 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge 4-8% | 118 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
+| Edge 8%+ | 28 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
 | americanfootball_ncaaf | 12 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | americanfootball_nfl | 48 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_nba | 158 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_ncaab | 132 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
+| basketball_nba | 186 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| basketball_ncaab | 135 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
 | icehockey_nhl | 4 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
 | mma_mixed_martial_arts | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_efl_champ | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
@@ -29,17 +29,48 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 | soccer_uefa_champs_league | 2 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 | soccer_uefa_europa_league | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: betus | 5 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: bovada | 43 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
+| book: bovada | 53 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
 | book: kalshi | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: mybookieag | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: novig | 235 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
-| book: polymarket_us | 55 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: prophetx | 30 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
+| book: novig | 246 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
+| book: polymarket_us | 61 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: prophetx | 34 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 402 | Mon 7 Dec 8:00 PM CST | Alabama St Hornets @ Oklahoma Sooners | Over 140 | prophetx | 2.25 | 2.17 | +3.8% | exact | open |  |  |  |
+| 401 | Mon 7 Dec 7:10 PM CST | Brooklyn Nets @ Chicago Bulls | Egor Demin Over 1.5 | novig | 1.77 | 1.73 | +2.1% | exact | open |  |  |  |
+| 400 | Mon 7 Dec 7:10 PM CST | Brooklyn Nets @ Chicago Bulls | Isaac Okoro Under 1.5 | prophetx | 1.73 | 1.69 | +2.2% | exact | open |  |  |  |
+| 399 | Mon 7 Dec 7:10 PM CST | Brooklyn Nets @ Chicago Bulls | Mikel Brown Jr. Over 4.5 | novig | 2.12 | 2.07 | +2.4% | exact | open |  |  |  |
+| 398 | Mon 7 Dec 7:10 PM CST | Golden State Warriors @ New Orleans Pelicans | Yves Missi Over 6.5 | bovada | 1.87 | 1.82 | +2.6% | exact | open |  |  |  |
+| 397 | Mon 7 Dec 7:10 PM CST | Brooklyn Nets @ Chicago Bulls | Julius Randle Over 33.5 | novig | 1.99 | 1.94 | +2.7% | exact | open |  |  |  |
+| 396 | Mon 7 Dec 7:10 PM CST | Golden State Warriors @ New Orleans Pelicans | Golden State Warriors -3.5 | polymarket_us | 2.17 | 2.11 | +2.7% | exact | open |  |  |  |
+| 395 | Mon 7 Dec 7:10 PM CST | Brooklyn Nets @ Chicago Bulls | Over 233.5 | novig | 3.07 | 2.97 | +3.3% | consensus | open |  |  |  |
+| 394 | Mon 7 Dec 7:10 PM CST | Golden State Warriors @ New Orleans Pelicans | New Orleans Pelicans -5.5 | polymarket_us | 3.70 | 3.57 | +3.6% | consensus | open |  |  |  |
+| 393 | Mon 7 Dec 7:10 PM CST | Golden State Warriors @ New Orleans Pelicans | Yaxel Lendeborg Over 3.5 | bovada | 2.10 | 2.02 | +3.8% | exact | open |  |  |  |
+| 392 | Mon 7 Dec 7:10 PM CST | Golden State Warriors @ New Orleans Pelicans | Under 228.5 | polymarket_us | 2.78 | 2.67 | +4.0% | consensus | open |  |  |  |
+| 391 | Mon 7 Dec 7:10 PM CST | Golden State Warriors @ New Orleans Pelicans | Draymond Green Over 5.5 | novig | 1.81 | 1.73 | +4.4% | exact | open |  |  |  |
+| 390 | Mon 7 Dec 7:10 PM CST | Brooklyn Nets @ Chicago Bulls | Danny Wolf Over 8.5 | novig | 2.03 | 1.93 | +5.1% | converted | open |  |  |  |
+| 389 | Mon 7 Dec 7:10 PM CST | Golden State Warriors @ New Orleans Pelicans | Yaxel Lendeborg Under 6.5 | bovada | 2.45 | 2.32 | +5.4% | converted | open |  |  |  |
+| 388 | Mon 7 Dec 7:10 PM CST | Brooklyn Nets @ Chicago Bulls | Brooklyn Nets -9.5 | polymarket_us | 5.00 | 4.72 | +5.8% | consensus | open |  |  |  |
+| 387 | Mon 7 Dec 7:10 PM CST | Golden State Warriors @ New Orleans Pelicans | Yves Missi Over 5.5 | bovada | 2.20 | 2.07 | +6.1% | exact | open |  |  |  |
+| 386 | Mon 7 Dec 7:10 PM CST | Golden State Warriors @ New Orleans Pelicans | Yaxel Lendeborg Over 1.5 | bovada | 1.95 | 1.82 | +7.0% | exact | open |  |  |  |
+| 385 | Mon 7 Dec 7:10 PM CST | Brooklyn Nets @ Chicago Bulls | Jalen Smith Under 7.5 | bovada | 2.35 | 2.20 | +7.0% | converted | open |  |  |  |
+| 384 | Mon 7 Dec 7:10 PM CST | Brooklyn Nets @ Chicago Bulls | Michael Porter Jr Over 2.5 | novig | 2.18 | 2.02 | +7.9% | exact | open |  |  |  |
+| 383 | Mon 7 Dec 7:10 PM CST | Golden State Warriors @ New Orleans Pelicans | Jeremiah Fears Over 17.5 | novig | 2.58 | 2.39 | +8.1% | converted | open |  |  |  |
+| 382 | Mon 7 Dec 7:10 PM CST | Brooklyn Nets @ Chicago Bulls | Buddy Hield Under 13.5 | bovada | 2.40 | 2.21 | +8.8% | converted | open |  |  |  |
+| 381 | Mon 7 Dec 7:10 PM CST | Golden State Warriors @ New Orleans Pelicans | Charles Bassey Over 8.5 | novig | 2.65 | 2.43 | +9.0% | exact | open |  |  |  |
+| 380 | Mon 7 Dec 7:10 PM CST | Golden State Warriors @ New Orleans Pelicans | Brandin Podziemski Over 2.5 | bovada | 2.25 | 2.06 | +9.2% | exact | open |  |  |  |
+| 379 | Mon 7 Dec 7:10 PM CST | Golden State Warriors @ New Orleans Pelicans | Charles Bassey Over 10.5 | novig | 2.31 | 2.11 | +9.7% | exact | open |  |  |  |
+| 378 | Mon 7 Dec 7:10 PM CST | Brooklyn Nets @ Chicago Bulls | Day'Ron Sharpe Under 7.5 | bovada | 2.60 | 2.34 | +10.9% | converted | open |  |  |  |
+| 377 | Mon 7 Dec 7:10 PM CST | Golden State Warriors @ New Orleans Pelicans | Stephen Curry Under 29.5 | bovada | 2.25 | 2.00 | +12.5% | exact | open |  |  |  |
+| 376 | Mon 7 Dec 6:40 PM CST | Charlotte Hornets @ Toronto Raptors | Toronto Raptors +3.5 | polymarket_us | 1.37 | 1.34 | +2.1% | consensus | open |  |  |  |
+| 375 | Mon 7 Dec 6:40 PM CST | Charlotte Hornets @ Toronto Raptors | Brandon Miller Over 19.5 | novig | 2.08 | 1.98 | +4.8% | exact | open |  |  |  |
+| 374 | Tue 8 Dec 6:00 PM CST | Hofstra Pride @ Columbia Lions | Columbia Lions -6.5 | prophetx | 2.11 | 2.03 | +3.6% | consensus | open |  |  |  |
+| 373 | Tue 8 Dec 6:00 PM CST | La Salle Explorers @ Monmouth Hawks | Monmouth Hawks | prophetx | 2.02 | 1.94 | +4.0% | consensus | open |  |  |  |
+| 372 | Mon 7 Dec 7:10 PM CST | Golden State Warriors @ New Orleans Pelicans | Golden State Warriors | polymarket_us | 1.79 | 1.75 | +2.2% | exact | open |  |  |  |
 | 371 | Sun 6 Dec 12:00 PM CST | Los Angeles Chargers @ Tampa Bay Buccaneers | Cade Otton No | novig | 1.24 | 1.22 | +2.0% | exact | open |  |  |  |
 | 370 | Sun 6 Dec 12:00 PM CST | Washington Commanders @ Tennessee Titans | Jacory Croskey-Merritt Over 1.5 | novig | 2.26 | 2.22 | +2.0% | exact | open |  |  |  |
 | 369 | Sun 6 Dec 12:00 PM CST | Wake Forest Demon Deacons @ Massachusetts Minutemen | Over 145 | prophetx | 1.91 | 1.87 | +2.0% | exact | open |  |  |  |
