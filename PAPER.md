@@ -6,21 +6,21 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 403 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 303 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
-| Converted / ladder | 34 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 66 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 208 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Props | 195 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 257 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 118 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
-| Edge 8%+ | 28 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| **All** | 438 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 329 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| Converted / ladder | 41 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
+| Other-books average | 68 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
+| Main lines | 212 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Props | 226 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| Edge under 4% | 276 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge 4-8% | 131 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
+| Edge 8%+ | 31 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
 | americanfootball_ncaaf | 12 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | americanfootball_nfl | 48 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_nba | 186 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_ncaab | 136 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
-| icehockey_nhl | 4 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
+| basketball_nba | 216 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| basketball_ncaab | 138 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
+| icehockey_nhl | 7 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
 | mma_mixed_martial_arts | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_efl_champ | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_england_league1 | 3 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
@@ -29,17 +29,52 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 | soccer_uefa_champs_league | 2 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 | soccer_uefa_europa_league | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: betus | 5 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: bovada | 53 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
+| book: bovada | 58 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
 | book: kalshi | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: mybookieag | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: novig | 247 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
-| book: polymarket_us | 61 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: prophetx | 34 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
+| book: novig | 270 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
+| book: polymarket_us | 64 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: prophetx | 38 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 438 | Thu 10 Dec 9:40 PM CST | Houston Rockets @ Los Angeles Clippers | Alperen Sengun Over 36.5 | novig | 1.97 | 1.93 | +2.0% | exact | open |  |  |  |
+| 437 | Thu 10 Dec 9:40 PM CST | Houston Rockets @ Los Angeles Clippers | Marcus Smart Under 5.5 | bovada | 2.10 | 2.00 | +5.0% | converted | open |  |  |  |
+| 436 | Thu 10 Dec 9:40 PM CST | Houston Rockets @ Los Angeles Clippers | Alperen Sengun Over 6.5 | novig | 2.01 | 1.91 | +5.2% | exact | open |  |  |  |
+| 435 | Thu 10 Dec 9:40 PM CST | Houston Rockets @ Los Angeles Clippers | Fred VanVleet Over 11.5 | novig | 2.03 | 1.92 | +5.9% | converted | open |  |  |  |
+| 434 | Thu 10 Dec 9:40 PM CST | Houston Rockets @ Los Angeles Clippers | Brandon Ingram Over 20.5 | novig | 2.08 | 1.95 | +6.8% | converted | open |  |  |  |
+| 433 | Thu 10 Dec 9:10 PM CST | Denver Nuggets @ Golden State Warriors | Yaxel Lendeborg Over 1.5 | novig | 1.97 | 1.93 | +2.0% | exact | open |  |  |  |
+| 432 | Thu 10 Dec 9:10 PM CST | Denver Nuggets @ Golden State Warriors | Brandin Podziemski Over 15.5 | novig | 2.12 | 2.07 | +2.0% | exact | open |  |  |  |
+| 431 | Thu 10 Dec 9:10 PM CST | Utah Jazz @ Los Angeles Lakers | Austin Reaves Over 2.5 | novig | 1.95 | 1.91 | +2.2% | exact | open |  |  |  |
+| 430 | Thu 10 Dec 9:10 PM CST | Utah Jazz @ Los Angeles Lakers | Utah Jazz +7.5 | polymarket_us | 1.82 | 1.78 | +2.4% | exact | open |  |  |  |
+| 429 | Thu 10 Dec 9:10 PM CST | Denver Nuggets @ Golden State Warriors | Nikola Jokic Over 46.5 | novig | 2.08 | 2.02 | +2.9% | exact | open |  |  |  |
+| 428 | Thu 10 Dec 9:10 PM CST | Utah Jazz @ Los Angeles Lakers | Austin Reaves Over 40.5 | novig | 2.18 | 2.12 | +3.0% | exact | open |  |  |  |
+| 427 | Thu 10 Dec 9:10 PM CST | Minnesota Timberwolves @ Sacramento Kings | Terrence Shannon Jr. Over 15.5 | novig | 1.95 | 1.89 | +3.2% | exact | open |  |  |  |
+| 426 | Thu 10 Dec 9:10 PM CST | Denver Nuggets @ Golden State Warriors | Yaxel Lendeborg Over 18.5 | novig | 2.05 | 1.98 | +3.6% | exact | open |  |  |  |
+| 425 | Thu 10 Dec 9:10 PM CST | Denver Nuggets @ Golden State Warriors | Over 239.5 | polymarket_us | 2.78 | 2.68 | +3.7% | consensus | open |  |  |  |
+| 424 | Thu 10 Dec 9:10 PM CST | Denver Nuggets @ Golden State Warriors | Cameron Johnson Over 12.5 | novig | 2.21 | 2.13 | +3.8% | exact | open |  |  |  |
+| 423 | Thu 10 Dec 9:10 PM CST | Minnesota Timberwolves @ Sacramento Kings | Keegan Murray Over 4.5 | novig | 1.82 | 1.76 | +3.8% | exact | open |  |  |  |
+| 422 | Thu 10 Dec 9:10 PM CST | Utah Jazz @ Los Angeles Lakers | Matisse Thybulle Over 7.5 | novig | 2.23 | 2.13 | +4.7% | exact | open |  |  |  |
+| 421 | Thu 10 Dec 9:10 PM CST | Denver Nuggets @ Golden State Warriors | Brandin Podziemski Under 2.5 | prophetx | 1.90 | 1.81 | +4.9% | exact | open |  |  |  |
+| 420 | Thu 10 Dec 9:10 PM CST | Denver Nuggets @ Golden State Warriors | Yaxel Lendeborg Over 3.5 | novig | 2.03 | 1.93 | +5.0% | exact | open |  |  |  |
+| 419 | Thu 10 Dec 9:10 PM CST | Denver Nuggets @ Golden State Warriors | Gui Santos Over 8.5 | novig | 2.08 | 1.98 | +5.1% | exact | open |  |  |  |
+| 418 | Thu 10 Dec 9:10 PM CST | Denver Nuggets @ Golden State Warriors | Charles Bassey Over 7.5 | bovada | 2.90 | 2.75 | +5.3% | converted | open |  |  |  |
+| 417 | Thu 10 Dec 9:10 PM CST | Utah Jazz @ Los Angeles Lakers | Matisse Thybulle Over 1.5 | novig | 2.18 | 2.06 | +5.9% | exact | open |  |  |  |
+| 416 | Thu 10 Dec 9:10 PM CST | Minnesota Timberwolves @ Sacramento Kings | Rudy Gobert Under 10.5 | prophetx | 1.94 | 1.82 | +6.4% | exact | open |  |  |  |
+| 415 | Thu 10 Dec 9:10 PM CST | Utah Jazz @ Los Angeles Lakers | Jaxson Hayes Over 9.5 | prophetx | 2.53 | 2.30 | +9.7% | converted | open |  |  |  |
+| 414 | Thu 10 Dec 9:10 PM CST | Utah Jazz @ Los Angeles Lakers | Jake LaRavia Under 0.5 | bovada | 2.90 | 2.63 | +10.2% | converted | open |  |  |  |
+| 413 | Thu 10 Dec 9:10 PM CST | Minnesota Timberwolves @ Sacramento Kings | Bones Hyland Under 14.5 | bovada | 2.20 | 1.96 | +12.0% | converted | open |  |  |  |
+| 412 | Thu 10 Dec 9:00 PM CST | SE Louisiana Lions @ California Golden Bears | Under 142.5 | novig | 2.01 | 1.97 | +2.1% | exact | open |  |  |  |
+| 411 | Thu 10 Dec 8:40 PM CST | Washington Capitals @ Seattle Kraken | Chandler Stephenson Over 0.5 | novig | 2.13 | 2.09 | +2.3% | exact | open |  |  |  |
+| 410 | Thu 10 Dec 8:40 PM CST | Washington Capitals @ Seattle Kraken | Bobby McMann Over 0.5 | novig | 2.43 | 2.34 | +3.6% | exact | open |  |  |  |
+| 409 | Thu 10 Dec 8:10 PM CST | Oklahoma City Thunder @ Phoenix Suns | Ajay Mitchell Over 3.5 | novig | 1.95 | 1.91 | +2.2% | exact | open |  |  |  |
+| 408 | Thu 10 Dec 8:10 PM CST | St Louis Blues @ Utah Mammoth | Robert Thomas Over 0.5 | novig | 1.54 | 1.50 | +2.5% | exact | open |  |  |  |
+| 407 | Thu 10 Dec 8:10 PM CST | Oklahoma City Thunder @ Phoenix Suns | Isaiah Hartenstein Over 3.5 | novig | 1.87 | 1.82 | +2.7% | exact | open |  |  |  |
+| 406 | Thu 10 Dec 8:10 PM CST | Oklahoma City Thunder @ Phoenix Suns | Miles Bridges Over 1.5 | prophetx | 1.77 | 1.71 | +3.7% | exact | open |  |  |  |
+| 405 | Thu 10 Dec 8:10 PM CST | Oklahoma City Thunder @ Phoenix Suns | Dillon Brooks Under 1.5 | bovada | 2.65 | 2.47 | +7.5% | exact | open |  |  |  |
+| 404 | Fri 11 Dec 7:00 PM CST | Grand Canyon Antelopes @ Memphis Tigers | Grand Canyon Antelopes | polymarket_us | 2.27 | 2.18 | +4.0% | consensus | open |  |  |  |
 | 403 | Tue 8 Dec 5:30 PM CST | Alabama Crimson Tide @ Houston Cougars | Alabama Crimson Tide +12.5 | novig | 1.78 | 1.73 | +2.8% | exact | open |  |  |  |
 | 402 | Mon 7 Dec 8:00 PM CST | Alabama St Hornets @ Oklahoma Sooners | Over 140 | prophetx | 2.25 | 2.17 | +3.8% | exact | open |  |  |  |
 | 401 | Mon 7 Dec 7:10 PM CST | Brooklyn Nets @ Chicago Bulls | Egor Demin Over 1.5 | novig | 1.77 | 1.73 | +2.1% | exact | open |  |  |  |
