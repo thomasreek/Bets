@@ -6,22 +6,22 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 456 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 341 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
-| Converted / ladder | 45 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 70 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 230 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| **All** | 471 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 352 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| Converted / ladder | 47 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
+| Other-books average | 72 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
+| Main lines | 245 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
 | Props | 226 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 289 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 136 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
+| Edge under 4% | 301 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge 4-8% | 139 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
 | Edge 8%+ | 31 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
-| americanfootball_ncaaf | 12 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_ncaaf | 16 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | americanfootball_nfl | 48 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_nba | 216 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_ncaab | 147 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
+| basketball_nba | 217 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| basketball_ncaab | 155 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
 | basketball_wncaab | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| icehockey_nhl | 10 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
+| icehockey_nhl | 12 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
 | mma_mixed_martial_arts | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_efl_champ | 3 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_england_league1 | 3 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
@@ -30,18 +30,33 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 | soccer_netherlands_eredivisie | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_uefa_champs_league | 2 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 | soccer_uefa_europa_league | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: betus | 9 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: betus | 12 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: bovada | 58 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
 | book: kalshi | 3 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: mybookieag | 3 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: novig | 274 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
-| book: polymarket_us | 69 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: prophetx | 40 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
+| book: novig | 278 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
+| book: polymarket_us | 73 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: prophetx | 44 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 471 | Sat 2 Jan 2:30 PM CST | Memphis Tigers @ Louisiana Tech Bulldogs | Louisiana Tech Bulldogs +2.5 | novig | 2.16 | 2.07 | +4.5% | consensus | open |  |  |  |
+| 470 | Sat 26 Dec 1:00 PM CST | James Madison Dukes @ Pittsburgh Panthers | James Madison Dukes | prophetx | 1.66 | 1.62 | +2.3% | exact | open |  |  |  |
+| 469 | Mon 21 Dec 10:00 AM CST | Appalachian State Mountaineers @ Middle Tennessee Blue Raiders | Appalachian State Mountaineers | betus | 1.56 | 1.53 | +2.2% | exact | open |  |  |  |
+| 468 | Sat 12 Dec 7:10 PM CST | Golden State Warriors @ Cleveland Cavaliers | Cleveland Cavaliers | polymarket_us | 1.79 | 1.74 | +2.7% | exact | open |  |  |  |
+| 467 | Sat 12 Dec 7:00 PM CST | Kansas Jayhawks @ UConn Huskies | UConn Huskies | polymarket_us | 1.56 | 1.53 | +2.1% | exact | open |  |  |  |
+| 466 | Sat 12 Dec 6:10 PM CST | Utah Mammoth @ Chicago Blackhawks | Under 6.5 | betus | 1.87 | 1.78 | +5.2% | converted | open |  |  |  |
+| 465 | Sat 12 Dec 3:30 PM CST | San Francisco Dons @ Fresno St Bulldogs | San Francisco Dons | polymarket_us | 2.22 | 2.16 | +2.8% | exact | open |  |  |  |
+| 464 | Sat 12 Dec 2:00 PM CST | Army Black Knights @ Navy Midshipmen | Army Black Knights +2.5 | prophetx | 2.17 | 2.12 | +2.2% | consensus | open |  |  |  |
+| 463 | Sat 12 Dec 2:00 PM CST | Louisiana Ragin' Cajuns @ Oral Roberts Golden Eagles | Louisiana Ragin' Cajuns | prophetx | 3.40 | 3.32 | +2.5% | exact | open |  |  |  |
+| 462 | Sat 12 Dec 12:00 PM CST | Boston Univ. Terriers @ Maine Black Bears | Boston Univ. Terriers | novig | 1.44 | 1.40 | +2.6% | exact | open |  |  |  |
+| 461 | Sat 12 Dec 12:00 PM CST | Miami (OH) RedHawks @ High Point Panthers | Miami (OH) RedHawks | polymarket_us | 4.55 | 4.42 | +3.0% | exact | open |  |  |  |
+| 460 | Sat 12 Dec 12:30 PM CST | Minnesota Golden Gophers @ SMU Mustangs | SMU Mustangs -3.5 | novig | 2.80 | 2.66 | +5.4% | converted | open |  |  |  |
+| 459 | Sat 12 Dec 12:10 PM CST | New Jersey Devils @ Boston Bruins | Over 6 | betus | 1.89 | 1.85 | +2.0% | exact | open |  |  |  |
+| 458 | Sat 12 Dec 12:00 PM CST | Princeton Tigers @ LIU Sharks | Under 144.5 | novig | 1.91 | 1.87 | +2.1% | exact | open |  |  |  |
+| 457 | Sat 12 Dec 12:00 PM CST | Boston Univ. Terriers @ Maine Black Bears | Boston Univ. Terriers -6 | prophetx | 1.98 | 1.90 | +4.0% | exact | open |  |  |  |
 | 456 | Sat 12 Dec 7:10 PM CST | St Louis Blues @ Dallas Stars | Over 5.5 | novig | 1.86 | 1.77 | +5.2% | converted | open |  |  |  |
 | 455 | Sat 12 Dec 6:10 PM CST | Vegas Golden Knights @ Toronto Maple Leafs | Under 6.5 | novig | 1.86 | 1.74 | +7.0% | converted | open |  |  |  |
 | 454 | Sat 12 Dec 6:00 PM CST | Nebraska Cornhuskers @ Missouri Tigers | Missouri Tigers | polymarket_us | 2.94 | 2.83 | +4.0% | exact | open |  |  |  |
