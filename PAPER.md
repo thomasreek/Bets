@@ -6,20 +6,20 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 498 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 368 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| **All** | 504 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 373 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
 | Converted / ladder | 50 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 80 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 265 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Other-books average | 81 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
+| Main lines | 271 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
 | Props | 233 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 323 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 143 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
+| Edge under 4% | 328 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge 4-8% | 144 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
 | Edge 8%+ | 32 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
-| americanfootball_ncaaf | 19 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_ncaaf | 20 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | americanfootball_nfl | 48 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_nba | 226 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_ncaab | 168 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
+| basketball_ncaab | 173 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
 | basketball_wncaab | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | icehockey_nhl | 13 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
 | mma_mixed_martial_arts | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
@@ -30,18 +30,24 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 | soccer_netherlands_eredivisie | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_uefa_champs_league | 2 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 | soccer_uefa_europa_league | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: betus | 12 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: betus | 13 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: bovada | 64 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
 | book: kalshi | 4 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: mybookieag | 4 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: novig | 287 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
-| book: polymarket_us | 76 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: prophetx | 51 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
+| book: novig | 288 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
+| book: polymarket_us | 78 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: prophetx | 53 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 504 | Sat 26 Dec 4:30 PM CST | Marshall Thundering Herd @ Central Michigan Chippewas | Marshall Thundering Herd | betus | 1.74 | 1.68 | +3.5% | exact | open |  |  |  |
+| 503 | Sun 13 Dec 6:00 PM CST | McNeese Cowboys @ Loyola Marymount Lions | Loyola Marymount Lions | polymarket_us | 2.44 | 2.33 | +4.5% | consensus | open |  |  |  |
+| 502 | Sat 12 Dec 6:00 PM CST | Colgate Raiders @ Iona Gaels | Iona Gaels | polymarket_us | 2.13 | 2.07 | +2.7% | exact | open |  |  |  |
+| 501 | Sat 12 Dec 5:00 PM CST | Florida Int'l Golden Panthers @ Xavier Musketeers | Under 167.5 | prophetx | 2.03 | 1.99 | +2.0% | exact | open |  |  |  |
+| 500 | Sat 12 Dec 5:00 PM CST | Elon Phoenix @ Richmond Spiders | Under 148 | prophetx | 1.90 | 1.85 | +2.6% | exact | open |  |  |  |
+| 499 | Sat 12 Dec 4:30 PM CST | Idaho Vandals @ South Dakota St Jackrabbits | Under 146.5 | novig | 2.01 | 1.94 | +3.3% | exact | open |  |  |  |
 | 498 | Sat 2 Jan 2:30 PM CST | Memphis Tigers @ Louisiana Tech Bulldogs | Louisiana Tech Bulldogs | kalshi | 2.52 | 2.35 | +7.0% | consensus | open |  |  |  |
 | 497 | Sat 26 Dec 4:30 PM CST | Marshall Thundering Herd @ Central Michigan Chippewas | Central Michigan Chippewas +2.5 | novig | 2.10 | 2.04 | +2.6% | consensus | open |  |  |  |
 | 496 | Sat 12 Dec 6:45 PM CST | Cody Haddon @ Chris Gutierrez | Under 2.5 | prophetx | 2.71 | 2.65 | +2.0% | exact | open |  |  |  |
