@@ -439,3 +439,4 @@ id,logged,sport_key,event,start,market,line,selection,book,odds,fair_odds,ev,sou
 438,2026-12-11T01:26:04Z,basketball_nba,Houston Rockets @ Los Angeles Clippers,2026-12-11T03:40:00Z,player_points_rebounds_assists,"[""Alperen Sengun"", 36.5]",Alperen Sengun Over 36.5,novig,1.97,1.9313,0.0201,"pinnacle, others 51%(5)",8.25,open,,,,,
 439,2026-12-12T13:07:42Z,soccer_italy_serie_b,Padova @ Juve Stabia,2026-12-12T14:00:00Z,totals,2.5,Over 2.5,betus,1.95,1.8491,0.0546,"pinnacle total 2.75, converted, others 52%(13)",8.42,open,,,,,
 440,2026-12-12T13:07:42Z,soccer_italy_serie_b,Padova @ Juve Stabia,2026-12-12T14:00:00Z,h2h,null,Juve Stabia,betus,1.95,1.8562,0.0505,"pinnacle, others 54%(23)",8.42,open,,,,,
+441,2026-12-12T14:54:56Z,soccer_efl_champ,Derby County @ Blackburn Rovers,2026-12-12T15:00:00Z,h2h,null,Derby County,betus,3.39,3.2941,0.0291,"pinnacle, others 29%(27)",3.35,open,,,,,
