@@ -188,3 +188,4 @@ id,placed,sport,event,selection,book,stake,odds,fair_odds,start,status,notes,clo
 187,2026-12-12,soccer_italy_serie_b,Padova @ Juve Stabia,Juve Stabia,betus,8.4,1.9524,1.8562,2026-12-12T14:00:00Z,won,"-105; Pinnacle same market, others 54%(23)",,
 188,2026-12-12,soccer_italy_serie_b,Padova @ Juve Stabia,Over 2.5,betus,8.4,1.9524,1.8491,2026-12-12T14:00:00Z,won,"-105; Pinnacle total 2.75 converted, others 52%(13)",,
 189,2026-12-12,basketball_ncaab,Minnesota Golden Gophers @ SMU Mustangs,SMU Mustangs -3.5,novig,4.45,2.8022,2.6605,2026-12-12T18:30:00Z,lost,converted from Pinnacle -2; paper #460,,
+190,2026-12-12,basketball_nba,Milwaukee Bucks @ Memphis Grizzlies,Tyler Herro Under 22.5 points,bovada,10.0,1.8,1.6795,2026-12-12T22:10:00Z,open,fair from Pinnacle 21.5 + ladder,,
