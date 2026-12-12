@@ -185,3 +185,5 @@ id,placed,sport,event,selection,book,stake,odds,fair_odds,start,status,notes,clo
 184,2026-12-11,basketball_nba,Denver Nuggets @ Golden State Warriors,Gui Santos 9+ points,novig,7.5,2.072,1.9766,2026-12-11T03:10:00Z,won,"47.5% shown, pays 15.54 on 7.50; pinnacle, others 50%(7)",,
 185,2026-12-11,basketball_nba,Denver Nuggets @ Golden State Warriors,Yaxel Lendeborg 4+ assists,novig,7.8,2.0295,1.9313,2026-12-11T03:10:00Z,won,"48.5% shown, pays 15.83 on 7.80; pinnacle, others 49%(8)",,
 186,2026-12-11,basketball_nba,Houston Rockets @ Los Angeles Clippers,Alperen Sengun 7+ assists,novig,7.92,2.0088,1.9093,2026-12-11T03:40:00Z,won,"49.0% shown, pays 15.91 on 7.92; pinnacle, others 51%(9)",,
+187,2026-12-12,soccer_italy_serie_b,Padova @ Juve Stabia,Juve Stabia,betus,8.4,1.9524,1.8562,2026-12-12T14:00:00Z,open,"-105; Pinnacle same market, others 54%(23)",,
+188,2026-12-12,soccer_italy_serie_b,Padova @ Juve Stabia,Over 2.5,betus,8.4,1.9524,1.8491,2026-12-12T14:00:00Z,open,"-105; Pinnacle total 2.75 converted, others 52%(13)",,
