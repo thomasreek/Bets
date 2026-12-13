@@ -12,7 +12,7 @@ Expected profit is what the bets were worth at the fair price when placed. Over 
 
 ## Closing line value
 
-Beat Pinnacle's closing price on **118 of 158** bets, average CLV **+1.9%**.
+Beat Pinnacle's closing price on **127 of 169** bets, average CLV **+2.1%**.
 
 CLV compares each bet's price with Pinnacle's fair price just before the game. A positive average over 30-50+ bets is the clearest sign the edges are real; results take hundreds of bets to show it.
 
@@ -20,24 +20,24 @@ CLV compares each bet's price with Pinnacle's fair price just before the game. A
 
 | # | Game time (Houston) | Event | Bet | Book | Stake | Odds | To win | Edge | CLV | Result | Profit |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 194 | Sat 12 Dec 8:10 PM CST | Minnesota Timberwolves @ Phoenix Suns | Jaden McDaniels Under 17.5 points | bovada | $6.96 | 2.149 (+115) | $8.00 | +7.5% |  | ✅ Won | $8.00 |
-| 193 | Sat 12 Dec 7:40 PM CST | New York Knicks @ Miami Heat | Giannis Antetokounmpo Over 45.5 PRA | novig | $7.50 | 2.072 (+107) | $8.04 | +4.8% |  | ✅ Won | $8.04 |
+| 194 | Sat 12 Dec 8:10 PM CST | Minnesota Timberwolves @ Phoenix Suns | Jaden McDaniels Under 17.5 points | bovada | $6.96 | 2.149 (+115) | $8.00 | +7.5% | +2.4% | ✅ Won | $8.00 |
+| 193 | Sat 12 Dec 7:40 PM CST | New York Knicks @ Miami Heat | Giannis Antetokounmpo Over 45.5 PRA | novig | $7.50 | 2.072 (+107) | $8.04 | +4.8% | -1.6% | ✅ Won | $8.04 |
 | 192 | Sat 12 Dec 7:15 PM CST | Chase Hooper @ Chris Padilla | Under 1.5 rounds | novig | $5.75 | 2.397 (+140) | $8.03 | +3.0% |  | ✅ Won | $8.03 |
-| 191 | Sat 12 Dec 7:10 PM CST | Golden State Warriors @ Cleveland Cavaliers | Sam Merrill Over 7.5 points | bovada | $6.40 | 2.250 (+125) | $8.00 | +8.5% |  | ❌ Lost | -$6.40 |
+| 191 | Sat 12 Dec 7:10 PM CST | Golden State Warriors @ Cleveland Cavaliers | Sam Merrill Over 7.5 points | bovada | $6.40 | 2.250 (+125) | $8.00 | +8.5% | +8.2% | ❌ Lost | -$6.40 |
 | 190 | Sat 12 Dec 4:10 PM CST | Milwaukee Bucks @ Memphis Grizzlies | Tyler Herro Under 22.5 points | bovada | $10.00 | 1.800 (-125) | $8.00 | +7.2% |  | ✅ Won | $8.00 |
-| 189 | Sat 12 Dec 12:30 PM CST | Minnesota Golden Gophers @ SMU Mustangs | SMU Mustangs -3.5 | novig | $4.45 | 2.802 (+180) | $8.02 | +5.3% |  | ❌ Lost | -$4.45 |
-| 188 | Sat 12 Dec 8:00 AM CST | Padova @ Juve Stabia | Over 2.5 | betus | $8.40 | 1.952 (-105) | $8.00 | +5.6% |  | ✅ Won | $8.00 |
-| 187 | Sat 12 Dec 8:00 AM CST | Padova @ Juve Stabia | Juve Stabia | betus | $8.40 | 1.952 (-105) | $8.00 | +5.2% |  | ✅ Won | $8.00 |
-| 186 | Thu 10 Dec 9:40 PM CST | Houston Rockets @ Los Angeles Clippers | Alperen Sengun 7+ assists | novig | $7.92 | 2.009 (+101) | $7.99 | +5.2% |  | ✅ Won | $7.99 |
-| 185 | Thu 10 Dec 9:10 PM CST | Denver Nuggets @ Golden State Warriors | Yaxel Lendeborg 4+ assists | novig | $7.80 | 2.030 (+103) | $8.03 | +5.1% |  | ✅ Won | $8.03 |
-| 184 | Thu 10 Dec 9:10 PM CST | Denver Nuggets @ Golden State Warriors | Gui Santos 9+ points | novig | $7.50 | 2.072 (+107) | $8.04 | +4.8% |  | ✅ Won | $8.04 |
-| 183 | Mon 7 Dec 7:10 PM CST | Brooklyn Nets @ Chicago Bulls | Michael Porter Jr 3+ assists | novig | $7.20 | 2.115 (+112) | $8.03 | +4.5% |  | ❌ Lost | -$7.20 |
+| 189 | Sat 12 Dec 12:30 PM CST | Minnesota Golden Gophers @ SMU Mustangs | SMU Mustangs -3.5 | novig | $4.45 | 2.802 (+180) | $8.02 | +5.3% | +5.3% | ❌ Lost | -$4.45 |
+| 188 | Sat 12 Dec 8:00 AM CST | Padova @ Juve Stabia | Over 2.5 | betus | $8.40 | 1.952 (-105) | $8.00 | +5.6% | +4.7% | ✅ Won | $8.00 |
+| 187 | Sat 12 Dec 8:00 AM CST | Padova @ Juve Stabia | Juve Stabia | betus | $8.40 | 1.952 (-105) | $8.00 | +5.2% | +6.4% | ✅ Won | $8.00 |
+| 186 | Thu 10 Dec 9:40 PM CST | Houston Rockets @ Los Angeles Clippers | Alperen Sengun 7+ assists | novig | $7.92 | 2.009 (+101) | $7.99 | +5.2% | -12.2% | ✅ Won | $7.99 |
+| 185 | Thu 10 Dec 9:10 PM CST | Denver Nuggets @ Golden State Warriors | Yaxel Lendeborg 4+ assists | novig | $7.80 | 2.030 (+103) | $8.03 | +5.1% | +4.8% | ✅ Won | $8.03 |
+| 184 | Thu 10 Dec 9:10 PM CST | Denver Nuggets @ Golden State Warriors | Gui Santos 9+ points | novig | $7.50 | 2.072 (+107) | $8.04 | +4.8% | +17.5% | ✅ Won | $8.04 |
+| 183 | Mon 7 Dec 7:10 PM CST | Brooklyn Nets @ Chicago Bulls | Michael Porter Jr 3+ assists | novig | $7.20 | 2.115 (+112) | $8.03 | +4.5% | +4.5% | ❌ Lost | -$7.20 |
 | 182 | Mon 7 Dec 7:10 PM CST | Golden State Warriors @ New Orleans Pelicans | Charles Bassey 9+ rebounds | novig | $3.80 | 3.111 (+211) | $8.02 | +13.9% |  | ✅ Won | $8.02 |
 | 181 | Mon 7 Dec 7:10 PM CST | Golden State Warriors @ New Orleans Pelicans | Charles Bassey 11+ points | novig | $5.20 | 2.617 (+162) | $8.41 | +15.3% |  | ✅ Won | $8.41 |
 | 180 | Mon 7 Dec 7:10 PM CST | Golden State Warriors @ New Orleans Pelicans | Stephen Curry Under 29.5 pts+reb+ast | bovada | $8.00 | 2.250 (+125) | $10.00 | +12.5% |  | ❌ Lost | -$8.00 |
 | 179 | Sun 6 Dec 12:00 PM CST | Mt. St. Mary's Mountaineers @ Canisius Golden Griffins | Over 141 | prophetx | $8.40 | 1.933 (-107) | $7.84 | +5.7% | -0.0% | ❌ Lost | -$8.40 |
 | 178 | Sun 6 Dec 12:00 PM CST | San Francisco 49ers @ New York Giants | Brock Purdy 14+ rushing yards | novig | $7.05 | 2.139 (+114) | $8.03 | +5.4% |  | ❌ Lost | -$7.05 |
-| 177 | Thu 10 Dec 2:00 PM CST | Sheffield Wednesday @ Leicester City | Leicester City -0.5 | betus | $9.12 | 1.877 (-114) | $8.00 | +7.9% |  | ✅ Won | $8.00 |
+| 177 | Thu 10 Dec 2:00 PM CST | Sheffield Wednesday @ Leicester City | Leicester City -0.5 | betus | $9.12 | 1.877 (-114) | $8.00 | +7.9% | +8.8% | ✅ Won | $8.00 |
 | 176 | Wed 2 Dec 8:10 PM CST | Sacramento Kings @ Phoenix Suns | Miles Bridges Under 14.5 points | bovada | $7.27 | 2.100 (+110) | $8.00 | +7.5% |  | ✅ Won | $8.00 |
 | 175 | Wed 2 Dec 7:10 PM CST | Indiana Pacers @ Atlanta Hawks | Dyson Daniels 8+ rebounds | novig | $9.30 | 1.860 (-116) | $8.00 | +6.6% | +0.1% | ❌ Lost | -$9.30 |
 | 174 | Wed 2 Dec 7:10 PM CST | Brooklyn Nets @ Oklahoma City Thunder | Julius Randle 2+ threes | novig | $8.90 | 1.895 (-112) | $7.97 | +4.5% | -4.4% | ❌ Lost | -$8.90 |
