@@ -193,3 +193,4 @@ id,placed,sport,event,selection,book,stake,odds,fair_odds,start,status,notes,clo
 192,2026-12-13,mma_mixed_martial_arts,Chase Hooper @ Chris Padilla,Under 1.5 rounds,novig,5.75,2.3965,2.3265,2026-12-13T01:15:00Z,won,Pinnacle exact; paper #553; slip pays 13.78 [no close],,
 193,2026-12-13,basketball_nba,New York Knicks @ Miami Heat,Giannis Antetokounmpo Over 45.5 PRA,novig,7.5,2.072,1.9766,2026-12-13T01:40:00Z,won,Pinnacle exact; paper #557; slip pays 15.54,2.1056,-0.016
 194,2026-12-13,basketball_nba,Minnesota Timberwolves @ Phoenix Suns,Jaden McDaniels Under 17.5 points,bovada,6.96,2.1494,2.0,2026-12-13T02:10:00Z,won,Pinnacle exact; paper #567,2.0998,0.0236
+195,2026-12-13,soccer_portugal_primeira_liga,Famalicão @ Moreirense FC,Under 2.25,bovada,8.4,1.9524,1.8698,2026-12-13T15:30:00Z,open,Pinnacle exact; quarter ball split Under 2 / Under 2.5,,
