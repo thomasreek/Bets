@@ -6,18 +6,18 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 589 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 430 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
-| Converted / ladder | 64 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 95 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 302 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Props | 287 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 374 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 176 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
+| **All** | 632 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 460 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| Converted / ladder | 68 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
+| Other-books average | 104 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
+| Main lines | 320 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Props | 312 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| Edge under 4% | 410 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge 4-8% | 183 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
 | Edge 8%+ | 39 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
 | americanfootball_ncaaf | 20 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| americanfootball_nfl | 50 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_nfl | 93 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_nba | 282 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_ncaab | 188 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
 | basketball_wncaab | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
@@ -32,17 +32,60 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 | soccer_uefa_champs_league | 2 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 | soccer_uefa_europa_league | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: betus | 14 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: bovada | 80 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
+| book: bovada | 83 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
 | book: kalshi | 5 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: mybookieag | 5 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: novig | 330 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
-| book: polymarket_us | 89 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: prophetx | 66 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
+| book: mybookieag | 6 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: novig | 341 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
+| book: polymarket_us | 109 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: prophetx | 74 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 632 | Sun 13 Dec 12:00 PM CST | Atlanta Falcons @ Cleveland Browns | Cleveland Browns +3.5 | polymarket_us | 1.35 | 1.32 | +2.0% | exact | open |  |  |  |
+| 631 | Sun 13 Dec 12:00 PM CST | Tampa Bay Buccaneers @ Baltimore Ravens | Over 31.5 | polymarket_us | 1.20 | 1.18 | +2.1% | consensus | open |  |  |  |
+| 630 | Sun 13 Dec 12:00 PM CST | Tennessee Titans @ Detroit Lions | Detroit Lions -9.5 | mybookieag | 2.00 | 1.96 | +2.1% | exact | open |  |  |  |
+| 629 | Sun 13 Dec 12:00 PM CST | Atlanta Falcons @ Cleveland Browns | Harold Fannin Jr. No | polymarket_us | 1.37 | 1.34 | +2.2% | exact | open |  |  |  |
+| 628 | Sun 13 Dec 12:00 PM CST | Tampa Bay Buccaneers @ Baltimore Ravens | Mark Andrews No | polymarket_us | 1.23 | 1.20 | +2.2% | exact | open |  |  |  |
+| 627 | Sun 13 Dec 12:00 PM CST | Atlanta Falcons @ Cleveland Browns | Under 30.5 | polymarket_us | 3.51 | 3.43 | +2.2% | exact | open |  |  |  |
+| 626 | Sun 13 Dec 12:00 PM CST | Tampa Bay Buccaneers @ Baltimore Ravens | Under 55.5 | polymarket_us | 1.23 | 1.20 | +2.3% | consensus | open |  |  |  |
+| 625 | Sun 13 Dec 12:00 PM CST | Houston Texans @ Washington Commanders | Jayden Daniels Over 28.5 | prophetx | 2.06 | 2.01 | +2.3% | exact | open |  |  |  |
+| 624 | Sun 13 Dec 12:00 PM CST | Tampa Bay Buccaneers @ Baltimore Ravens | Sean Tucker Over 7.5 | novig | 2.05 | 2.00 | +2.4% | exact | open |  |  |  |
+| 623 | Sun 13 Dec 12:00 PM CST | Tennessee Titans @ Detroit Lions | Calvin Ridley Under 15.5 | novig | 1.86 | 1.82 | +2.5% | exact | open |  |  |  |
+| 622 | Sun 13 Dec 12:00 PM CST | Tennessee Titans @ Detroit Lions | Sione Vaki Over 20.5 | prophetx | 1.81 | 1.77 | +2.5% | exact | open |  |  |  |
+| 621 | Sun 13 Dec 12:00 PM CST | Tennessee Titans @ Detroit Lions | Tennessee Titans +19.5 | polymarket_us | 1.35 | 1.32 | +2.5% | consensus | open |  |  |  |
+| 620 | Sun 13 Dec 12:00 PM CST | Denver Broncos @ New York Jets | Evan Engram Over 18.5 | novig | 2.03 | 1.98 | +2.5% | exact | open |  |  |  |
+| 619 | Sun 13 Dec 12:00 PM CST | Atlanta Falcons @ Cleveland Browns | Over 26.5 | polymarket_us | 1.23 | 1.20 | +2.6% | consensus | open |  |  |  |
+| 618 | Sun 13 Dec 12:00 PM CST | Kansas City Chiefs @ Cincinnati Bengals | Cincinnati Bengals +13.5 | polymarket_us | 1.21 | 1.18 | +2.6% | consensus | open |  |  |  |
+| 617 | Sun 13 Dec 12:00 PM CST | Kansas City Chiefs @ Cincinnati Bengals | Kenneth Walker III Over 82.5 | prophetx | 2.02 | 1.97 | +2.7% | exact | open |  |  |  |
+| 616 | Sun 13 Dec 12:00 PM CST | Houston Texans @ Washington Commanders | Woody Marks Over 15.5 | novig | 2.01 | 1.96 | +2.7% | exact | open |  |  |  |
+| 615 | Sun 13 Dec 12:00 PM CST | Kansas City Chiefs @ Cincinnati Bengals | Chase Brown Over 3.5 | prophetx | 1.90 | 1.85 | +2.7% | exact | open |  |  |  |
+| 614 | Sun 13 Dec 12:00 PM CST | Denver Broncos @ New York Jets | Over 41.5 | polymarket_us | 1.77 | 1.72 | +2.8% | exact | open |  |  |  |
+| 613 | Sun 13 Dec 12:00 PM CST | Chicago Bears @ Miami Dolphins | Miami Dolphins +21.5 | polymarket_us | 1.53 | 1.49 | +2.8% | consensus | open |  |  |  |
+| 612 | Sun 13 Dec 12:00 PM CST | Chicago Bears @ Miami Dolphins | Caleb Williams Over 12.5 | prophetx | 1.99 | 1.93 | +2.8% | exact | open |  |  |  |
+| 611 | Sun 13 Dec 12:00 PM CST | Chicago Bears @ Miami Dolphins | Luther Burden III Over 4.5 | novig | 2.05 | 1.99 | +2.9% | exact | open |  |  |  |
+| 610 | Sun 13 Dec 12:00 PM CST | Atlanta Falcons @ Cleveland Browns | Denzel Boston No | polymarket_us | 1.27 | 1.23 | +3.0% | exact | open |  |  |  |
+| 609 | Sun 13 Dec 12:00 PM CST | New Orleans Saints @ Carolina Panthers | Under 55.5 | polymarket_us | 1.31 | 1.27 | +3.0% | consensus | open |  |  |  |
+| 608 | Sun 13 Dec 12:00 PM CST | Denver Broncos @ New York Jets | Denver Broncos -7.5 | polymarket_us | 3.17 | 3.08 | +3.1% | exact | open |  |  |  |
+| 607 | Sun 13 Dec 12:00 PM CST | Atlanta Falcons @ Cleveland Browns | Andy Dalton Under 167.5 | novig | 2.03 | 1.97 | +3.1% | exact | open |  |  |  |
+| 606 | Sun 13 Dec 12:00 PM CST | Chicago Bears @ Miami Dolphins | Over 32.5 | polymarket_us | 1.34 | 1.30 | +3.3% | exact | open |  |  |  |
+| 605 | Sun 13 Dec 12:00 PM CST | Atlanta Falcons @ Cleveland Browns | Drake London Under 56.5 | prophetx | 2.04 | 1.97 | +3.4% | exact | open |  |  |  |
+| 604 | Sun 13 Dec 12:00 PM CST | Houston Texans @ Washington Commanders | Under 57.5 | polymarket_us | 1.24 | 1.20 | +3.4% | consensus | open |  |  |  |
+| 603 | Sun 13 Dec 12:00 PM CST | Tampa Bay Buccaneers @ Baltimore Ravens | Cade Otton Over 24.5 | prophetx | 1.85 | 1.79 | +3.5% | exact | open |  |  |  |
+| 602 | Sun 13 Dec 12:00 PM CST | Houston Texans @ Washington Commanders | Marvin Harrison Jr. Over 28.5 | novig | 1.87 | 1.81 | +3.5% | exact | open |  |  |  |
+| 601 | Sun 13 Dec 12:00 PM CST | Kansas City Chiefs @ Cincinnati Bengals | Mike Gesicki Over 18.5 | novig | 2.05 | 1.98 | +3.5% | exact | open |  |  |  |
+| 600 | Sun 13 Dec 12:00 PM CST | New Orleans Saints @ Carolina Panthers | New Orleans Saints +14.5 | polymarket_us | 1.31 | 1.26 | +3.7% | exact | open |  |  |  |
+| 599 | Sun 13 Dec 12:00 PM CST | Tennessee Titans @ Detroit Lions | Under 67.5 | polymarket_us | 1.22 | 1.18 | +3.7% | consensus | open |  |  |  |
+| 598 | Sun 13 Dec 12:00 PM CST | Kansas City Chiefs @ Cincinnati Bengals | Patrick Mahomes Over 12.5 | novig | 2.01 | 1.93 | +3.8% | exact | open |  |  |  |
+| 597 | Sun 13 Dec 12:00 PM CST | Atlanta Falcons @ Cleveland Browns | Denzel Boston Over 33.5 | prophetx | 2.09 | 2.00 | +4.4% | exact | open |  |  |  |
+| 596 | Sun 13 Dec 12:00 PM CST | Chicago Bears @ Miami Dolphins | Greg Dulcich Over 2.5 | novig | 1.75 | 1.66 | +4.9% | exact | open |  |  |  |
+| 595 | Sun 13 Dec 12:00 PM CST | Indianapolis Colts @ Philadelphia Eagles | Philadelphia Eagles -6.5 | polymarket_us | 2.90 | 2.75 | +5.4% | converted | open |  |  |  |
+| 594 | Sun 13 Dec 12:00 PM CST | Kansas City Chiefs @ Cincinnati Bengals | Emmett Johnson Under 11.5 | bovada | 1.95 | 1.83 | +6.4% | converted | open |  |  |  |
+| 593 | Sun 13 Dec 12:00 PM CST | Denver Broncos @ New York Jets | Courtland Sutton Under 2.5 | novig | 1.75 | 1.64 | +6.7% | exact | open |  |  |  |
+| 592 | Sun 13 Dec 12:00 PM CST | Houston Texans @ Washington Commanders | Jawhar Jordan Under 22.5 | bovada | 1.87 | 1.75 | +6.9% | converted | open |  |  |  |
+| 591 | Sun 13 Dec 12:00 PM CST | Tampa Bay Buccaneers @ Baltimore Ravens | Jacoby Brissett Under 252.5 | bovada | 1.69 | 1.57 | +7.5% | converted | open |  |  |  |
+| 590 | Sun 13 Dec 12:00 PM CST | Tennessee Titans @ Detroit Lions | Tennessee Titans | polymarket_us | 5.19 | 5.05 | +2.8% | exact | open |  |  |  |
 | 589 | Sun 13 Dec 11:00 AM CST | Western Carolina Catamounts @ Virginia Cavaliers | Over 148 | prophetx | 2.02 | 1.98 | +2.1% | exact | open |  |  |  |
 | 588 | Sun 13 Dec 11:00 AM CST | Alcorn St Braves @ Florida Gulf Coast Eagles | Florida Gulf Coast Eagles -18.5 | novig | 1.87 | 1.82 | +3.2% | exact | open |  |  |  |
 | 587 | Sun 13 Dec 11:00 AM CST | Western Carolina Catamounts @ Virginia Cavaliers | Virginia Cavaliers -26.5 | novig | 2.01 | 1.87 | +7.4% | exact | open |  |  |  |
