@@ -631,3 +631,4 @@ id,logged,sport_key,event,start,market,line,selection,book,odds,fair_odds,ev,sou
 630,2026-12-13T17:19:07Z,americanfootball_nfl,Tennessee Titans @ Detroit Lions,2026-12-13T18:00:00Z,spreads,-9.5,Detroit Lions -9.5,mybookieag,2.0,1.9583,0.0213,"pinnacle, others 51%(29)",8.0,open,,,,,
 631,2026-12-13T17:19:07Z,americanfootball_nfl,Tampa Bay Buccaneers @ Baltimore Ravens,2026-12-13T18:00:00Z,totals,31.5,Over 31.5,polymarket_us,1.2,1.1753,0.021,consensus(5),20.0,open,,,,,
 632,2026-12-13T17:19:07Z,americanfootball_nfl,Atlanta Falcons @ Cleveland Browns,2026-12-13T18:00:00Z,spreads,3.5,Cleveland Browns +3.5,polymarket_us,1.35,1.3234,0.0201,"pinnacle, others 74%(10)",20.0,open,,,,,
+633,2026-12-13T17:30:34Z,basketball_ncaab,Pepperdine Waves @ Sacramento St Hornets,2026-12-13T22:00:00Z,h2h,null,Sacramento St Hornets,polymarket_us,2.56,2.4737,0.0349,"pinnacle, others 39%(25)",5.13,open,,,,,
