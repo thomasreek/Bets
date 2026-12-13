@@ -584,3 +584,7 @@ id,logged,sport_key,event,start,market,line,selection,book,odds,fair_odds,ev,sou
 583,2026-12-12T23:45:16Z,basketball_ncaab,Murray St Racers @ Santa Clara Broncos,2026-12-13T04:59:00Z,spreads,-4.5,Murray St Racers +4.5,bovada,1.34,1.3022,0.029,consensus(5),20.0,open,,,,,
 584,2026-12-13T14:53:01Z,soccer_portugal_primeira_liga,Famalicão @ Moreirense FC,2026-12-13T15:30:00Z,totals,2.25,Under 2.25,bovada,1.95,1.8698,0.0429,"pinnacle, others 52%(3)",8.42,open,,,,,
 585,2026-12-13T14:53:01Z,soccer_netherlands_eredivisie,NEC Nijmegen @ AZ Alkmaar,2026-12-13T15:45:00Z,h2h,null,AZ Alkmaar,kalshi,1.6244,1.5873,0.0234,"pinnacle, others 62%(26)",12.81,open,,,,,
+586,2026-12-13T16:46:48Z,basketball_ncaab,Alcorn St Braves @ Florida Gulf Coast Eagles,2026-12-13T17:00:00Z,totals,154.5,Under 154.5,prophetx,2.1368,1.9778,0.0804,"pinnacle, others 48%(10)",7.04,open,,,,,
+587,2026-12-13T16:46:48Z,basketball_ncaab,Western Carolina Catamounts @ Virginia Cavaliers,2026-12-13T17:00:00Z,spreads,-26.5,Virginia Cavaliers -26.5,novig,2.0088,1.8706,0.0739,"pinnacle, others 50%(21)",7.93,open,,,,,
+588,2026-12-13T16:46:48Z,basketball_ncaab,Alcorn St Braves @ Florida Gulf Coast Eagles,2026-12-13T17:00:00Z,spreads,-18.5,Florida Gulf Coast Eagles -18.5,novig,1.873,1.8152,0.0318,"pinnacle, others 52%(11)",9.16,open,,,,,
+589,2026-12-13T16:46:48Z,basketball_ncaab,Western Carolina Catamounts @ Virginia Cavaliers,2026-12-13T17:00:00Z,totals,148.0,Over 148,prophetx,2.0192,1.9775,0.0211,pinnacle,7.85,open,,,,,
