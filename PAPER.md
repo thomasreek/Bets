@@ -6,20 +6,20 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 633 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 461 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
-| Converted / ladder | 68 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 104 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 321 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Props | 312 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 411 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 183 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
-| Edge 8%+ | 39 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| **All** | 649 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 469 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| Converted / ladder | 73 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
+| Other-books average | 107 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
+| Main lines | 325 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Props | 324 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| Edge under 4% | 420 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge 4-8% | 188 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
+| Edge 8%+ | 41 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
 | americanfootball_ncaaf | 20 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | americanfootball_nfl | 93 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_nba | 282 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_ncaab | 189 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
+| basketball_nba | 295 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| basketball_ncaab | 192 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
 | basketball_wncaab | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | icehockey_nhl | 21 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
 | mma_mixed_martial_arts | 4 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
@@ -32,17 +32,33 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 | soccer_uefa_champs_league | 2 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 | soccer_uefa_europa_league | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: betus | 14 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: bovada | 83 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
+| book: bovada | 90 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
 | book: kalshi | 5 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: mybookieag | 6 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: novig | 341 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
-| book: polymarket_us | 110 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: prophetx | 74 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
+| book: novig | 347 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
+| book: polymarket_us | 112 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: prophetx | 75 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 649 | Mon 14 Dec 8:00 PM CST | Denver Pioneers @ Utah Tech Trailblazers | Utah Tech Trailblazers | polymarket_us | 1.82 | 1.78 | +2.3% | consensus | open |  |  |  |
+| 648 | Sun 13 Dec 5:10 PM CST | Houston Rockets @ Chicago Bulls | Chicago Bulls +20.5 | polymarket_us | 1.30 | 1.27 | +2.1% | consensus | open |  |  |  |
+| 647 | Sun 13 Dec 5:10 PM CST | Houston Rockets @ Chicago Bulls | Reed Sheppard Over 1.5 | novig | 1.87 | 1.83 | +2.5% | exact | open |  |  |  |
+| 646 | Sun 13 Dec 5:10 PM CST | Houston Rockets @ Chicago Bulls | Tre Jones Over 12.5 | bovada | 2.10 | 2.05 | +2.5% | exact | open |  |  |  |
+| 645 | Sun 13 Dec 5:10 PM CST | Houston Rockets @ Chicago Bulls | Fred VanVleet Under 2.5 | prophetx | 1.80 | 1.75 | +2.8% | exact | open |  |  |  |
+| 644 | Sun 13 Dec 5:10 PM CST | Houston Rockets @ Chicago Bulls | Isaac Okoro Under 7.5 | bovada | 2.30 | 2.24 | +2.9% | exact | open |  |  |  |
+| 643 | Sun 13 Dec 5:10 PM CST | Houston Rockets @ Chicago Bulls | Tari Eason Over 5.5 | bovada | 2.20 | 2.12 | +3.8% | exact | open |  |  |  |
+| 642 | Sun 13 Dec 5:10 PM CST | Houston Rockets @ Chicago Bulls | Josh Giddey Over 6.5 | novig | 2.51 | 2.42 | +4.0% | exact | open |  |  |  |
+| 641 | Sun 13 Dec 5:10 PM CST | Houston Rockets @ Chicago Bulls | Jalen Smith Under 5.5 | bovada | 2.70 | 2.56 | +5.4% | converted | open |  |  |  |
+| 640 | Sun 13 Dec 5:10 PM CST | Houston Rockets @ Chicago Bulls | Tari Eason Over 1.5 | novig | 2.51 | 2.38 | +5.6% | consensus | open |  |  |  |
+| 639 | Sun 13 Dec 5:10 PM CST | Houston Rockets @ Chicago Bulls | Alperen Sengun Over 9.5 | bovada | 2.25 | 2.12 | +6.2% | exact | open |  |  |  |
+| 638 | Sun 13 Dec 5:10 PM CST | Houston Rockets @ Chicago Bulls | Alperen Sengun Over 21.5 | novig | 1.99 | 1.86 | +6.7% | converted | open |  |  |  |
+| 637 | Sun 13 Dec 5:10 PM CST | Houston Rockets @ Chicago Bulls | Tari Eason Under 0.5 | bovada | 2.80 | 2.62 | +7.1% | converted | open |  |  |  |
+| 636 | Sun 13 Dec 5:10 PM CST | Houston Rockets @ Chicago Bulls | Marcus Smart Under 5.5 | bovada | 2.20 | 2.01 | +9.5% | converted | open |  |  |  |
+| 635 | Sun 13 Dec 5:00 PM CST | North Carolina Central Eagles @ Iowa State Cyclones | North Carolina Central Eagles +40.5 | novig | 1.84 | 1.78 | +3.9% | exact | open |  |  |  |
+| 634 | Sun 13 Dec 5:00 PM CST | Western Illinois Leathernecks @ Iowa Hawkeyes | Under 133.5 | novig | 2.05 | 1.89 | +8.1% | converted | open |  |  |  |
 | 633 | Sun 13 Dec 4:00 PM CST | Pepperdine Waves @ Sacramento St Hornets | Sacramento St Hornets | polymarket_us | 2.56 | 2.47 | +3.5% | exact | open |  |  |  |
 | 632 | Sun 13 Dec 12:00 PM CST | Atlanta Falcons @ Cleveland Browns | Cleveland Browns +3.5 | polymarket_us | 1.35 | 1.32 | +2.0% | exact | open |  |  |  |
 | 631 | Sun 13 Dec 12:00 PM CST | Tampa Bay Buccaneers @ Baltimore Ravens | Over 31.5 | polymarket_us | 1.20 | 1.18 | +2.1% | consensus | open |  |  |  |
