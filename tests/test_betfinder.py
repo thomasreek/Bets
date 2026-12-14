@@ -340,9 +340,11 @@ class WinningsFeeTest(unittest.TestCase):
         # Bucknell +6.5 slip: 49.5% shown, $8.10 staked, pays $16.11.
         self.assertAlmostEqual(8.10 * net_odds("novig", 1 / 0.495), 16.11, delta=0.02)
 
-    def test_prophetx_two_percent_on_winnings(self):
+    def test_prophetx_fee_on_winnings(self):
         from betfinder.scanner import net_odds
-        self.assertAlmostEqual(net_odds("prophetx", 2.46), 1 + 1.46 * 0.98)
+        self.assertAlmostEqual(net_odds("prophetx", 2.46), 1 + 1.46 * 0.989)
+        # Iowa Under 132.5 slip: 46.3% shown, $7.01 staked, pays $15.14 less a $0.09 fee.
+        self.assertAlmostEqual(7.01 * net_odds("prophetx", 15.14 / 7.01), 15.05, delta=0.01)
 
 
 class ConversionTailTest(unittest.TestCase):
