@@ -199,5 +199,5 @@ id,placed,sport,event,selection,book,stake,odds,fair_odds,start,status,notes,clo
 198,2026-12-13,americanfootball_nfl,Kansas City Chiefs @ Cincinnati Bengals,Emmett Johnson Under 11.5 rush yds,bovada,8.4,1.9524,1.833,2026-12-13T18:00:00Z,won,Pinnacle nearby + ladder; paper #594,,
 199,2026-12-13,americanfootball_nfl,Houston Texans @ Washington Commanders,Jawhar Jordan Under 22.5 rush yds,bovada,9.2,1.8696,1.7495,2026-12-13T18:00:00Z,lost,Pinnacle nearby + ladder; paper #592,,
 200,2026-12-13,americanfootball_nfl,Denver Broncos @ New York Jets,Courtland Sutton Under 2.5 receptions,novig,10.5,1.7619,1.6373,2026-12-13T18:00:00Z,won,Pinnacle exact; paper #593; slip pays 18.50,,
-201,2026-12-13,basketball_nba,Houston Rockets @ Chicago Bulls,Marcus Smart Under 5.5 points,bovada,6.7,2.2,2.009,2026-12-13T23:10:00Z,open,Pinnacle 6.5 + ladder,,
-202,2026-12-13,basketball_ncaab,Western Illinois Leathernecks @ Iowa Hawkeyes,Under 132.5,prophetx,7.01,2.1469,1.9896,2026-12-13T23:00:00Z,open,Pinnacle exact; fair from scan EV (not in paper log); slip 15.14 less 0.09 fee,,
+201,2026-12-13,basketball_nba,Houston Rockets @ Chicago Bulls,Marcus Smart Under 5.5 points,bovada,6.7,2.2,2.009,2026-12-13T23:10:00Z,lost,Pinnacle 6.5 + ladder,,
+202,2026-12-13,basketball_ncaab,Western Illinois Leathernecks @ Iowa Hawkeyes,Under 132.5,prophetx,7.01,2.1469,1.9896,2026-12-13T23:00:00Z,won,Pinnacle exact; fair from scan EV (not in paper log); slip 15.14 less 0.09 fee,,
