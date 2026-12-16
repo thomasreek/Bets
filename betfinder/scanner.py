@@ -69,15 +69,28 @@ BOOK_PRESETS: dict[str, tuple[tuple[str, ...], str]] = {
 FEE_RATES: dict[str, float] = {"kalshi": 0.07}
 
 
-# Commission charged on net winnings. ProphetX slips show a $0.09 fee on $8.13 of profit
-# (about 1.1%; 2 slips, Dec 2026). Novig's slips pay about 3% less profit than the
-# displayed price implies (7 slips, Dec 2026).
-WINNINGS_FEES: dict[str, float] = {"prophetx": 0.011, "novig": 0.03}
+# Commission charged on net winnings, as a flat share. Novig's slips pay about 3% less
+# profit than the displayed price implies (7 slips, Dec 2026).
+WINNINGS_FEES: dict[str, float] = {"novig": 0.03}
+
+# Commission on net winnings that scales with the price: rate * P of the winnings, where
+# P = 1 / decimal odds (so rate * P * (1 - P) per $1 paid out, like Kalshi's fee). This
+# matches all six ProphetX trade slips to the cent (Dec 2026): about 1.25% at even money,
+# 0.8% at +200 and 1.7% at -200.
+PRICE_WINNINGS_FEES: dict[str, float] = {"prophetx": 0.025}
+
+
+def winnings_fee(book: str, odds: float) -> float:
+    """Share of net winnings the book keeps at these decimal odds (0 if none)."""
+    rate = PRICE_WINNINGS_FEES.get(book)
+    if rate:
+        return rate / odds
+    return WINNINGS_FEES.get(book, 0.0)
 
 
 def net_odds(book: str, odds: float) -> float:
     """Decimal odds after the book's fees (unchanged for books without one)."""
-    win_fee = WINNINGS_FEES.get(book)
+    win_fee = winnings_fee(book, odds)
     if win_fee:
         odds = 1.0 + (odds - 1.0) * (1.0 - win_fee)
     rate = FEE_RATES.get(book)
@@ -85,6 +98,20 @@ def net_odds(book: str, odds: float) -> float:
         return odds
     price = 1.0 / odds
     return 1.0 / (price + rate * price * (1.0 - price))
+
+
+def displayed_odds_for_net(book: str, net: float) -> float:
+    """The displayed decimal odds that pay `net` after a fee on winnings (inverse of net_odds).
+
+    Used for "take it down to" prices. Kalshi-style trading fees are not inverted here.
+    """
+    rate = PRICE_WINNINGS_FEES.get(book)
+    if rate:
+        # (d - 1) * (1 - rate / d) = net - 1  =>  d^2 - (net + rate) d + rate = 0
+        b = net + rate
+        return (b + (b * b - 4.0 * rate) ** 0.5) / 2.0
+    fee = WINNINGS_FEES.get(book, 0.0)
+    return 1.0 + (net - 1.0) / (1.0 - fee)
 
 
 @dataclass

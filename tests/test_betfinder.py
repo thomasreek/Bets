@@ -340,11 +340,23 @@ class WinningsFeeTest(unittest.TestCase):
         # Bucknell +6.5 slip: 49.5% shown, $8.10 staked, pays $16.11.
         self.assertAlmostEqual(8.10 * net_odds("novig", 1 / 0.495), 16.11, delta=0.02)
 
-    def test_prophetx_fee_on_winnings(self):
+    def test_prophetx_fee_scales_with_price(self):
         from betfinder.scanner import net_odds
-        self.assertAlmostEqual(net_odds("prophetx", 2.46), 1 + 1.46 * 0.989)
-        # Iowa Under 132.5 slip: 46.3% shown, $7.01 staked, pays $15.14 less a $0.09 fee.
-        self.assertAlmostEqual(7.01 * net_odds("prophetx", 15.14 / 7.01), 15.05, delta=0.01)
+        # (shown %, stake, gross payout, fee on the slip), ProphetX slips Dec 2026.
+        slips = [(0.463, 7.01, 15.14, 0.09), (0.4695, 7.18, 15.29, 0.10),
+                 (0.4926, 7.85, 15.94, 0.10), (0.5074, 8.40, 16.56, 0.10),
+                 (0.5283, 9.09, 17.21, 0.11)]
+        for pct, stake, gross, fee in slips:
+            got = stake * net_odds("prophetx", gross / stake)
+            self.assertAlmostEqual(got, gross - fee, delta=0.006)
+        # About 1.25% of winnings at even money.
+        self.assertAlmostEqual(net_odds("prophetx", 2.0), 1 + 0.9875)
+
+    def test_displayed_odds_inverts_net(self):
+        from betfinder.scanner import displayed_odds_for_net, net_odds
+        for book in ("prophetx", "novig", "bovada"):
+            for d in (1.5, 1.91, 2.0, 2.6, 4.0):
+                self.assertAlmostEqual(displayed_odds_for_net(book, net_odds(book, d)), d)
 
 
 class ConversionTailTest(unittest.TestCase):
