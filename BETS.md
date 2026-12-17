@@ -12,7 +12,7 @@ Expected profit is what the bets were worth at the fair price when placed. Over 
 
 ## Closing line value
 
-Beat Pinnacle's closing price on **127 of 169** bets, average CLV **+2.1%**.
+Beat Pinnacle's closing price on **133 of 178** bets, average CLV **+2.0%**.
 
 CLV compares each bet's price with Pinnacle's fair price just before the game. A positive average over 30-50+ bets is the clearest sign the edges are real; results take hundreds of bets to show it.
 
@@ -23,20 +23,20 @@ CLV compares each bet's price with Pinnacle's fair price just before the game. A
 | 211 | Tue 15 Dec 10:10 PM CST | Denver Nuggets @ Portland Trail Blazers | Ja Morant Under 20.5 points | bovada | $10.00 | 1.800 (-125) | $8.00 | +5.6% |  | ❌ Lost | -$10.00 |
 | 210 | Tue 15 Dec 10:10 PM CST | Denver Nuggets @ Portland Trail Blazers | Scoot Henderson Under 16.5 points | bovada | $10.40 | 1.769 (-130) | $8.00 | +5.8% |  | ✅ Won | $8.00 |
 | 209 | Tue 15 Dec 7:11 PM CST | San Antonio Spurs @ Cleveland Cavaliers | Julian Champagnie Under 9.5 points | novig | $5.40 | 2.485 (+149) | $8.02 | +7.6% |  | ✅ Won | $8.02 |
-| 208 | Tue 15 Dec 7:11 PM CST | San Antonio Spurs @ Cleveland Cavaliers | Stephon Castle Under 7.5 assists | novig | $6.24 | 2.285 (+129) | $8.02 | +14.3% |  | ❌ Lost | -$6.24 |
+| 208 | Tue 15 Dec 7:11 PM CST | San Antonio Spurs @ Cleveland Cavaliers | Stephon Castle Under 7.5 assists | novig | $6.24 | 2.285 (+129) | $8.02 | +14.3% | +4.8% | ❌ Lost | -$6.24 |
 | 207 | Tue 15 Dec 7:11 PM CST | San Antonio Spurs @ Cleveland Cavaliers | Stephon Castle Under 17.5 points | novig | $5.75 | 2.397 (+140) | $8.03 | +15.6% |  | ❌ Lost | -$5.75 |
 | 206 | Tue 15 Dec 10:10 PM CST | Denver Nuggets @ Portland Trail Blazers | Nikola Jokic Over 25.5 points | prophetx | $7.18 | 2.116 (+112) | $8.01 | +7.0% |  | ✅ Won | $8.01 |
-| 205 | Tue 15 Dec 7:11 PM CST | San Antonio Spurs @ Cleveland Cavaliers | San Antonio Spurs -5 | prophetx | $7.85 | 2.018 (+102) | $7.99 | +8.8% |  | ❌ Lost | -$7.85 |
-| 204 | Tue 15 Dec 6:10 PM CST | Florida Panthers @ Boston Bruins | Brad Marchand Under 0.5 points | prophetx | $9.09 | 1.881 (-113) | $8.01 | +5.1% |  | ✅ Won | $8.01 |
-| 203 | Tue 15 Dec 6:00 PM CST | Iona Gaels @ Charlotte 49ers | Under 137.5 | prophetx | $8.40 | 1.960 (-104) | $8.06 | +5.2% |  | ❌ Lost | -$8.40 |
-| 202 | Sun 13 Dec 5:00 PM CST | Western Illinois Leathernecks @ Iowa Hawkeyes | Under 132.5 | prophetx | $7.01 | 2.147 (+115) | $8.04 | +7.9% |  | ✅ Won | $8.04 |
+| 205 | Tue 15 Dec 7:11 PM CST | San Antonio Spurs @ Cleveland Cavaliers | San Antonio Spurs -5 | prophetx | $7.85 | 2.018 (+102) | $7.99 | +8.8% | -11.0% | ❌ Lost | -$7.85 |
+| 204 | Tue 15 Dec 6:10 PM CST | Florida Panthers @ Boston Bruins | Brad Marchand Under 0.5 points | prophetx | $9.09 | 1.881 (-113) | $8.01 | +5.1% | +5.1% | ✅ Won | $8.01 |
+| 203 | Tue 15 Dec 6:00 PM CST | Iona Gaels @ Charlotte 49ers | Under 137.5 | prophetx | $8.40 | 1.960 (-104) | $8.06 | +5.2% | +2.1% | ❌ Lost | -$8.40 |
+| 202 | Sun 13 Dec 5:00 PM CST | Western Illinois Leathernecks @ Iowa Hawkeyes | Under 132.5 | prophetx | $7.01 | 2.147 (+115) | $8.04 | +7.9% | +8.0% | ✅ Won | $8.04 |
 | 201 | Sun 13 Dec 5:10 PM CST | Houston Rockets @ Chicago Bulls | Marcus Smart Under 5.5 points | bovada | $6.70 | 2.200 (+120) | $8.04 | +9.5% |  | ❌ Lost | -$6.70 |
-| 200 | Sun 13 Dec 12:00 PM CST | Denver Broncos @ New York Jets | Courtland Sutton Under 2.5 receptions | novig | $10.50 | 1.762 (-131) | $8.00 | +7.6% |  | ✅ Won | $8.00 |
+| 200 | Sun 13 Dec 12:00 PM CST | Denver Broncos @ New York Jets | Courtland Sutton Under 2.5 receptions | novig | $10.50 | 1.762 (-131) | $8.00 | +7.6% | -5.5% | ✅ Won | $8.00 |
 | 199 | Sun 13 Dec 12:00 PM CST | Houston Texans @ Washington Commanders | Jawhar Jordan Under 22.5 rush yds | bovada | $9.20 | 1.870 (-115) | $8.00 | +6.9% |  | ❌ Lost | -$9.20 |
 | 198 | Sun 13 Dec 12:00 PM CST | Kansas City Chiefs @ Cincinnati Bengals | Emmett Johnson Under 11.5 rush yds | bovada | $8.40 | 1.952 (-105) | $8.00 | +6.5% |  | ✅ Won | $8.00 |
-| 197 | Sun 13 Dec 11:00 AM CST | Western Carolina Catamounts @ Virginia Cavaliers | Virginia Cavaliers -26.5 | novig | $7.93 | 2.009 (+101) | $8.00 | +7.4% |  | ✅ Won | $8.00 |
-| 196 | Sun 13 Dec 11:00 AM CST | Alcorn St Braves @ Florida Gulf Coast Eagles | Under 154.5 | prophetx | $7.01 | 2.147 (+115) | $8.04 | +8.5% |  | ❌ Lost | -$7.01 |
-| 195 | Sun 13 Dec 9:30 AM CST | Famalicão @ Moreirense FC | Under 2.25 | bovada | $8.40 | 1.952 (-105) | $8.00 | +4.4% |  | ❌ Lost | -$8.40 |
+| 197 | Sun 13 Dec 11:00 AM CST | Western Carolina Catamounts @ Virginia Cavaliers | Virginia Cavaliers -26.5 | novig | $7.93 | 2.009 (+101) | $8.00 | +7.4% | +0.4% | ✅ Won | $8.00 |
+| 196 | Sun 13 Dec 11:00 AM CST | Alcorn St Braves @ Florida Gulf Coast Eagles | Under 154.5 | prophetx | $7.01 | 2.147 (+115) | $8.04 | +8.5% | -1.6% | ❌ Lost | -$7.01 |
+| 195 | Sun 13 Dec 9:30 AM CST | Famalicão @ Moreirense FC | Under 2.25 | bovada | $8.40 | 1.952 (-105) | $8.00 | +4.4% | +5.0% | ❌ Lost | -$8.40 |
 | 194 | Sat 12 Dec 8:10 PM CST | Minnesota Timberwolves @ Phoenix Suns | Jaden McDaniels Under 17.5 points | bovada | $6.96 | 2.149 (+115) | $8.00 | +7.5% | +2.4% | ✅ Won | $8.00 |
 | 193 | Sat 12 Dec 7:40 PM CST | New York Knicks @ Miami Heat | Giannis Antetokounmpo Over 45.5 PRA | novig | $7.50 | 2.072 (+107) | $8.04 | +4.8% | -1.6% | ✅ Won | $8.04 |
 | 192 | Sat 12 Dec 7:15 PM CST | Chase Hooper @ Chris Padilla | Under 1.5 rounds | novig | $5.75 | 2.397 (+140) | $8.03 | +3.0% |  | ✅ Won | $8.03 |
