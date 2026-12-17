@@ -207,6 +207,6 @@ id,placed,sport,event,selection,book,stake,odds,fair_odds,start,status,notes,clo
 206,2026-12-16,basketball_nba,Denver Nuggets @ Portland Trail Blazers,Nikola Jokic Over 25.5 points,prophetx,7.18,2.1156,1.9763,2026-12-16T04:10:00Z,open,"paper #695; pinnacle 24.5 + ladder(2), oth; slip 15.29 less 0.10 fee",,
 207,2026-12-16,basketball_nba,San Antonio Spurs @ Cleveland Cavaliers,Stephon Castle Under 17.5 points,novig,5.75,2.3965,2.0738,2026-12-16T01:11:00Z,lost,paper #675; pinnacle; slip pays 13.78,,
 208,2026-12-16,basketball_nba,San Antonio Spurs @ Cleveland Cavaliers,Stephon Castle Under 7.5 assists,novig,6.24,2.2853,2.0,2026-12-16T01:11:00Z,lost,"paper #677; pinnacle, others 47%(5); slip pays 14.26",,
-209,2026-12-16,basketball_nba,San Antonio Spurs @ Cleveland Cavaliers,Julian Champagnie Under 9.5 points,novig,5.4,2.4852,2.3094,2026-12-16T01:11:00Z,open,paper #679; pinnacle 10.5 + ladder(2); slip pays 13.42,,
+209,2026-12-16,basketball_nba,San Antonio Spurs @ Cleveland Cavaliers,Julian Champagnie Under 9.5 points,novig,5.4,2.4852,2.3094,2026-12-16T01:11:00Z,won,paper #679; pinnacle 10.5 + ladder(2); slip pays 13.42,,
 210,2026-12-16,basketball_nba,Denver Nuggets @ Portland Trail Blazers,Scoot Henderson Under 16.5 points,bovada,10.4,1.7692,1.6717,2026-12-16T04:10:00Z,open,paper #696; pinnacle 15.5 + ladder(2); Bovada -130,,
 211,2026-12-16,basketball_nba,Denver Nuggets @ Portland Trail Blazers,Ja Morant Under 20.5 points,bovada,10.0,1.8,1.7043,2026-12-16T04:10:00Z,open,paper #697; pinnacle 19.5 + ladder(2); Bovada -125,,
