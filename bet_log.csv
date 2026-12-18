@@ -210,3 +210,4 @@ id,placed,sport,event,selection,book,stake,odds,fair_odds,start,status,notes,clo
 209,2026-12-16,basketball_nba,San Antonio Spurs @ Cleveland Cavaliers,Julian Champagnie Under 9.5 points,novig,5.4,2.4852,2.3094,2026-12-16T01:11:00Z,won,paper #679; pinnacle 10.5 + ladder(2); slip pays 13.42 [no close],,
 210,2026-12-16,basketball_nba,Denver Nuggets @ Portland Trail Blazers,Scoot Henderson Under 16.5 points,bovada,10.4,1.7692,1.6717,2026-12-16T04:10:00Z,won,paper #696; pinnacle 15.5 + ladder(2); Bovada -130 [no close],,
 211,2026-12-16,basketball_nba,Denver Nuggets @ Portland Trail Blazers,Ja Morant Under 20.5 points,bovada,10.0,1.8,1.7043,2026-12-16T04:10:00Z,lost,paper #697; pinnacle 19.5 + ladder(2); Bovada -125 [no close],,
+212,2026-12-18,basketball_nba,Golden State Warriors @ Toronto Raptors,Under 225.5,prophetx,6.92,2.1575,2.0492,2026-12-19T00:10:00Z,open,Pinnacle exact; fair from scan EV (not in paper log); slip 15.02 less 0.09 fee,,
