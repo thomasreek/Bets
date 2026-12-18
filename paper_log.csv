@@ -700,3 +700,4 @@ id,logged,sport_key,event,start,market,line,selection,book,odds,fair_odds,ev,sou
 699,2026-12-15T23:42:25Z,basketball_nba,Denver Nuggets @ Portland Trail Blazers,2026-12-16T04:10:00Z,totals,219.5,Under 219.5,polymarket_us,5.56,5.3993,0.0298,consensus(5),1.75,open,,,,,
 700,2026-12-15T23:42:25Z,basketball_nba,Denver Nuggets @ Portland Trail Blazers,2026-12-16T04:10:00Z,player_rebounds,"[""Christian Braun"", 4.5]",Christian Braun Over 4.5,novig,2.1834,2.1323,0.0239,"pinnacle, others 46%(8)",6.76,open,,,,,
 701,2026-12-15T23:42:25Z,basketball_nba,Denver Nuggets @ Portland Trail Blazers,2026-12-16T04:10:00Z,spreads,3.5,Portland Trail Blazers +3.5,polymarket_us,1.82,1.7828,0.0209,"pinnacle, others 55%(11)",9.76,open,,,,,
+702,2026-12-18T15:08:17Z,americanfootball_ncaaf,UConn Huskies @ Florida Atlantic Owls,2026-12-18T16:00:00Z,totals,68.5,Under 68.5,prophetx,2.0173,1.9722,0.0229,"pinnacle, others 50%(14)",7.86,open,,,,,
