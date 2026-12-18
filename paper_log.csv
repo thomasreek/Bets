@@ -702,3 +702,5 @@ id,logged,sport_key,event,start,market,line,selection,book,odds,fair_odds,ev,sou
 701,2026-12-15T23:42:25Z,basketball_nba,Denver Nuggets @ Portland Trail Blazers,2026-12-16T04:10:00Z,spreads,3.5,Portland Trail Blazers +3.5,polymarket_us,1.82,1.7828,0.0209,"pinnacle, others 55%(11)",9.76,open,,,,,
 702,2026-12-18T15:08:17Z,americanfootball_ncaaf,UConn Huskies @ Florida Atlantic Owls,2026-12-18T16:00:00Z,totals,68.5,Under 68.5,prophetx,2.0173,1.9722,0.0229,"pinnacle, others 50%(14)",7.86,open,,,,,
 703,2026-12-18T18:27:46Z,basketball_ncaab,Loyola (Chi) Ramblers @ Florida Atlantic Owls,2026-12-18T19:00:00Z,totals,148.5,Under 148.5,prophetx,2.0869,2.0459,0.02,"pinnacle, others 49%(9)",7.36,open,,,,,
+704,2026-12-18T19:30:46Z,basketball_euroleague,Beşiktaş J.K. @ KK Crvena zvezda,2026-12-18T19:36:00Z,totals,172.5,Over 172.5,bovada,1.87,1.7222,0.0858,"pinnacle, others 54%(3)",9.2,open,,,,,
+705,2026-12-18T19:30:46Z,americanfootball_ncaaf,Cincinnati Bearcats @ Alabama Crimson Tide,2026-12-18T19:40:00Z,spreads,-13.5,Cincinnati Bearcats +13.5,polymarket_us,2.11,2.0679,0.0204,"pinnacle, others 48%(12)",7.21,open,,,,,
