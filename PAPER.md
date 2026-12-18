@@ -6,23 +6,23 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 712 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 515 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
-| Converted / ladder | 78 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 119 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 362 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Props | 350 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 467 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 199 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
-| Edge 8%+ | 46 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| **All** | 750 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 535 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| Converted / ladder | 81 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
+| Other-books average | 134 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
+| Main lines | 385 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Props | 365 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| Edge under 4% | 492 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge 4-8% | 210 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
+| Edge 8%+ | 48 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
 | americanfootball_ncaaf | 23 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | americanfootball_nfl | 93 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_euroleague | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_nba | 317 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_ncaab | 217 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
+| basketball_nba | 336 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| basketball_ncaab | 233 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
 | basketball_wncaab | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| icehockey_nhl | 33 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
+| icehockey_nhl | 36 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
 | mma_mixed_martial_arts | 4 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_efl_champ | 3 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_england_league1 | 3 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
@@ -33,17 +33,55 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 | soccer_uefa_champs_league | 2 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 | soccer_uefa_europa_league | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: betus | 16 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: bovada | 97 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
+| book: bovada | 101 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
 | book: kalshi | 5 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: mybookieag | 6 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: novig | 371 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
-| book: polymarket_us | 122 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: prophetx | 95 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
+| book: novig | 385 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
+| book: polymarket_us | 130 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: prophetx | 107 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 750 | Sat 19 Dec 6:00 PM CST | Sam Houston St Bearkats @ Utah Utes | Sam Houston St Bearkats +4.5 | novig | 2.10 | 2.05 | +2.3% | consensus | open |  |  |  |
+| 749 | Sat 19 Dec 5:30 PM CST | Arkansas Razorbacks @ Arizona Wildcats | Arizona Wildcats -7.5 | novig | 2.10 | 2.05 | +2.1% | consensus | open |  |  |  |
+| 748 | Sat 19 Dec 4:00 PM CST | Gonzaga Bulldogs @ Michigan St Spartans | Under 148.5 | prophetx | 2.13 | 2.04 | +4.3% | consensus | open |  |  |  |
+| 747 | Sat 19 Dec 1:00 PM CST | Mercer Bears @ Chattanooga Mocs | Chattanooga Mocs -4.5 | prophetx | 2.12 | 2.07 | +2.3% | consensus | open |  |  |  |
+| 746 | Sat 19 Dec 1:00 PM CST | Wright St Raiders @ Temple Owls | Wright St Raiders | prophetx | 2.04 | 1.97 | +3.3% | consensus | open |  |  |  |
+| 745 | Sat 19 Dec 12:30 PM CST | Eastern Michigan Eagles @ Louisville Cardinals | Eastern Michigan Eagles +23.5 | prophetx | 2.10 | 1.98 | +6.0% | consensus | open |  |  |  |
+| 744 | Sat 19 Dec 12:00 PM CST | Monmouth Hawks @ Pennsylvania Quakers | Pennsylvania Quakers -9.5 | prophetx | 2.13 | 2.07 | +2.7% | consensus | open |  |  |  |
+| 743 | Sat 19 Dec 12:00 PM CST | South Carolina Gamecocks @ Maryland Terrapins | South Carolina Gamecocks +5.5 | prophetx | 2.07 | 1.97 | +4.7% | consensus | open |  |  |  |
+| 742 | Sat 19 Dec 12:00 PM CST | Tennessee Tech Golden Eagles @ The Citadel Bulldogs | The Citadel Bulldogs +11.5 | prophetx | 2.10 | 2.00 | +4.9% | consensus | open |  |  |  |
+| 741 | Fri 18 Dec 7:00 PM CST | Belmont Bruins @ Bradley Braves | Bradley Braves | polymarket_us | 2.27 | 2.22 | +2.1% | exact | open |  |  |  |
+| 740 | Fri 18 Dec 6:10 PM CST | Golden State Warriors @ Toronto Raptors | Toronto Raptors | polymarket_us | 2.50 | 2.45 | +2.1% | exact | open |  |  |  |
+| 739 | Fri 18 Dec 6:00 PM CST | Campbell Fighting Camels @ East Carolina Pirates | East Carolina Pirates | prophetx | 2.08 | 2.01 | +3.6% | exact | open |  |  |  |
+| 738 | Fri 18 Dec 6:10 PM CST | Oklahoma City Thunder @ Charlotte Hornets | Ajay Mitchell Over 3.5 | novig | 1.75 | 1.71 | +2.1% | exact | open |  |  |  |
+| 737 | Fri 18 Dec 6:10 PM CST | Oklahoma City Thunder @ Charlotte Hornets | Shai Gilgeous-Alexander Over 1.5 | novig | 1.69 | 1.65 | +2.3% | exact | open |  |  |  |
+| 736 | Fri 18 Dec 6:10 PM CST | Oklahoma City Thunder @ Charlotte Hornets | Ajay Mitchell Over 3.5 | novig | 2.03 | 1.98 | +2.3% | exact | open |  |  |  |
+| 735 | Fri 18 Dec 6:10 PM CST | Seattle Kraken @ Pittsburgh Penguins | Brandon Montour Under 0.5 | novig | 1.95 | 1.90 | +2.4% | exact | open |  |  |  |
+| 734 | Fri 18 Dec 6:10 PM CST | Oklahoma City Thunder @ Charlotte Hornets | Charlotte Hornets +12.5 | polymarket_us | 1.32 | 1.29 | +2.5% | consensus | open |  |  |  |
+| 733 | Fri 18 Dec 6:10 PM CST | Oklahoma City Thunder @ Charlotte Hornets | Oklahoma City Thunder +7.5 | polymarket_us | 1.30 | 1.27 | +2.5% | consensus | open |  |  |  |
+| 732 | Fri 18 Dec 6:10 PM CST | Golden State Warriors @ Toronto Raptors | Over 238.5 | polymarket_us | 4.35 | 4.24 | +2.6% | consensus | open |  |  |  |
+| 731 | Fri 18 Dec 6:10 PM CST | Golden State Warriors @ Toronto Raptors | Stephen Curry Under 3.5 | prophetx | 1.79 | 1.74 | +2.7% | exact | open |  |  |  |
+| 730 | Fri 18 Dec 6:10 PM CST | Nashville Predators @ New York Rangers | Adam Fox Over 0.5 | novig | 1.65 | 1.61 | +2.8% | exact | open |  |  |  |
+| 729 | Fri 18 Dec 6:10 PM CST | Oklahoma City Thunder @ Charlotte Hornets | Isaiah Hartenstein Over 9.5 | novig | 2.08 | 2.02 | +2.9% | exact | open |  |  |  |
+| 728 | Fri 18 Dec 6:10 PM CST | New York Knicks @ Washington Wizards | Alex Sarr Under 1.5 | prophetx | 1.56 | 1.52 | +3.0% | exact | open |  |  |  |
+| 727 | Fri 18 Dec 6:10 PM CST | New York Knicks @ Washington Wizards | Kyshawn George Under 15.5 | novig | 2.29 | 2.21 | +3.7% | exact | open |  |  |  |
+| 726 | Fri 18 Dec 6:10 PM CST | Seattle Kraken @ Pittsburgh Penguins | Bryan Rust Over 0.5 | novig | 1.69 | 1.62 | +4.1% | exact | open |  |  |  |
+| 725 | Fri 18 Dec 6:10 PM CST | New York Knicks @ Washington Wizards | Karl-Anthony Towns Over 3.5 | novig | 1.78 | 1.70 | +4.7% | exact | open |  |  |  |
+| 724 | Fri 18 Dec 6:10 PM CST | New York Knicks @ Washington Wizards | Mikal Bridges Under 13.5 | bovada | 2.05 | 1.95 | +4.9% | exact | open |  |  |  |
+| 723 | Fri 18 Dec 6:10 PM CST | New York Knicks @ Washington Wizards | Kyshawn George Under 2.5 | novig | 1.70 | 1.62 | +5.1% | converted | open |  |  |  |
+| 722 | Fri 18 Dec 6:10 PM CST | New York Knicks @ Washington Wizards | Trae Young Under 1.5 | bovada | 3.00 | 2.82 | +6.4% | converted | open |  |  |  |
+| 721 | Fri 18 Dec 6:10 PM CST | Golden State Warriors @ Toronto Raptors | Toronto Raptors +3.5 | polymarket_us | 2.08 | 1.94 | +7.1% | exact | open |  |  |  |
+| 720 | Fri 18 Dec 6:10 PM CST | New York Knicks @ Washington Wizards | Kyshawn George Under 3.5 | bovada | 2.50 | 2.33 | +7.5% | exact | open |  |  |  |
+| 719 | Fri 18 Dec 6:10 PM CST | Golden State Warriors @ Toronto Raptors | Under 221.5 | polymarket_us | 2.70 | 2.48 | +8.7% | converted | open |  |  |  |
+| 718 | Fri 18 Dec 6:10 PM CST | New York Knicks @ Washington Wizards | New York Knicks -22.5 | polymarket_us | 7.69 | 6.83 | +12.6% | consensus | open |  |  |  |
+| 717 | Fri 18 Dec 6:00 PM CST | South Dakota St Jackrabbits @ Eastern Kentucky Colonels | South Dakota St Jackrabbits +1.5 | bovada | 1.59 | 1.56 | +2.1% | consensus | open |  |  |  |
+| 716 | Fri 18 Dec 6:00 PM CST | Georgia St Panthers @ Pittsburgh Panthers | Over 147.5 | prophetx | 1.92 | 1.87 | +2.4% | exact | open |  |  |  |
+| 715 | Fri 18 Dec 6:00 PM CST | William & Mary Tribe @ Richmond Spiders | Over 162.5 | novig | 1.93 | 1.87 | +3.1% | exact | open |  |  |  |
+| 714 | Fri 18 Dec 6:00 PM CST | Drake Bulldogs @ Davidson Wildcats | Under 139.5 | novig | 1.86 | 1.80 | +3.6% | exact | open |  |  |  |
+| 713 | Fri 18 Dec 5:30 PM CST | Binghamton Bearcats @ Niagara Purple Eagles | Over 140.5 | prophetx | 2.05 | 2.01 | +2.1% | consensus | open |  |  |  |
 | 712 | Sat 19 Dec 5:00 PM CST | Dayton Flyers @ Liberty Flames | Liberty Flames | polymarket_us | 2.13 | 2.06 | +3.2% | consensus | open |  |  |  |
 | 711 | Sat 19 Dec 4:30 PM CST | Colorado Buffaloes @ Purdue Boilermakers | Colorado Buffaloes +5.5 | novig | 2.10 | 2.03 | +3.3% | consensus | open |  |  |  |
 | 710 | Sat 19 Dec 11:00 AM CST | Ohio State Buckeyes @ Kansas Jayhawks | Kansas Jayhawks | polymarket_us | 1.37 | 1.34 | +2.1% | consensus | open |  |  |  |
