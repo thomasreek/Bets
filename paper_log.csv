@@ -704,3 +704,4 @@ id,logged,sport_key,event,start,market,line,selection,book,odds,fair_odds,ev,sou
 703,2026-12-18T18:27:46Z,basketball_ncaab,Loyola (Chi) Ramblers @ Florida Atlantic Owls,2026-12-18T19:00:00Z,totals,148.5,Under 148.5,prophetx,2.0869,2.0459,0.02,"pinnacle, others 49%(9)",7.36,open,,,,,
 704,2026-12-18T19:30:46Z,basketball_euroleague,Beşiktaş J.K. @ KK Crvena zvezda,2026-12-18T19:36:00Z,totals,172.5,Over 172.5,bovada,1.87,1.7222,0.0858,"pinnacle, others 54%(3)",9.2,open,,,,,
 705,2026-12-18T19:30:46Z,americanfootball_ncaaf,Cincinnati Bearcats @ Alabama Crimson Tide,2026-12-18T19:40:00Z,spreads,-13.5,Cincinnati Bearcats +13.5,polymarket_us,2.11,2.0679,0.0204,"pinnacle, others 48%(12)",7.21,open,,,,,
+706,2026-12-18T20:49:06Z,basketball_ncaab,Colorado St Rams @ Nevada Wolf Pack,2026-12-18T21:30:00Z,spreads,2.5,Nevada Wolf Pack +2.5,bovada,1.4,1.3725,0.0201,consensus(8),20.0,open,,,,,
