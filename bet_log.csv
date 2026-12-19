@@ -215,3 +215,4 @@ id,placed,sport,event,selection,book,stake,odds,fair_odds,start,status,notes,clo
 214,2026-12-19,soccer_epl,Fulham @ Leeds United,Under 2,bovada,6.56,2.2195,2.1528,2026-12-19T15:00:00Z,open,Pinnacle exact; 2 goals = push,,
 215,2026-12-19,basketball_ncaab,Chicago St Cougars @ South Dakota Coyotes,Under 140.5,novig,7.32,2.0943,2.0114,2026-12-19T17:00:00Z,open,Pinnacle exact; paper #819; slip pays 15.33,,
 216,2026-12-19,americanfootball_ncaaf,Iowa Hawkeyes @ Tennessee Volunteers,Over 35.5,polymarket_us,10.48,1.7634,1.7545,2026-12-19T17:00:00Z,open,Pinnacle exact; fair from scan EV (not in paper log); 54% shown but cost 10.48 for 18.48 payout (~0.50 fee),,
+217,2026-12-19,basketball_ncaab,Buffalo Bulls @ Ohio Bobcats,Under 154.5,prophetx,7.25,2.1062,1.9722,2026-12-19T19:00:00Z,open,Pinnacle exact; paper #833; slip 15.37 less 0.10 fee,,
