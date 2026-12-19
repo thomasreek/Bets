@@ -6,23 +6,23 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 750 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 535 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
-| Converted / ladder | 81 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 134 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 385 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Props | 365 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 492 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 210 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
-| Edge 8%+ | 48 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| **All** | 801 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 566 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| Converted / ladder | 87 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
+| Other-books average | 148 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
+| Main lines | 403 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Props | 398 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| Edge under 4% | 520 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge 4-8% | 229 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
+| Edge 8%+ | 52 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
-| americanfootball_ncaaf | 23 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_ncaaf | 25 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | americanfootball_nfl | 93 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_euroleague | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_nba | 336 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_ncaab | 233 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
+| basketball_nba | 373 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| basketball_ncaab | 243 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
 | basketball_wncaab | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| icehockey_nhl | 36 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
+| icehockey_nhl | 38 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
 | mma_mixed_martial_arts | 4 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_efl_champ | 3 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_england_league1 | 3 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
@@ -32,18 +32,69 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 | soccer_portugal_primeira_liga | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_uefa_champs_league | 2 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 | soccer_uefa_europa_league | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: betus | 16 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: bovada | 101 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
-| book: kalshi | 5 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: betus | 17 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: bovada | 108 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
+| book: kalshi | 6 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: mybookieag | 6 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: novig | 385 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
-| book: polymarket_us | 130 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: prophetx | 107 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
+| book: novig | 409 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
+| book: polymarket_us | 138 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: prophetx | 117 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 801 | Fri 18 Dec 9:00 PM CST | New Mexico Lobos @ UC Irvine Anteaters | Over 147.5 | novig | 1.86 | 1.78 | +4.4% | exact | open |  |  |  |
+| 800 | Fri 18 Dec 9:00 PM CST | New Mexico Lobos @ UC Irvine Anteaters | UC Irvine Anteaters +4.5 | novig | 2.08 | 1.95 | +6.4% | exact | open |  |  |  |
+| 799 | Fri 18 Dec 8:00 PM CST | Pepperdine Waves @ Montana Grizzlies | Under 140.5 | novig | 1.99 | 1.94 | +2.6% | exact | open |  |  |  |
+| 798 | Fri 18 Dec 7:30 PM CST | Alabama St Hornets @ Air Force Falcons | Alabama St Hornets +12.5 | novig | 1.77 | 1.73 | +2.1% | exact | open |  |  |  |
+| 797 | Fri 18 Dec 7:30 PM CST | Alabama St Hornets @ Air Force Falcons | Under 157.5 | prophetx | 2.06 | 2.00 | +2.9% | exact | open |  |  |  |
+| 796 | Fri 18 Dec 7:10 PM CST | Indiana Hoosiers @ BYU Cougars | Over 44.5 | polymarket_us | 2.17 | 2.12 | +2.1% | exact | open |  |  |  |
+| 795 | Fri 18 Dec 7:10 PM CST | Sacramento Kings @ New Orleans Pelicans | Michael Porter Jr. Under 19.5 | bovada | 1.95 | 1.91 | +2.1% | exact | open |  |  |  |
+| 794 | Fri 18 Dec 7:10 PM CST | Sacramento Kings @ New Orleans Pelicans | Darius Acuff Jr. Over 36.5 | prophetx | 2.05 | 2.00 | +2.4% | exact | open |  |  |  |
+| 793 | Fri 18 Dec 7:10 PM CST | Chicago Bulls @ San Antonio Spurs | Jalen Smith Over 7.5 | novig | 2.26 | 2.21 | +2.4% | exact | open |  |  |  |
+| 792 | Fri 18 Dec 7:10 PM CST | Houston Rockets @ Memphis Grizzlies | Houston Rockets +6.5 | polymarket_us | 1.27 | 1.24 | +2.4% | consensus | open |  |  |  |
+| 791 | Fri 18 Dec 7:10 PM CST | Chicago Bulls @ San Antonio Spurs | Josh Giddey Over 11.5 | novig | 2.21 | 2.16 | +2.4% | exact | open |  |  |  |
+| 790 | Fri 18 Dec 7:10 PM CST | Sacramento Kings @ New Orleans Pelicans | Sacramento Kings +13.5 | polymarket_us | 1.52 | 1.48 | +2.4% | consensus | open |  |  |  |
+| 789 | Fri 18 Dec 7:10 PM CST | Chicago Bulls @ San Antonio Spurs | Matas Buzelis Over 15.5 | prophetx | 2.41 | 2.35 | +2.5% | exact | open |  |  |  |
+| 788 | Fri 18 Dec 7:10 PM CST | Houston Rockets @ Memphis Grizzlies | Tari Eason Over 1.5 | bovada | 3.10 | 3.02 | +2.5% | exact | open |  |  |  |
+| 787 | Fri 18 Dec 7:10 PM CST | Chicago Bulls @ San Antonio Spurs | Dylan Harper Over 4.5 | prophetx | 1.92 | 1.87 | +2.7% | exact | open |  |  |  |
+| 786 | Fri 18 Dec 7:10 PM CST | Houston Rockets @ Memphis Grizzlies | Zach Edey Under 10.5 | bovada | 1.74 | 1.69 | +2.7% | exact | open |  |  |  |
+| 785 | Fri 18 Dec 7:10 PM CST | Los Angeles Lakers @ Minnesota Timberwolves | Walker Kessler Over 11.5 | novig | 2.26 | 2.20 | +2.8% | exact | open |  |  |  |
+| 784 | Fri 18 Dec 7:10 PM CST | Chicago Bulls @ San Antonio Spurs | Devin Vassell Over 1.5 | novig | 1.69 | 1.64 | +2.8% | exact | open |  |  |  |
+| 783 | Fri 18 Dec 7:10 PM CST | Houston Rockets @ Memphis Grizzlies | Tari Eason Over 8.5 | novig | 2.12 | 2.05 | +3.3% | exact | open |  |  |  |
+| 782 | Fri 18 Dec 7:10 PM CST | Phoenix Suns @ Milwaukee Bucks | Kel'el Ware Over 15.5 | prophetx | 2.22 | 2.15 | +3.3% | exact | open |  |  |  |
+| 781 | Fri 18 Dec 7:10 PM CST | Chicago Bulls @ San Antonio Spurs | Under 218.5 | polymarket_us | 2.86 | 2.77 | +3.3% | consensus | open |  |  |  |
+| 780 | Fri 18 Dec 7:10 PM CST | Phoenix Suns @ Milwaukee Bucks | Ryan Rollins Over 5.5 | prophetx | 2.39 | 2.31 | +3.3% | exact | open |  |  |  |
+| 779 | Fri 18 Dec 7:10 PM CST | Los Angeles Lakers @ Minnesota Timberwolves | Ayo Dosunmu Over 27.5 | novig | 2.13 | 2.06 | +3.6% | exact | open |  |  |  |
+| 778 | Fri 18 Dec 7:10 PM CST | Chicago Bulls @ San Antonio Spurs | Victor Wembanyama Over 12.5 | novig | 2.29 | 2.21 | +3.7% | exact | open |  |  |  |
+| 777 | Fri 18 Dec 7:10 PM CST | Anaheim Ducks @ Minnesota Wild | Quinn Hughes Over 1.5 | novig | 2.93 | 2.83 | +3.7% | exact | open |  |  |  |
+| 776 | Fri 18 Dec 7:10 PM CST | Los Angeles Lakers @ Minnesota Timberwolves | LaMelo Ball Over 7.5 | novig | 2.40 | 2.31 | +3.8% | exact | open |  |  |  |
+| 775 | Fri 18 Dec 7:10 PM CST | Phoenix Suns @ Milwaukee Bucks | Under 205.5 | polymarket_us | 7.69 | 7.39 | +4.0% | consensus | open |  |  |  |
+| 774 | Fri 18 Dec 7:10 PM CST | Sacramento Kings @ New Orleans Pelicans | Zion Williamson Under 3.5 | novig | 1.97 | 1.89 | +4.0% | exact | open |  |  |  |
+| 773 | Fri 18 Dec 7:10 PM CST | Los Angeles Lakers @ Minnesota Timberwolves | Ayo Dosunmu Under 3.5 | bovada | 2.35 | 2.25 | +4.4% | exact | open |  |  |  |
+| 772 | Fri 18 Dec 7:10 PM CST | Chicago Bulls @ San Antonio Spurs | Tobias Harris Over 1.5 | novig | 1.97 | 1.88 | +5.0% | consensus | open |  |  |  |
+| 771 | Fri 18 Dec 7:10 PM CST | Los Angeles Lakers @ Minnesota Timberwolves | Bones Hyland Over 14.5 | novig | 2.10 | 2.00 | +5.1% | consensus | open |  |  |  |
+| 770 | Fri 18 Dec 7:10 PM CST | Houston Rockets @ Memphis Grizzlies | Kris Murray Over 6.5 | bovada | 2.30 | 2.18 | +5.5% | consensus | open |  |  |  |
+| 769 | Fri 18 Dec 7:10 PM CST | Chicago Bulls @ San Antonio Spurs | Devin Vassell Over 19.5 | novig | 2.31 | 2.18 | +5.9% | consensus | open |  |  |  |
+| 768 | Fri 18 Dec 7:10 PM CST | Houston Rockets @ Memphis Grizzlies | Jabari Smith Jr Under 6.5 | bovada | 1.80 | 1.70 | +5.9% | exact | open |  |  |  |
+| 767 | Fri 18 Dec 7:10 PM CST | Houston Rockets @ Memphis Grizzlies | Amen Thompson Under 5.5 | bovada | 2.65 | 2.50 | +6.1% | converted | open |  |  |  |
+| 766 | Fri 18 Dec 7:10 PM CST | Chicago Bulls @ San Antonio Spurs | Devin Vassell Over 12.5 | novig | 2.21 | 2.08 | +6.4% | exact | open |  |  |  |
+| 765 | Fri 18 Dec 7:10 PM CST | Los Angeles Lakers @ Minnesota Timberwolves | LaMelo Ball Over 3.5 | novig | 2.12 | 1.99 | +6.4% | exact | open |  |  |  |
+| 764 | Fri 18 Dec 7:10 PM CST | Los Angeles Clippers @ Miami Heat | Brook Lopez Under 4.5 | novig | 1.82 | 1.71 | +6.6% | exact | open |  |  |  |
+| 763 | Fri 18 Dec 7:10 PM CST | Chicago Bulls @ San Antonio Spurs | Stephon Castle Over 17.5 | novig | 2.21 | 2.07 | +6.7% | exact | open |  |  |  |
+| 762 | Fri 18 Dec 7:10 PM CST | Los Angeles Clippers @ Miami Heat | Over 242.5 | polymarket_us | 4.00 | 3.73 | +7.2% | consensus | open |  |  |  |
+| 761 | Fri 18 Dec 7:10 PM CST | Houston Rockets @ Memphis Grizzlies | Alperen Sengun Under 34.5 | prophetx | 2.22 | 2.07 | +7.3% | converted | open |  |  |  |
+| 760 | Fri 18 Dec 7:10 PM CST | Los Angeles Lakers @ Minnesota Timberwolves | Jonathan Kuminga Over 14.5 | novig | 1.97 | 1.81 | +8.8% | converted | open |  |  |  |
+| 759 | Fri 18 Dec 7:10 PM CST | Sacramento Kings @ New Orleans Pelicans | De'Andre Hunter Over 1.5 | novig | 1.70 | 1.55 | +9.8% | converted | open |  |  |  |
+| 758 | Fri 18 Dec 7:10 PM CST | Sacramento Kings @ New Orleans Pelicans | Domantas Sabonis Under 27.5 | prophetx | 2.22 | 1.99 | +11.2% | converted | open |  |  |  |
+| 757 | Wed 23 Dec 6:30 PM CST | Stanford Cardinal @ Oregon State Beavers | Oregon State Beavers | betus | 2.00 | 1.81 | +10.5% | exact | open |  |  |  |
+| 756 | Sat 19 Dec 6:30 PM CST | Seattle Redhawks @ Washington St Cougars | Seattle Redhawks | polymarket_us | 1.52 | 1.49 | +2.3% | consensus | open |  |  |  |
+| 755 | Sat 19 Dec 6:10 PM CST | Tampa Bay Lightning @ Toronto Maple Leafs | Under 6.5 | prophetx | 1.84 | 1.74 | +5.6% | converted | open |  |  |  |
+| 754 | Sat 19 Dec 3:30 PM CST | Quinnipiac Bobcats @ UCLA Bruins | Quinnipiac Bobcats +33.5 | prophetx | 2.12 | 2.03 | +4.5% | consensus | open |  |  |  |
+| 753 | Sat 19 Dec 3:00 PM CST | Marshall Thundering Herd @ Louisiana Ragin' Cajuns | Marshall Thundering Herd | polymarket_us | 1.69 | 1.65 | +2.3% | consensus | open |  |  |  |
+| 752 | Sat 19 Dec 2:30 PM CST | UNLV Rebels @ SMU Mustangs | Under 157.5 | kalshi | 2.05 | 2.01 | +2.2% | consensus | open |  |  |  |
+| 751 | Sat 19 Dec 2:00 PM CST | Rice Owls @ Denver Pioneers | Rice Owls -1.5 | novig | 2.13 | 2.08 | +2.5% | consensus | open |  |  |  |
 | 750 | Sat 19 Dec 6:00 PM CST | Sam Houston St Bearkats @ Utah Utes | Sam Houston St Bearkats +4.5 | novig | 2.10 | 2.05 | +2.3% | consensus | open |  |  |  |
 | 749 | Sat 19 Dec 5:30 PM CST | Arkansas Razorbacks @ Arizona Wildcats | Arizona Wildcats -7.5 | novig | 2.10 | 2.05 | +2.1% | consensus | open |  |  |  |
 | 748 | Sat 19 Dec 4:00 PM CST | Gonzaga Bulldogs @ Michigan St Spartans | Under 148.5 | prophetx | 2.13 | 2.04 | +4.3% | consensus | open |  |  |  |
