@@ -6,21 +6,21 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 846 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 602 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| **All** | 855 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 611 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
 | Converted / ladder | 93 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
 | Other-books average | 151 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 448 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Main lines | 457 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
 | Props | 398 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 555 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 236 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
+| Edge under 4% | 561 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge 4-8% | 239 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
 | Edge 8%+ | 55 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
 | americanfootball_ncaaf | 33 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | americanfootball_nfl | 93 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_euroleague | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_nba | 375 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_ncaab | 273 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
+| basketball_ncaab | 282 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
 | basketball_wncaab | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | boxing_boxing | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | icehockey_nhl | 41 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
@@ -33,18 +33,27 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 | soccer_portugal_primeira_liga | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_uefa_champs_league | 2 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 | soccer_uefa_europa_league | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: betus | 18 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: betus | 19 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: bovada | 109 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
 | book: kalshi | 6 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: mybookieag | 8 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: novig | 421 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
+| book: novig | 426 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
 | book: polymarket_us | 150 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: prophetx | 134 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
+| book: prophetx | 137 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 855 | Sat 19 Dec 4:30 PM CST | Stephen F. Austin Lumberjacks @ UT Rio Grande Valley Vaqueros | Stephen F. Austin Lumberjacks -1.5 | prophetx | 2.06 | 2.01 | +2.6% | exact | open |  |  |  |
+| 854 | Sat 19 Dec 4:00 PM CST | SE Missouri St Redhawks @ Lipscomb Bisons | Under 156.5 | prophetx | 2.11 | 2.06 | +2.4% | exact | open |  |  |  |
+| 853 | Sat 19 Dec 2:00 PM CST | Butler Bulldogs @ Georgia Tech Yellow Jackets | Over 162.5 | prophetx | 1.92 | 1.87 | +2.4% | exact | open |  |  |  |
+| 852 | Sat 19 Dec 2:00 PM CST | James Madison Dukes @ Southern Miss Golden Eagles | Over 151.5 | novig | 2.16 | 2.10 | +3.0% | exact | open |  |  |  |
+| 851 | Sat 19 Dec 2:00 PM CST | James Madison Dukes @ Southern Miss Golden Eagles | Southern Miss Golden Eagles +3.5 | betus | 1.95 | 1.88 | +3.7% | exact | open |  |  |  |
+| 850 | Sat 19 Dec 2:00 PM CST | Georgia Southern Eagles @ Arkansas St Red Wolves | Over 175.5 | novig | 1.95 | 1.88 | +3.9% | exact | open |  |  |  |
+| 849 | Sat 19 Dec 2:00 PM CST | Georgia Southern Eagles @ Arkansas St Red Wolves | Georgia Southern Eagles +15.5 | novig | 1.78 | 1.70 | +4.7% | exact | open |  |  |  |
+| 848 | Sat 19 Dec 2:00 PM CST | VCU Rams @ Mississippi St Bulldogs | Under 147.5 | novig | 1.97 | 1.85 | +6.3% | exact | open |  |  |  |
+| 847 | Sat 19 Dec 2:00 PM CST | Morgan St Bears @ Longwood Lancers | Under 161.5 | novig | 2.16 | 2.02 | +7.0% | exact | open |  |  |  |
 | 846 | Thu 24 Dec 1:30 PM CST | Wyoming Cowboys @ Tulane Green Wave | Wyoming Cowboys | polymarket_us | 1.83 | 1.79 | +2.3% | exact | open |  |  |  |
 | 845 | Sat 19 Dec 6:10 PM CST | Los Angeles Kings @ Columbus Blue Jackets | Over 5.5 | prophetx | 1.84 | 1.75 | +5.2% | converted | open |  |  |  |
 | 844 | Sat 19 Dec 6:10 PM CST | Tampa Bay Lightning @ Toronto Maple Leafs | Over 5.5 | prophetx | 1.74 | 1.65 | +5.4% | converted | open |  |  |  |
