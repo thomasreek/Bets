@@ -213,7 +213,7 @@ id,placed,sport,event,selection,book,stake,odds,fair_odds,start,status,notes,clo
 212,2026-12-18,basketball_nba,Golden State Warriors @ Toronto Raptors,Under 225.5,prophetx,6.92,2.1575,2.0492,2026-12-19T00:10:00Z,lost,Pinnacle exact; fair from scan EV (not in paper log); slip 15.02 less 0.09 fee,,
 213,2026-12-19,basketball_ncaab,New Mexico Lobos @ UC Irvine Anteaters,UC Irvine Anteaters +4.5,novig,7.6,2.0513,1.951,2026-12-19T03:00:00Z,won,Pinnacle exact; paper #800; slip pays 15.59,,
 214,2026-12-19,soccer_epl,Fulham @ Leeds United,Under 2,bovada,6.56,2.2195,2.1528,2026-12-19T15:00:00Z,lost,Pinnacle exact; 2 goals = push,,
-215,2026-12-19,basketball_ncaab,Chicago St Cougars @ South Dakota Coyotes,Under 140.5,novig,7.32,2.0943,2.0114,2026-12-19T17:00:00Z,open,Pinnacle exact; paper #819; slip pays 15.33,,
+215,2026-12-19,basketball_ncaab,Chicago St Cougars @ South Dakota Coyotes,Under 140.5,novig,7.32,2.0943,2.0114,2026-12-19T17:00:00Z,won,Pinnacle exact; paper #819; slip pays 15.33,,
 216,2026-12-19,americanfootball_ncaaf,Iowa Hawkeyes @ Tennessee Volunteers,Over 35.5,polymarket_us,10.48,1.7634,1.7545,2026-12-19T17:00:00Z,open,Pinnacle exact; fair from scan EV (not in paper log); 54% shown but cost 10.48 for 18.48 payout (~0.50 fee),,
 217,2026-12-19,basketball_ncaab,Buffalo Bulls @ Ohio Bobcats,Under 154.5,prophetx,7.25,2.1062,1.9722,2026-12-19T19:00:00Z,open,Pinnacle exact; paper #833; slip 15.37 less 0.10 fee,,
 218,2026-12-19,basketball_ncaab,Morgan St Bears @ Longwood Lancers,Under 161.5,novig,6.03,2.1609,2.0227,2026-12-19T20:00:00Z,open,,,
