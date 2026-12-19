@@ -6,21 +6,21 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 825 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 585 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| **All** | 832 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 592 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
 | Converted / ladder | 89 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
 | Other-books average | 151 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 427 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Main lines | 434 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
 | Props | 398 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 540 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge under 4% | 547 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
 | Edge 4-8% | 231 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
 | Edge 8%+ | 54 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
-| americanfootball_ncaaf | 31 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_ncaaf | 32 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | americanfootball_nfl | 93 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_euroleague | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_nba | 373 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_ncaab | 259 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
+| basketball_ncaab | 265 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
 | basketball_wncaab | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | boxing_boxing | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | icehockey_nhl | 38 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
@@ -36,15 +36,22 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 | book: betus | 18 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: bovada | 109 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
 | book: kalshi | 6 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: mybookieag | 7 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: mybookieag | 8 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: novig | 416 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
-| book: polymarket_us | 146 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: prophetx | 123 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
+| book: polymarket_us | 147 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: prophetx | 128 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 832 | Sat 19 Dec 1:30 PM CST | Kentucky Wildcats @ North Carolina Tar Heels | North Carolina Tar Heels | prophetx | 2.13 | 2.08 | +2.1% | exact | open |  |  |  |
+| 831 | Sat 19 Dec 12:00 PM CST | South Carolina Gamecocks @ Maryland Terrapins | Maryland Terrapins | polymarket_us | 1.56 | 1.52 | +2.9% | exact | open |  |  |  |
+| 830 | Sat 19 Dec 12:00 PM CST | Monmouth Hawks @ Pennsylvania Quakers | Over 150.5 | prophetx | 2.02 | 1.98 | +2.0% | exact | open |  |  |  |
+| 829 | Sat 19 Dec 12:00 PM CST | Tennessee Tech Golden Eagles @ The Citadel Bulldogs | Tennessee Tech Golden Eagles -14 | mybookieag | 1.91 | 1.87 | +2.1% | exact | open |  |  |  |
+| 828 | Sat 19 Dec 12:00 PM CST | South Carolina Gamecocks @ Maryland Terrapins | Under 142.5 | prophetx | 1.92 | 1.88 | +2.2% | exact | open |  |  |  |
+| 827 | Sat 19 Dec 12:00 PM CST | Stonehill Skyhawks @ Massachusetts Minutemen | Under 141.5 | prophetx | 2.10 | 2.03 | +3.0% | exact | open |  |  |  |
+| 826 | Sat 19 Dec 11:09 AM CST | Iowa Hawkeyes @ Tennessee Volunteers | Under 37.5 | prophetx | 2.00 | 1.95 | +2.7% | exact | open |  |  |  |
 | 825 | Thu 24 Dec 1:00 PM CST | Cédric Doumbé @ Jake Paul | Over 6.5 | betus | 2.05 | 1.90 | +8.0% | consensus | open |  |  |  |
 | 824 | Sat 19 Dec 9:00 PM CST | BYU Cougars @ San Diego St Aztecs | San Diego St Aztecs | polymarket_us | 3.12 | 3.03 | +3.1% | exact | open |  |  |  |
 | 823 | Sat 19 Dec 5:30 PM CST | Arkansas Razorbacks @ Arizona Wildcats | Arkansas Razorbacks | prophetx | 3.73 | 3.65 | +2.3% | exact | open |  |  |  |
