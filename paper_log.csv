@@ -871,3 +871,4 @@ id,logged,sport_key,event,start,market,line,selection,book,odds,fair_odds,ev,sou
 870,2026-12-19T22:04:22Z,basketball_ncaab,San Francisco Dons @ GW Revolutionaries,2026-12-19T23:00:00Z,totals,140.0,Over 140,betus,1.91,1.8298,0.0438,"pinnacle, others 51%(6)",8.79,open,,,,,
 871,2026-12-19T22:04:25Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,h2h,null,North Carolina Tar Heels,polymarket_us,1.49,1.4324,0.0402,"pinnacle, others 69%(23)",16.33,open,,,,,
 872,2026-12-19T22:04:25Z,americanfootball_ncaaf,Oklahoma State Cowboys @ Clemson Tigers,2026-12-29T22:30:00Z,h2h,null,Clemson Tigers,prophetx,1.8683,1.8139,0.03,"pinnacle, others 55%(17)",9.21,open,,,,,
+873,2026-12-19T22:07:38Z,americanfootball_ncaaf,Texas Tech Red Raiders @ Miami Hurricanes,2026-12-20T00:30:00Z,spreads,-7.5,Miami Hurricanes -7.5,polymarket_us,1.94,1.896,0.0232,"pinnacle, others 51%(13)",8.51,open,,,,,
