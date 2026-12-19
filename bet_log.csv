@@ -221,3 +221,4 @@ id,placed,sport,event,selection,book,stake,odds,fair_odds,start,status,notes,clo
 220,2026-12-19,basketball_ncaab,Georgia Southern Eagles @ Arkansas St Red Wolves,Georgia Southern Eagles +15.5,novig,10.3,1.7777,1.6967,2026-12-19T20:00:00Z,open,,,
 221,2026-12-19,americanfootball_ncaaf,Boise State Broncos @ Texas Longhorns,Texas Longhorns -21.5,novig,5.73,2.3962,2.2523,2026-12-19T20:30:00Z,open,converted from Pinnacle -20.5,,
 222,2026-12-19,icehockey_nhl,Utah Mammoth @ Edmonton Oilers,Under 6.5,kalshi,9.7,1.8258,1.7132,2026-12-19T20:40:00Z,open,converted from Pinnacle total 6,,
+223,2026-12-19,basketball_ncaab,San Francisco Dons @ GW Revolutionaries,Over 140,betus,8.8,1.9091,1.8298,2026-12-19T23:00:00Z,open,,,
