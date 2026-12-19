@@ -219,3 +219,5 @@ id,placed,sport,event,selection,book,stake,odds,fair_odds,start,status,notes,clo
 218,2026-12-19,basketball_ncaab,Morgan St Bears @ Longwood Lancers,Under 161.5,novig,6.03,2.1609,2.0227,2026-12-19T20:00:00Z,open,,,
 219,2026-12-19,basketball_ncaab,VCU Rams @ Mississippi St Bulldogs,Under 147.5,novig,8.1,1.9889,1.8533,2026-12-19T20:00:00Z,open,,,
 220,2026-12-19,basketball_ncaab,Georgia Southern Eagles @ Arkansas St Red Wolves,Georgia Southern Eagles +15.5,novig,10.3,1.7777,1.6967,2026-12-19T20:00:00Z,open,,,
+221,2026-12-19,americanfootball_ncaaf,Boise State Broncos @ Texas Longhorns,Texas Longhorns -21.5,novig,5.73,2.3962,2.2523,2026-12-19T20:30:00Z,open,converted from Pinnacle -20.5,,
+222,2026-12-19,icehockey_nhl,Utah Mammoth @ Edmonton Oilers,Under 6.5,kalshi,9.7,1.8258,1.7132,2026-12-19T20:40:00Z,open,converted from Pinnacle total 6,,
