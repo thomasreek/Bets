@@ -18,6 +18,7 @@ See README.md for how betfinder works. These are the standing preferences for sc
 
   Example: `python -m betfinder scan --sports basketball_ncaab --markets h2h,spreads,totals --books mine --unit 8`.
   Scan with the default `--min-ev` so the paper log still records everything. Apply the bars when reporting.
+- **Polymarket US fees.** The scanner doesn't take Polymarket US's fee off its prices yet. One slip (Dec 19) cost about 5% more than the shown odds implied, which turned a 5.3% edge into 0.5%. Until more slips pin the fee down, don't recommend Polymarket US bets: list them as passes marked "edge before fees, likely gone after", and ask for the slip if one is taken.
 - Say when a bet's fair price comes from the other books' average (`fair from consensus`) rather than Pinnacle. It is a weaker estimate.
 - Give how long until tip-off when games start soon.
 - **Include alternate lines and props.** A scan for tonight is two runs: the main-line scan above, then `python -m betfinder scan --props --sports <tonight's sports> --hours <until 6 AM> --books mine --unit 8` (about 15 credits a game; check the estimate and say it). Report them together, one bet per side of a market (the best book), with Pinnacle-exact props first and props priced from a ladder or the other books' average marked as weaker.
