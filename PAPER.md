@@ -6,24 +6,24 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 910 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 649 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
-| Converted / ladder | 100 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 161 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 501 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Props | 409 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 602 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 246 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
-| Edge 8%+ | 62 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| **All** | 967 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 700 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| Converted / ladder | 103 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
+| Other-books average | 164 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
+| Main lines | 525 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Props | 442 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| Edge under 4% | 645 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge 4-8% | 258 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
+| Edge 8%+ | 64 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
-| americanfootball_ncaaf | 49 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| americanfootball_nfl | 101 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_ncaaf | 50 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_nfl | 146 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_euroleague | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_nba | 390 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_ncaab | 292 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
+| basketball_ncaab | 301 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
 | basketball_wncaab | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | boxing_boxing | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| icehockey_nhl | 44 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
+| icehockey_nhl | 46 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
 | mma_mixed_martial_arts | 4 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_efl_champ | 3 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_england_league1 | 3 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
@@ -33,18 +33,75 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 | soccer_portugal_primeira_liga | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_uefa_champs_league | 2 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 | soccer_uefa_europa_league | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: betus | 24 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: bovada | 115 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
+| book: betus | 25 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: bovada | 121 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
 | book: kalshi | 9 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: mybookieag | 8 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: novig | 437 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
-| book: polymarket_us | 169 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: prophetx | 148 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
+| book: mybookieag | 9 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: novig | 454 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
+| book: polymarket_us | 191 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: prophetx | 158 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 967 | Tue 22 Dec 7:30 PM CST | Arizona State Sun Devils @ Washington Huskies | Washington Huskies | polymarket_us | 1.35 | 1.31 | +2.7% | exact | open |  |  |  |
+| 966 | Sun 20 Dec 9:00 PM CST | UC Irvine Anteaters @ Hawai'i Rainbow Warriors | Hawai'i Rainbow Warriors | polymarket_us | 1.89 | 1.85 | +2.0% | exact | open |  |  |  |
+| 965 | Sun 20 Dec 2:00 PM CST | UConn Huskies @ Virginia Cavaliers | UConn Huskies | prophetx | 1.66 | 1.62 | +2.1% | exact | open |  |  |  |
+| 964 | Sun 20 Dec 12:10 PM CST | Philadelphia Flyers @ Boston Bruins | Over 6 | mybookieag | 1.80 | 1.69 | +5.3% | converted | open |  |  |  |
+| 963 | Sun 20 Dec 12:00 PM CST | Boston Univ. Terriers @ UMass Lowell River Hawks | UMass Lowell River Hawks | polymarket_us | 2.04 | 2.00 | +2.0% | exact | open |  |  |  |
+| 962 | Sun 20 Dec 12:00 PM CST | Manhattan Jaspers @ New Hampshire Wildcats | New Hampshire Wildcats | polymarket_us | 1.89 | 1.85 | +2.2% | exact | open |  |  |  |
+| 961 | Sun 20 Dec 12:00 PM CST | Cincinnati Bengals @ Carolina Panthers | Carolina Panthers | polymarket_us | 2.84 | 2.77 | +2.7% | exact | open |  |  |  |
+| 960 | Sun 20 Dec 12:10 PM CST | Philadelphia Flyers @ Boston Bruins | Charlie McAvoy Under 0.5 | prophetx | 2.06 | 2.00 | +2.9% | exact | open |  |  |  |
+| 959 | Sun 20 Dec 12:00 PM CST | Cincinnati Bengals @ Carolina Panthers | Jalen Coker Under 3.5 | novig | 2.55 | 2.50 | +2.1% | exact | open |  |  |  |
+| 958 | Sun 20 Dec 12:00 PM CST | Cleveland Browns @ New York Giants | Harold Fannin Jr. No | polymarket_us | 1.37 | 1.34 | +2.1% | exact | open |  |  |  |
+| 957 | Sun 20 Dec 12:00 PM CST | Atlanta Falcons @ Washington Commanders | Atlanta Falcons +4.5 | polymarket_us | 2.13 | 2.08 | +2.2% | exact | open |  |  |  |
+| 956 | Sun 20 Dec 12:00 PM CST | Cincinnati Bengals @ Carolina Panthers | Andrei Iosivas Over 1.5 | novig | 2.97 | 2.90 | +2.3% | exact | open |  |  |  |
+| 955 | Sun 20 Dec 12:00 PM CST | Cincinnati Bengals @ Carolina Panthers | Jonathon Brooks Under 1.5 | novig | 1.65 | 1.61 | +2.3% | exact | open |  |  |  |
+| 954 | Sun 20 Dec 12:00 PM CST | Indianapolis Colts @ Tennessee Titans | Tyler Warren No | polymarket_us | 1.35 | 1.32 | +2.3% | exact | open |  |  |  |
+| 953 | Sun 20 Dec 12:00 PM CST | Cincinnati Bengals @ Carolina Panthers | Joe Burrow Under 9.5 | prophetx | 2.05 | 2.00 | +2.4% | exact | open |  |  |  |
+| 952 | Sun 20 Dec 12:00 PM CST | Indianapolis Colts @ Tennessee Titans | Under 59.5 | polymarket_us | 1.23 | 1.20 | +2.4% | consensus | open |  |  |  |
+| 951 | Sun 20 Dec 12:00 PM CST | New Orleans Saints @ Tampa Bay Buccaneers | Jordyn Tyson Under 35.5 | novig | 2.05 | 2.00 | +2.4% | exact | open |  |  |  |
+| 950 | Sun 20 Dec 12:00 PM CST | Miami Dolphins @ Green Bay Packers | Chris Brooks Under 3.5 | novig | 2.05 | 2.00 | +2.4% | exact | open |  |  |  |
+| 949 | Sun 20 Dec 12:00 PM CST | Cleveland Browns @ New York Giants | Cleveland Browns +7.5 | polymarket_us | 1.40 | 1.37 | +2.4% | exact | open |  |  |  |
+| 948 | Sun 20 Dec 12:00 PM CST | Indianapolis Colts @ Tennessee Titans | Jonathan Taylor No | polymarket_us | 2.44 | 2.38 | +2.5% | exact | open |  |  |  |
+| 947 | Sun 20 Dec 12:00 PM CST | Cincinnati Bengals @ Carolina Panthers | Carolina Panthers +3.5 | polymarket_us | 2.04 | 1.99 | +2.5% | exact | open |  |  |  |
+| 946 | Sun 20 Dec 12:00 PM CST | New Orleans Saints @ Tampa Bay Buccaneers | Josh Williams Under 1.5 | prophetx | 2.45 | 2.38 | +2.7% | exact | open |  |  |  |
+| 945 | Sun 20 Dec 12:00 PM CST | Cincinnati Bengals @ Carolina Panthers | Chuba Hubbard Yes | polymarket_us | 1.49 | 1.45 | +2.8% | exact | open |  |  |  |
+| 944 | Sun 20 Dec 12:00 PM CST | Cincinnati Bengals @ Carolina Panthers | Chase Brown Under 3.5 | novig | 2.62 | 2.55 | +2.8% | exact | open |  |  |  |
+| 943 | Sun 20 Dec 12:00 PM CST | Cincinnati Bengals @ Carolina Panthers | Under 63.5 | novig | 1.43 | 1.39 | +2.8% | exact | open |  |  |  |
+| 942 | Sun 20 Dec 12:00 PM CST | Baltimore Ravens @ Pittsburgh Steelers | Over 35.5 | polymarket_us | 1.61 | 1.57 | +2.9% | consensus | open |  |  |  |
+| 941 | Sun 20 Dec 12:00 PM CST | Indianapolis Colts @ Tennessee Titans | Gunnar Helm Over 3.5 | novig | 2.65 | 2.57 | +2.9% | exact | open |  |  |  |
+| 940 | Sun 20 Dec 12:00 PM CST | Indianapolis Colts @ Tennessee Titans | Tony Pollard Over 19.5 | novig | 2.05 | 1.99 | +2.9% | exact | open |  |  |  |
+| 939 | Sun 20 Dec 12:00 PM CST | Houston Cougars @ Florida St Seminoles | Over 148.5 | novig | 2.12 | 2.05 | +3.1% | exact | open |  |  |  |
+| 938 | Sun 20 Dec 12:00 PM CST | Cincinnati Bengals @ Carolina Panthers | Over 55.5 | polymarket_us | 1.87 | 1.81 | +3.1% | exact | open |  |  |  |
+| 937 | Sun 20 Dec 12:00 PM CST | Indianapolis Colts @ Tennessee Titans | Tony Pollard Yes | polymarket_us | 1.72 | 1.67 | +3.2% | exact | open |  |  |  |
+| 936 | Sun 20 Dec 12:00 PM CST | Atlanta Falcons @ Washington Commanders | Under 50.5 | polymarket_us | 1.40 | 1.36 | +3.2% | exact | open |  |  |  |
+| 935 | Sun 20 Dec 12:00 PM CST | Indianapolis Colts @ Tennessee Titans | Over 35.5 | polymarket_us | 1.23 | 1.19 | +3.2% | consensus | open |  |  |  |
+| 934 | Sun 20 Dec 12:00 PM CST | Baltimore Ravens @ Pittsburgh Steelers | Justice Hill Under 17.5 | novig | 2.08 | 2.01 | +3.2% | exact | open |  |  |  |
+| 933 | Sun 20 Dec 12:00 PM CST | Baltimore Ravens @ Pittsburgh Steelers | Michael Pittman Jr. Under 10.5 | prophetx | 2.07 | 2.00 | +3.4% | exact | open |  |  |  |
+| 932 | Sun 20 Dec 12:00 PM CST | New Orleans Saints @ Tampa Bay Buccaneers | New Orleans Saints +14.5 | polymarket_us | 1.36 | 1.32 | +3.4% | exact | open |  |  |  |
+| 931 | Sun 20 Dec 12:00 PM CST | Indianapolis Colts @ Tennessee Titans | Daniel Bellinger Over 1.5 | prophetx | 2.43 | 2.34 | +3.5% | exact | open |  |  |  |
+| 930 | Sun 20 Dec 12:00 PM CST | Indianapolis Colts @ Tennessee Titans | Laquon Treadwell Under 2.5 | bovada | 1.83 | 1.77 | +3.6% | exact | open |  |  |  |
+| 929 | Sun 20 Dec 12:00 PM CST | Cincinnati Bengals @ Carolina Panthers | Tee Higgins No | polymarket_us | 1.89 | 1.82 | +3.7% | exact | open |  |  |  |
+| 928 | Sun 20 Dec 12:00 PM CST | New Orleans Saints @ Tampa Bay Buccaneers | Cade Otton Over 3.5 | prophetx | 2.31 | 2.22 | +3.8% | exact | open |  |  |  |
+| 927 | Sun 20 Dec 12:00 PM CST | Indianapolis Colts @ Tennessee Titans | Jonathan Taylor Over 3.5 | novig | 2.77 | 2.66 | +3.8% | exact | open |  |  |  |
+| 926 | Sun 20 Dec 12:00 PM CST | Northwestern Wildcats @ Oklahoma St Cowboys | Under 149.5 | betus | 1.95 | 1.88 | +3.9% | exact | open |  |  |  |
+| 925 | Sun 20 Dec 12:00 PM CST | Miami Dolphins @ Green Bay Packers | Kevin Coleman Jr. Under 1.5 | bovada | 2.15 | 2.07 | +3.9% | exact | open |  |  |  |
+| 924 | Sun 20 Dec 12:00 PM CST | Atlanta Falcons @ Washington Commanders | Austin Ekeler Over 2.5 | novig | 2.65 | 2.55 | +3.9% | exact | open |  |  |  |
+| 923 | Sun 20 Dec 12:00 PM CST | Baltimore Ravens @ Pittsburgh Steelers | Germie Bernard Under 2.5 | prophetx | 1.81 | 1.73 | +4.3% | exact | open |  |  |  |
+| 922 | Sun 20 Dec 12:00 PM CST | Indianapolis Colts @ Tennessee Titans | Tennessee Titans -7.5 | polymarket_us | 4.00 | 3.82 | +4.6% | exact | open |  |  |  |
+| 921 | Sun 20 Dec 12:00 PM CST | Indianapolis Colts @ Tennessee Titans | Jonathan Taylor Over 20.5 | novig | 2.10 | 2.00 | +4.8% | exact | open |  |  |  |
+| 920 | Sun 20 Dec 12:00 PM CST | Cleveland Browns @ New York Giants | Under 33.5 | polymarket_us | 3.70 | 3.51 | +5.4% | exact | open |  |  |  |
+| 919 | Sun 20 Dec 12:00 PM CST | Baltimore Ravens @ Pittsburgh Steelers | Justice Hill Under 2.5 | bovada | 2.30 | 2.17 | +6.0% | exact | open |  |  |  |
+| 918 | Sun 20 Dec 12:00 PM CST | Baltimore Ravens @ Pittsburgh Steelers | Zay Flowers Under 81.5 | bovada | 1.87 | 1.76 | +6.3% | converted | open |  |  |  |
+| 917 | Sun 20 Dec 12:00 PM CST | Manhattan Jaspers @ New Hampshire Wildcats | Over 143 | prophetx | 2.16 | 2.02 | +6.6% | exact | open |  |  |  |
+| 916 | Sun 20 Dec 12:00 PM CST | Indianapolis Colts @ Tennessee Titans | Carnell Tate Over 6.5 | novig | 3.02 | 2.82 | +6.9% | exact | open |  |  |  |
+| 915 | Sun 20 Dec 12:00 PM CST | Miami Dolphins @ Green Bay Packers | Jaylen Wright Under 1.5 | bovada | 1.69 | 1.58 | +6.9% | exact | open |  |  |  |
+| 914 | Sun 20 Dec 12:00 PM CST | Delaware Blue Hens @ Bryant Bulldogs | Delaware Blue Hens -3 | prophetx | 2.08 | 1.94 | +7.0% | exact | open |  |  |  |
+| 913 | Sun 20 Dec 12:00 PM CST | Baltimore Ravens @ Pittsburgh Steelers | Josh Cuevas Over 1.5 | novig | 2.29 | 2.13 | +7.5% | exact | open |  |  |  |
+| 912 | Sun 20 Dec 12:00 PM CST | Delaware Blue Hens @ Bryant Bulldogs | Over 135.5 | novig | 2.03 | 1.87 | +8.3% | exact | open |  |  |  |
+| 911 | Sun 20 Dec 12:00 PM CST | Jacksonville Jaguars @ Houston Texans | Tank Dell Under 29.5 | bovada | 2.20 | 1.94 | +13.2% | converted | open |  |  |  |
 | 910 | Thu 31 Dec 2:45 PM CST | USC Trojans @ Ole Miss Rebels | USC Trojans | kalshi | 1.97 | 1.92 | +2.5% | exact | open |  |  |  |
 | 909 | Wed 30 Dec 10:30 AM CST | Louisville Cardinals @ Auburn Tigers | Auburn Tigers | kalshi | 1.42 | 1.39 | +2.0% | exact | open |  |  |  |
 | 908 | Tue 29 Dec 1:00 PM CST | East Carolina Pirates @ South Carolina Gamecocks | East Carolina Pirates | kalshi | 7.25 | 6.28 | +15.4% | exact | open |  |  |  |
