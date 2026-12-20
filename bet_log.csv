@@ -222,5 +222,5 @@ id,placed,sport,event,selection,book,stake,odds,fair_odds,start,status,notes,clo
 221,2026-12-19,americanfootball_ncaaf,Boise State Broncos @ Texas Longhorns,Texas Longhorns -21.5,novig,5.73,2.3962,2.2523,2026-12-19T20:30:00Z,won,converted from Pinnacle -20.5,,
 222,2026-12-19,icehockey_nhl,Utah Mammoth @ Edmonton Oilers,Under 6.5,kalshi,9.7,1.8258,1.7132,2026-12-19T20:40:00Z,won,converted from Pinnacle total 6,,
 223,2026-12-19,basketball_ncaab,San Francisco Dons @ GW Revolutionaries,Over 140,betus,8.8,1.9091,1.8298,2026-12-19T23:00:00Z,won,,,
-224,2026-12-20,americanfootball_ncaaf,Texas Tech Red Raiders @ Miami Hurricanes,Cameron Dickey Over 24.5,prophetx,6.51,2.2366,1.9882,2026-12-20T00:30:00Z,open,player_rush_yds; Pinnacle exact,,
+224,2026-12-20,americanfootball_ncaaf,Texas Tech Red Raiders @ Miami Hurricanes,Cameron Dickey Over 24.5,prophetx,6.51,2.2366,1.9882,2026-12-20T00:30:00Z,won,player_rush_yds; Pinnacle exact,,
 225,2026-12-20,basketball_nba,Los Angeles Lakers @ Denver Nuggets,Jake LaRavia Under 7.5,bovada,7.3,2.1,1.9424,2026-12-20T02:10:00Z,lost,player_points; Pinnacle exact,,
