@@ -12,7 +12,7 @@ Expected profit is what the bets were worth at the fair price when placed. Over 
 
 ## Closing line value
 
-Beat Pinnacle's closing price on **133 of 178** bets, average CLV **+2.0%**.
+Beat Pinnacle's closing price on **138 of 190** bets, average CLV **+1.8%**.
 
 CLV compares each bet's price with Pinnacle's fair price just before the game. A positive average over 30-50+ bets is the clearest sign the edges are real; results take hundreds of bets to show it.
 
@@ -22,18 +22,18 @@ CLV compares each bet's price with Pinnacle's fair price just before the game. A
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 225 | Sat 19 Dec 8:10 PM CST | Los Angeles Lakers @ Denver Nuggets | Jake LaRavia Under 7.5 | bovada | $7.30 | 2.100 (+110) | $8.03 | +8.1% |  | ❌ Lost | -$7.30 |
 | 224 | Sat 19 Dec 6:30 PM CST | Texas Tech Red Raiders @ Miami Hurricanes | Cameron Dickey Over 24.5 | prophetx | $6.51 | 2.237 (+124) | $8.05 | +12.5% |  | ✅ Won | $8.05 |
-| 223 | Sat 19 Dec 5:00 PM CST | San Francisco Dons @ GW Revolutionaries | Over 140 | betus | $8.80 | 1.909 (-110) | $8.00 | +4.3% |  | ✅ Won | $8.00 |
-| 222 | Sat 19 Dec 2:40 PM CST | Utah Mammoth @ Edmonton Oilers | Under 6.5 | kalshi | $9.70 | 1.826 (-121) | $8.01 | +6.6% |  | ✅ Won | $8.01 |
-| 221 | Sat 19 Dec 2:30 PM CST | Boise State Broncos @ Texas Longhorns | Texas Longhorns -21.5 | novig | $5.73 | 2.396 (+140) | $8.00 | +6.4% |  | ✅ Won | $8.00 |
-| 220 | Sat 19 Dec 2:00 PM CST | Georgia Southern Eagles @ Arkansas St Red Wolves | Georgia Southern Eagles +15.5 | novig | $10.30 | 1.778 (-129) | $8.01 | +4.8% |  | ❌ Lost | -$10.30 |
-| 219 | Sat 19 Dec 2:00 PM CST | VCU Rams @ Mississippi St Bulldogs | Under 147.5 | novig | $8.10 | 1.989 (-101) | $8.01 | +7.3% |  | ❌ Lost | -$8.10 |
-| 218 | Sat 19 Dec 2:00 PM CST | Morgan St Bears @ Longwood Lancers | Under 161.5 | novig | $6.03 | 2.161 (+116) | $7.00 | +6.8% |  | ✅ Won | $7.00 |
-| 217 | Sat 19 Dec 1:00 PM CST | Buffalo Bulls @ Ohio Bobcats | Under 154.5 | prophetx | $7.25 | 2.106 (+111) | $8.02 | +6.8% |  | ✅ Won | $8.02 |
-| 216 | Sat 19 Dec 11:00 AM CST | Iowa Hawkeyes @ Tennessee Volunteers | Over 35.5 | polymarket_us | $10.48 | 1.763 (-131) | $8.00 | +0.5% |  | ✅ Won | $8.00 |
-| 215 | Sat 19 Dec 11:00 AM CST | Chicago St Cougars @ South Dakota Coyotes | Under 140.5 | novig | $7.32 | 2.094 (+109) | $8.01 | +4.1% |  | ✅ Won | $8.01 |
-| 214 | Sat 19 Dec 9:00 AM CST | Fulham @ Leeds United | Under 2 | bovada | $6.56 | 2.220 (+122) | $8.00 | +3.1% |  | ❌ Lost | -$6.56 |
-| 213 | Fri 18 Dec 9:00 PM CST | New Mexico Lobos @ UC Irvine Anteaters | UC Irvine Anteaters +4.5 | novig | $7.60 | 2.051 (+105) | $7.99 | +5.1% |  | ✅ Won | $7.99 |
-| 212 | Fri 18 Dec 6:10 PM CST | Golden State Warriors @ Toronto Raptors | Under 225.5 | prophetx | $6.92 | 2.158 (+116) | $8.01 | +5.3% |  | ❌ Lost | -$6.92 |
+| 223 | Sat 19 Dec 5:00 PM CST | San Francisco Dons @ GW Revolutionaries | Over 140 | betus | $8.80 | 1.909 (-110) | $8.00 | +4.3% | +2.7% | ✅ Won | $8.00 |
+| 222 | Sat 19 Dec 2:40 PM CST | Utah Mammoth @ Edmonton Oilers | Under 6.5 | kalshi | $9.70 | 1.826 (-121) | $8.01 | +6.6% | +1.9% | ✅ Won | $8.01 |
+| 221 | Sat 19 Dec 2:30 PM CST | Boise State Broncos @ Texas Longhorns | Texas Longhorns -21.5 | novig | $5.73 | 2.396 (+140) | $8.00 | +6.4% | +5.8% | ✅ Won | $8.00 |
+| 220 | Sat 19 Dec 2:00 PM CST | Georgia Southern Eagles @ Arkansas St Red Wolves | Georgia Southern Eagles +15.5 | novig | $10.30 | 1.778 (-129) | $8.01 | +4.8% | +0.8% | ❌ Lost | -$10.30 |
+| 219 | Sat 19 Dec 2:00 PM CST | VCU Rams @ Mississippi St Bulldogs | Under 147.5 | novig | $8.10 | 1.989 (-101) | $8.01 | +7.3% | -7.0% | ❌ Lost | -$8.10 |
+| 218 | Sat 19 Dec 2:00 PM CST | Morgan St Bears @ Longwood Lancers | Under 161.5 | novig | $6.03 | 2.161 (+116) | $7.00 | +6.8% | -8.5% | ✅ Won | $7.00 |
+| 217 | Sat 19 Dec 1:00 PM CST | Buffalo Bulls @ Ohio Bobcats | Under 154.5 | prophetx | $7.25 | 2.106 (+111) | $8.02 | +6.8% | -2.4% | ✅ Won | $8.02 |
+| 216 | Sat 19 Dec 11:00 AM CST | Iowa Hawkeyes @ Tennessee Volunteers | Over 35.5 | polymarket_us | $10.48 | 1.763 (-131) | $8.00 | +0.5% | -0.1% | ✅ Won | $8.00 |
+| 215 | Sat 19 Dec 11:00 AM CST | Chicago St Cougars @ South Dakota Coyotes | Under 140.5 | novig | $7.32 | 2.094 (+109) | $8.01 | +4.1% | -1.5% | ✅ Won | $8.01 |
+| 214 | Sat 19 Dec 9:00 AM CST | Fulham @ Leeds United | Under 2 | bovada | $6.56 | 2.220 (+122) | $8.00 | +3.1% | +2.5% | ❌ Lost | -$6.56 |
+| 213 | Fri 18 Dec 9:00 PM CST | New Mexico Lobos @ UC Irvine Anteaters | UC Irvine Anteaters +4.5 | novig | $7.60 | 2.051 (+105) | $7.99 | +5.1% | -3.7% | ✅ Won | $7.99 |
+| 212 | Fri 18 Dec 6:10 PM CST | Golden State Warriors @ Toronto Raptors | Under 225.5 | prophetx | $6.92 | 2.158 (+116) | $8.01 | +5.3% | -3.4% | ❌ Lost | -$6.92 |
 | 211 | Tue 15 Dec 10:10 PM CST | Denver Nuggets @ Portland Trail Blazers | Ja Morant Under 20.5 points | bovada | $10.00 | 1.800 (-125) | $8.00 | +5.6% |  | ❌ Lost | -$10.00 |
 | 210 | Tue 15 Dec 10:10 PM CST | Denver Nuggets @ Portland Trail Blazers | Scoot Henderson Under 16.5 points | bovada | $10.40 | 1.769 (-130) | $8.00 | +5.8% |  | ✅ Won | $8.00 |
 | 209 | Tue 15 Dec 7:11 PM CST | San Antonio Spurs @ Cleveland Cavaliers | Julian Champagnie Under 9.5 points | novig | $5.40 | 2.485 (+149) | $8.02 | +7.6% |  | ✅ Won | $8.02 |

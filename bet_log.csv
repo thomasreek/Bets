@@ -210,17 +210,17 @@ id,placed,sport,event,selection,book,stake,odds,fair_odds,start,status,notes,clo
 209,2026-12-16,basketball_nba,San Antonio Spurs @ Cleveland Cavaliers,Julian Champagnie Under 9.5 points,novig,5.4,2.4852,2.3094,2026-12-16T01:11:00Z,won,paper #679; pinnacle 10.5 + ladder(2); slip pays 13.42 [no close],,
 210,2026-12-16,basketball_nba,Denver Nuggets @ Portland Trail Blazers,Scoot Henderson Under 16.5 points,bovada,10.4,1.7692,1.6717,2026-12-16T04:10:00Z,won,paper #696; pinnacle 15.5 + ladder(2); Bovada -130 [no close],,
 211,2026-12-16,basketball_nba,Denver Nuggets @ Portland Trail Blazers,Ja Morant Under 20.5 points,bovada,10.0,1.8,1.7043,2026-12-16T04:10:00Z,lost,paper #697; pinnacle 19.5 + ladder(2); Bovada -125 [no close],,
-212,2026-12-18,basketball_nba,Golden State Warriors @ Toronto Raptors,Under 225.5,prophetx,6.92,2.1575,2.0492,2026-12-19T00:10:00Z,lost,Pinnacle exact; fair from scan EV (not in paper log); slip 15.02 less 0.09 fee,,
-213,2026-12-19,basketball_ncaab,New Mexico Lobos @ UC Irvine Anteaters,UC Irvine Anteaters +4.5,novig,7.6,2.0513,1.951,2026-12-19T03:00:00Z,won,Pinnacle exact; paper #800; slip pays 15.59,,
-214,2026-12-19,soccer_epl,Fulham @ Leeds United,Under 2,bovada,6.56,2.2195,2.1528,2026-12-19T15:00:00Z,lost,Pinnacle exact; 2 goals = push,,
-215,2026-12-19,basketball_ncaab,Chicago St Cougars @ South Dakota Coyotes,Under 140.5,novig,7.32,2.0943,2.0114,2026-12-19T17:00:00Z,won,Pinnacle exact; paper #819; slip pays 15.33,,
-216,2026-12-19,americanfootball_ncaaf,Iowa Hawkeyes @ Tennessee Volunteers,Over 35.5,polymarket_us,10.48,1.7634,1.7545,2026-12-19T17:00:00Z,won,Pinnacle exact; fair from scan EV (not in paper log); 54% shown but cost 10.48 for 18.48 payout (~0.50 fee),,
-217,2026-12-19,basketball_ncaab,Buffalo Bulls @ Ohio Bobcats,Under 154.5,prophetx,7.25,2.1062,1.9722,2026-12-19T19:00:00Z,won,Pinnacle exact; paper #833; slip 15.37 less 0.10 fee,,
-218,2026-12-19,basketball_ncaab,Morgan St Bears @ Longwood Lancers,Under 161.5,novig,6.03,2.1609,2.0227,2026-12-19T20:00:00Z,won,,,
-219,2026-12-19,basketball_ncaab,VCU Rams @ Mississippi St Bulldogs,Under 147.5,novig,8.1,1.9889,1.8533,2026-12-19T20:00:00Z,lost,,,
-220,2026-12-19,basketball_ncaab,Georgia Southern Eagles @ Arkansas St Red Wolves,Georgia Southern Eagles +15.5,novig,10.3,1.7777,1.6967,2026-12-19T20:00:00Z,lost,,,
-221,2026-12-19,americanfootball_ncaaf,Boise State Broncos @ Texas Longhorns,Texas Longhorns -21.5,novig,5.73,2.3962,2.2523,2026-12-19T20:30:00Z,won,converted from Pinnacle -20.5,,
-222,2026-12-19,icehockey_nhl,Utah Mammoth @ Edmonton Oilers,Under 6.5,kalshi,9.7,1.8258,1.7132,2026-12-19T20:40:00Z,won,converted from Pinnacle total 6,,
-223,2026-12-19,basketball_ncaab,San Francisco Dons @ GW Revolutionaries,Over 140,betus,8.8,1.9091,1.8298,2026-12-19T23:00:00Z,won,,,
-224,2026-12-20,americanfootball_ncaaf,Texas Tech Red Raiders @ Miami Hurricanes,Cameron Dickey Over 24.5,prophetx,6.51,2.2366,1.9882,2026-12-20T00:30:00Z,won,player_rush_yds; Pinnacle exact,,
-225,2026-12-20,basketball_nba,Los Angeles Lakers @ Denver Nuggets,Jake LaRavia Under 7.5,bovada,7.3,2.1,1.9424,2026-12-20T02:10:00Z,lost,player_points; Pinnacle exact,,
+212,2026-12-18,basketball_nba,Golden State Warriors @ Toronto Raptors,Under 225.5,prophetx,6.92,2.1575,2.0492,2026-12-19T00:10:00Z,lost,Pinnacle exact; fair from scan EV (not in paper log); slip 15.02 less 0.09 fee,2.2339,-0.0342
+213,2026-12-19,basketball_ncaab,New Mexico Lobos @ UC Irvine Anteaters,UC Irvine Anteaters +4.5,novig,7.6,2.0513,1.951,2026-12-19T03:00:00Z,won,Pinnacle exact; paper #800; slip pays 15.59,2.1303,-0.0371
+214,2026-12-19,soccer_epl,Fulham @ Leeds United,Under 2,bovada,6.56,2.2195,2.1528,2026-12-19T15:00:00Z,lost,Pinnacle exact; 2 goals = push,2.1653,0.025
+215,2026-12-19,basketball_ncaab,Chicago St Cougars @ South Dakota Coyotes,Under 140.5,novig,7.32,2.0943,2.0114,2026-12-19T17:00:00Z,won,Pinnacle exact; paper #819; slip pays 15.33,2.1267,-0.0152
+216,2026-12-19,americanfootball_ncaaf,Iowa Hawkeyes @ Tennessee Volunteers,Over 35.5,polymarket_us,10.48,1.7634,1.7545,2026-12-19T17:00:00Z,won,Pinnacle exact; fair from scan EV (not in paper log); 54% shown but cost 10.48 for 18.48 payout (~0.50 fee),1.766,-0.0015
+217,2026-12-19,basketball_ncaab,Buffalo Bulls @ Ohio Bobcats,Under 154.5,prophetx,7.25,2.1062,1.9722,2026-12-19T19:00:00Z,won,Pinnacle exact; paper #833; slip 15.37 less 0.10 fee,2.1585,-0.0242
+218,2026-12-19,basketball_ncaab,Morgan St Bears @ Longwood Lancers,Under 161.5,novig,6.03,2.1609,2.0227,2026-12-19T20:00:00Z,won,,2.3623,-0.0853
+219,2026-12-19,basketball_ncaab,VCU Rams @ Mississippi St Bulldogs,Under 147.5,novig,8.1,1.9889,1.8533,2026-12-19T20:00:00Z,lost,,2.1397,-0.0705
+220,2026-12-19,basketball_ncaab,Georgia Southern Eagles @ Arkansas St Red Wolves,Georgia Southern Eagles +15.5,novig,10.3,1.7777,1.6967,2026-12-19T20:00:00Z,lost,,1.7629,0.0084
+221,2026-12-19,americanfootball_ncaaf,Boise State Broncos @ Texas Longhorns,Texas Longhorns -21.5,novig,5.73,2.3962,2.2523,2026-12-19T20:30:00Z,won,converted from Pinnacle -20.5,2.2653,0.0578
+222,2026-12-19,icehockey_nhl,Utah Mammoth @ Edmonton Oilers,Under 6.5,kalshi,9.7,1.8258,1.7132,2026-12-19T20:40:00Z,won,converted from Pinnacle total 6,1.7924,0.0186
+223,2026-12-19,basketball_ncaab,San Francisco Dons @ GW Revolutionaries,Over 140,betus,8.8,1.9091,1.8298,2026-12-19T23:00:00Z,won,,1.8591,0.0269
+224,2026-12-20,americanfootball_ncaaf,Texas Tech Red Raiders @ Miami Hurricanes,Cameron Dickey Over 24.5,prophetx,6.51,2.2366,1.9882,2026-12-20T00:30:00Z,won,player_rush_yds; Pinnacle exact [no close],,
+225,2026-12-20,basketball_nba,Los Angeles Lakers @ Denver Nuggets,Jake LaRavia Under 7.5,bovada,7.3,2.1,1.9424,2026-12-20T02:10:00Z,lost,player_points; Pinnacle exact [no close],,
