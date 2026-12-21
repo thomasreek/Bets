@@ -229,6 +229,6 @@ id,placed,sport,event,selection,book,stake,odds,fair_odds,start,status,notes,clo
 228,2026-12-20,basketball_ncaab,Delaware Blue Hens @ Bryant Bulldogs,Delaware Blue Hens -3,prophetx,7.4,2.0865,1.9412,2026-12-20T18:00:00Z,lost,,,
 229,2026-12-20,americanfootball_nfl,Baltimore Ravens @ Pittsburgh Steelers,Josh Cuevas Over 1.5,novig,6.1,2.3115,2.1303,2026-12-20T18:00:00Z,lost,player_receptions; Pinnacle exact,,
 230,2026-12-20,americanfootball_nfl,Miami Dolphins @ Green Bay Packers,Jaylen Wright Under 1.5,bovada,11.6,1.6897,1.5815,2026-12-20T18:00:00Z,won,player_receptions; Pinnacle exact,,
-231,2026-12-20,americanfootball_nfl,Baltimore Ravens @ Pittsburgh Steelers,Justice Hill Under 2.5,bovada,6.2,2.3,2.1695,2026-12-20T18:00:00Z,open,player_receptions; Pinnacle exact,,
+231,2026-12-20,americanfootball_nfl,Baltimore Ravens @ Pittsburgh Steelers,Justice Hill Under 2.5,bovada,6.2,2.3,2.1695,2026-12-20T18:00:00Z,lost,player_receptions; Pinnacle exact,,
 232,2026-12-20,americanfootball_nfl,Baltimore Ravens @ Pittsburgh Steelers,Zay Flowers Under 81.5,bovada,9.2,1.8696,1.7587,2026-12-20T18:00:00Z,won,player_reception_yds; ladder from Pinnacle 80.5,,
 233,2026-12-20,americanfootball_nfl,Jacksonville Jaguars @ Houston Texans,Tank Dell Under 29.5,bovada,6.7,2.2,1.9443,2026-12-20T18:00:00Z,lost,player_reception_yds; ladder from Pinnacle 31.5,,
