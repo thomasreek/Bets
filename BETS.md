@@ -12,7 +12,7 @@ Expected profit is what the bets were worth at the fair price when placed. Over 
 
 ## Closing line value
 
-Beat Pinnacle's closing price on **138 of 190** bets, average CLV **+1.8%**.
+Beat Pinnacle's closing price on **141 of 193** bets, average CLV **+1.8%**.
 
 CLV compares each bet's price with Pinnacle's fair price just before the game. A positive average over 30-50+ bets is the clearest sign the edges are real; results take hundreds of bets to show it.
 
@@ -25,9 +25,9 @@ CLV compares each bet's price with Pinnacle's fair price just before the game. A
 | 231 | Sun 20 Dec 12:00 PM CST | Baltimore Ravens @ Pittsburgh Steelers | Justice Hill Under 2.5 | bovada | $6.20 | 2.300 (+130) | $8.06 | +6.0% |  | ❌ Lost | -$6.20 |
 | 230 | Sun 20 Dec 12:00 PM CST | Miami Dolphins @ Green Bay Packers | Jaylen Wright Under 1.5 | bovada | $11.60 | 1.690 (-145) | $8.00 | +6.8% |  | ✅ Won | $8.00 |
 | 229 | Sun 20 Dec 12:00 PM CST | Baltimore Ravens @ Pittsburgh Steelers | Josh Cuevas Over 1.5 | novig | $6.10 | 2.312 (+131) | $8.00 | +8.5% |  | ❌ Lost | -$6.10 |
-| 228 | Sun 20 Dec 12:00 PM CST | Delaware Blue Hens @ Bryant Bulldogs | Delaware Blue Hens -3 | prophetx | $7.40 | 2.087 (+109) | $8.04 | +7.5% |  | ❌ Lost | -$7.40 |
-| 227 | Sun 20 Dec 12:00 PM CST | Delaware Blue Hens @ Bryant Bulldogs | Over 135.5 | novig | $7.80 | 2.030 (+103) | $8.03 | +8.3% |  | ✅ Won | $8.03 |
-| 226 | Sun 20 Dec 10:15 AM CST | Virtus Entella @ Palermo | Palermo | betus | $17.77 | 1.450 (-222) | $8.00 | +3.6% |  | ✅ Won | $8.00 |
+| 228 | Sun 20 Dec 12:00 PM CST | Delaware Blue Hens @ Bryant Bulldogs | Delaware Blue Hens -3 | prophetx | $7.40 | 2.087 (+109) | $8.04 | +7.5% | +5.2% | ❌ Lost | -$7.40 |
+| 227 | Sun 20 Dec 12:00 PM CST | Delaware Blue Hens @ Bryant Bulldogs | Over 135.5 | novig | $7.80 | 2.030 (+103) | $8.03 | +8.3% | +0.0% | ✅ Won | $8.03 |
+| 226 | Sun 20 Dec 10:15 AM CST | Virtus Entella @ Palermo | Palermo | betus | $17.77 | 1.450 (-222) | $8.00 | +3.6% | +4.4% | ✅ Won | $8.00 |
 | 225 | Sat 19 Dec 8:10 PM CST | Los Angeles Lakers @ Denver Nuggets | Jake LaRavia Under 7.5 | bovada | $7.30 | 2.100 (+110) | $8.03 | +8.1% |  | ❌ Lost | -$7.30 |
 | 224 | Sat 19 Dec 6:30 PM CST | Texas Tech Red Raiders @ Miami Hurricanes | Cameron Dickey Over 24.5 | prophetx | $6.51 | 2.237 (+124) | $8.05 | +12.5% |  | ✅ Won | $8.05 |
 | 223 | Sat 19 Dec 5:00 PM CST | San Francisco Dons @ GW Revolutionaries | Over 140 | betus | $8.80 | 1.909 (-110) | $8.00 | +4.3% | +2.7% | ✅ Won | $8.00 |
