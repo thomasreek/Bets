@@ -12,7 +12,7 @@ Expected profit is what the bets were worth at the fair price when placed. Over 
 
 ## Closing line value
 
-Beat Pinnacle's closing price on **141 of 193** bets, average CLV **+1.8%**.
+Beat Pinnacle's closing price on **141 of 194** bets, average CLV **+1.8%**.
 
 CLV compares each bet's price with Pinnacle's fair price just before the game. A positive average over 30-50+ bets is the clearest sign the edges are real; results take hundreds of bets to show it.
 
@@ -23,7 +23,7 @@ CLV compares each bet's price with Pinnacle's fair price just before the game. A
 | 237 | Mon 21 Dec 7:10 PM CST | Memphis Grizzlies @ New Orleans Pelicans | Yves Missi Under 5.5 | bovada | $6.16 | 2.300 (+130) | $8.01 | +5.5% |  | ❌ Lost | -$6.16 |
 | 236 | Mon 21 Dec 6:40 PM CST | Chicago Bulls @ Miami Heat | Davion Mitchell Over 2.5 | prophetx | $8.10 | 1.988 (-101) | $8.00 | +6.4% |  | ✅ Won | $8.00 |
 | 235 | Mon 21 Dec 6:10 PM CST | Sacramento Kings @ Orlando Magic | Zach LaVine Over 2.5 | bovada | $4.71 | 2.701 (+170) | $8.01 | +7.0% |  | ❌ Lost | -$4.71 |
-| 234 | Mon 21 Dec 6:00 PM CST | Florida A&M Rattlers @ Florida Gators | Over 148.5 | prophetx | $7.42 | 2.077 (+108) | $7.99 | +1.4% |  | ✅ Won | $7.99 |
+| 234 | Mon 21 Dec 6:00 PM CST | Florida A&M Rattlers @ Florida Gators | Over 148.5 | prophetx | $7.42 | 2.077 (+108) | $7.99 | +1.4% | -5.4% | ✅ Won | $7.99 |
 | 233 | Sun 20 Dec 12:00 PM CST | Jacksonville Jaguars @ Houston Texans | Tank Dell Under 29.5 | bovada | $6.70 | 2.200 (+120) | $8.04 | +13.2% |  | ❌ Lost | -$6.70 |
 | 232 | Sun 20 Dec 12:00 PM CST | Baltimore Ravens @ Pittsburgh Steelers | Zay Flowers Under 81.5 | bovada | $9.20 | 1.870 (-115) | $8.00 | +6.3% |  | ✅ Won | $8.00 |
 | 231 | Sun 20 Dec 12:00 PM CST | Baltimore Ravens @ Pittsburgh Steelers | Justice Hill Under 2.5 | bovada | $6.20 | 2.300 (+130) | $8.06 | +6.0% |  | ❌ Lost | -$6.20 |
