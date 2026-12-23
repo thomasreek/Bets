@@ -6,24 +6,24 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 1055 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 762 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
-| Converted / ladder | 106 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 187 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 591 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Props | 464 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 711 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 279 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
-| Edge 8%+ | 65 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| **All** | 1076 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 775 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| Converted / ladder | 108 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
+| Other-books average | 193 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
+| Main lines | 603 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Props | 473 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| Edge under 4% | 725 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge 4-8% | 285 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
+| Edge 8%+ | 66 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
-| americanfootball_ncaaf | 59 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| americanfootball_nfl | 153 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_ncaaf | 62 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_nfl | 154 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_euroleague | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_nba | 428 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_ncaab | 335 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
+| basketball_nba | 437 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| basketball_ncaab | 340 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
 | basketball_wncaab | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | boxing_boxing | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| icehockey_nhl | 46 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
+| icehockey_nhl | 49 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
 | mma_mixed_martial_arts | 4 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_efl_champ | 3 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_england_league1 | 3 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
@@ -34,17 +34,38 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 | soccer_uefa_champs_league | 2 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 | soccer_uefa_europa_league | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: betus | 25 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: bovada | 130 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
+| book: bovada | 133 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
 | book: kalshi | 9 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: mybookieag | 11 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: novig | 461 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
-| book: polymarket_us | 226 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: prophetx | 193 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
+| book: novig | 467 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
+| book: polymarket_us | 229 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: prophetx | 202 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1076 | Tue 22 Dec 9:40 PM CST | Dallas Mavericks @ Golden State Warriors | Zaccharie Risacher Over 4.5 | prophetx | 2.14 | 2.07 | +3.4% | exact | open |  |  |  |
+| 1075 | Tue 22 Dec 9:40 PM CST | Dallas Mavericks @ Golden State Warriors | Daniel Gafford Under 10.5 | bovada | 2.15 | 2.07 | +3.7% | exact | open |  |  |  |
+| 1074 | Tue 22 Dec 9:40 PM CST | Dallas Mavericks @ Golden State Warriors | Cooper Flagg Under 27.5 | bovada | 2.10 | 2.02 | +4.1% | exact | open |  |  |  |
+| 1073 | Tue 22 Dec 9:40 PM CST | Dallas Mavericks @ Golden State Warriors | Brandin Podziemski Over 5.5 | novig | 2.26 | 2.16 | +4.7% | exact | open |  |  |  |
+| 1072 | Tue 22 Dec 9:40 PM CST | Dallas Mavericks @ Golden State Warriors | Santi Aldama Over 18.5 | novig | 2.21 | 2.10 | +5.3% | consensus | open |  |  |  |
+| 1071 | Tue 22 Dec 9:40 PM CST | Dallas Mavericks @ Golden State Warriors | Zaccharie Risacher Under 11.5 | novig | 2.01 | 1.91 | +5.4% | converted | open |  |  |  |
+| 1070 | Tue 22 Dec 9:40 PM CST | Dallas Mavericks @ Golden State Warriors | Morez Johnson Jr. Under 1.5 | bovada | 2.80 | 2.59 | +8.3% | consensus | open |  |  |  |
+| 1069 | Tue 22 Dec 9:00 PM CST | Eastern Washington Eagles @ Washington St Cougars | Over 150.5 | prophetx | 2.16 | 2.11 | +2.0% | exact | open |  |  |  |
+| 1068 | Tue 22 Dec 9:00 PM CST | Cal Poly Mustangs @ UNLV Rebels | Under 171.5 | prophetx | 1.69 | 1.63 | +3.6% | consensus | open |  |  |  |
+| 1067 | Tue 22 Dec 8:40 PM CST | San Jose Sharks @ Seattle Kraken | Ivar Stenberg Over 0.5 | novig | 1.70 | 1.65 | +2.9% | exact | open |  |  |  |
+| 1066 | Tue 22 Dec 8:40 PM CST | San Jose Sharks @ Seattle Kraken | Will Smith Under 0.5 | novig | 2.55 | 2.47 | +3.2% | exact | open |  |  |  |
+| 1065 | Tue 22 Dec 8:00 PM CST | Southern Utah Thunderbirds @ Utah Utes | Utah Utes -13.5 | prophetx | 1.78 | 1.74 | +2.1% | exact | open |  |  |  |
+| 1064 | Tue 22 Dec 8:00 PM CST | Evansville Purple Aces @ Valparaiso Beacons | Valparaiso Beacons -9.5 | novig | 1.80 | 1.75 | +2.5% | exact | open |  |  |  |
+| 1063 | Tue 22 Dec 7:45 PM CST | Creighton Bluejays @ Xavier Musketeers | Xavier Musketeers -4.5 | prophetx | 2.05 | 2.01 | +2.1% | exact | open |  |  |  |
+| 1062 | Tue 22 Dec 7:42 PM CST | Arizona State Sun Devils @ Washington Huskies | Arizona State Sun Devils +8.5 | polymarket_us | 2.11 | 2.06 | +2.6% | exact | open |  |  |  |
+| 1061 | Tue 22 Dec 7:42 PM CST | Arizona State Sun Devils @ Washington Huskies | Under 48.5 | polymarket_us | 2.00 | 1.86 | +7.6% | exact | open |  |  |  |
+| 1060 | Fri 25 Dec 12:00 PM CST | Green Bay Packers @ Chicago Bears | Chicago Bears -3.5 | prophetx | 2.06 | 2.02 | +2.0% | exact | open |  |  |  |
+| 1059 | Wed 23 Dec 6:40 PM CST | Utah Jazz @ New York Knicks | New York Knicks | polymarket_us | 1.41 | 1.37 | +2.7% | consensus | open |  |  |  |
+| 1058 | Wed 23 Dec 6:40 PM CST | Utah Jazz @ New York Knicks | Under 221.5 | prophetx | 2.09 | 2.02 | +3.4% | consensus | open |  |  |  |
+| 1057 | Wed 23 Dec 1:00 PM CST | Louisiana Ragin Cajuns @ Jacksonville State Gamecocks | Jacksonville State Gamecocks +2.5 | prophetx | 2.16 | 2.11 | +2.2% | consensus | open |  |  |  |
+| 1056 | Tue 22 Dec 8:40 PM CST | San Jose Sharks @ Seattle Kraken | Under 6.5 | prophetx | 2.29 | 2.16 | +6.1% | converted | open |  |  |  |
 | 1055 | Wed 23 Dec 9:10 PM CST | Denver Nuggets @ Los Angeles Lakers | Denver Nuggets | polymarket_us | 2.78 | 2.71 | +2.5% | consensus | open |  |  |  |
 | 1054 | Tue 22 Dec 7:00 PM CST | Houston Christian Huskies @ TCU Horned Frogs | Over 147.5 | novig | 2.01 | 1.92 | +4.4% | exact | open |  |  |  |
 | 1053 | Tue 22 Dec 7:00 PM CST | Canisius Golden Griffins @ DePaul Blue Demons | Over 140.5 | prophetx | 2.08 | 1.92 | +7.9% | converted | open |  |  |  |
