@@ -12,7 +12,7 @@ Expected profit is what the bets were worth at the fair price when placed. Over 
 
 ## Closing line value
 
-Beat Pinnacle's closing price on **141 of 194** bets, average CLV **+1.8%**.
+Beat Pinnacle's closing price on **144 of 198** bets, average CLV **+1.8%**.
 
 CLV compares each bet's price with Pinnacle's fair price just before the game. A positive average over 30-50+ bets is the clearest sign the edges are real; results take hundreds of bets to show it.
 
@@ -21,10 +21,10 @@ CLV compares each bet's price with Pinnacle's fair price just before the game. A
 | # | Game time (Houston) | Event | Bet | Book | Stake | Odds | To win | Edge | CLV | Result | Profit |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 242 | Tue 22 Dec 9:40 PM CST | Dallas Mavericks @ Golden State Warriors | Santi Aldama Over 18.5 | novig | $6.62 | 2.210 (+121) | $8.01 | +5.2% |  | ❌ Lost | -$6.62 |
-| 241 | Tue 22 Dec 8:40 PM CST | San Jose Sharks @ Seattle Kraken | Under 6.5 | prophetx | $6.23 | 2.286 (+129) | $8.01 | +6.1% |  | ❌ Lost | -$6.23 |
-| 240 | Tue 22 Dec 5:00 PM CST | LIU Sharks @ San Diego St Aztecs | LIU Sharks +27.5 | novig | $7.05 | 2.139 (+114) | $8.03 | +4.9% |  | ❌ Lost | -$7.05 |
-| 239 | Tue 22 Dec 5:00 PM CST | American Eagles @ Pennsylvania Quakers | Over 147.5 | novig | $9.50 | 1.843 (-119) | $8.01 | +3.6% |  | ❌ Lost | -$9.50 |
-| 238 | Tue 22 Dec 5:00 PM CST | Indiana St Sycamores @ Kansas Jayhawks | Under 154.5 | prophetx | $7.80 | 2.027 (+103) | $8.01 | +6.2% |  | ✅ Won | $8.01 |
+| 241 | Tue 22 Dec 8:40 PM CST | San Jose Sharks @ Seattle Kraken | Under 6.5 | prophetx | $6.23 | 2.286 (+129) | $8.01 | +6.1% | -1.1% | ❌ Lost | -$6.23 |
+| 240 | Tue 22 Dec 5:00 PM CST | LIU Sharks @ San Diego St Aztecs | LIU Sharks +27.5 | novig | $7.05 | 2.139 (+114) | $8.03 | +4.9% | +4.9% | ❌ Lost | -$7.05 |
+| 239 | Tue 22 Dec 5:00 PM CST | American Eagles @ Pennsylvania Quakers | Over 147.5 | novig | $9.50 | 1.843 (-119) | $8.01 | +3.6% | +3.6% | ❌ Lost | -$9.50 |
+| 238 | Tue 22 Dec 5:00 PM CST | Indiana St Sycamores @ Kansas Jayhawks | Under 154.5 | prophetx | $7.80 | 2.027 (+103) | $8.01 | +6.2% | +6.2% | ✅ Won | $8.01 |
 | 237 | Mon 21 Dec 7:10 PM CST | Memphis Grizzlies @ New Orleans Pelicans | Yves Missi Under 5.5 | bovada | $6.16 | 2.300 (+130) | $8.01 | +5.5% |  | ❌ Lost | -$6.16 |
 | 236 | Mon 21 Dec 6:40 PM CST | Chicago Bulls @ Miami Heat | Davion Mitchell Over 2.5 | prophetx | $8.10 | 1.988 (-101) | $8.00 | +6.4% |  | ✅ Won | $8.00 |
 | 235 | Mon 21 Dec 6:10 PM CST | Sacramento Kings @ Orlando Magic | Zach LaVine Over 2.5 | bovada | $4.71 | 2.701 (+170) | $8.01 | +7.0% |  | ❌ Lost | -$4.71 |
