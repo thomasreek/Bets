@@ -6,24 +6,24 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 1091 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 788 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
-| Converted / ladder | 108 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 195 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 613 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Props | 478 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 738 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 287 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
-| Edge 8%+ | 66 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| **All** | 1134 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 819 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| Converted / ladder | 110 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
+| Other-books average | 205 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
+| Main lines | 627 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Props | 507 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| Edge under 4% | 769 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge 4-8% | 298 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
+| Edge 8%+ | 67 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
-| americanfootball_ncaaf | 67 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| americanfootball_nfl | 164 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_ncaaf | 72 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_nfl | 175 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_euroleague | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_nba | 437 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| basketball_nba | 457 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_ncaab | 340 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
 | basketball_wncaab | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | boxing_boxing | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| icehockey_nhl | 49 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
+| icehockey_nhl | 56 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
 | mma_mixed_martial_arts | 4 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_efl_champ | 3 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_england_league1 | 3 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
@@ -34,17 +34,60 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 | soccer_uefa_champs_league | 2 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 | soccer_uefa_europa_league | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: betus | 25 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: bovada | 134 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
+| book: bovada | 140 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
 | book: kalshi | 10 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: mybookieag | 11 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: novig | 469 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
-| book: polymarket_us | 240 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: prophetx | 202 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
+| book: novig | 480 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
+| book: polymarket_us | 257 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: prophetx | 211 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1134 | Sat 26 Dec 9:40 PM CST | Memphis Grizzlies @ Los Angeles Clippers | Aaron Gordon Under 5.5 | bovada | 1.87 | 1.82 | +2.6% | exact | open |  |  |  |
+| 1133 | Sat 26 Dec 9:40 PM CST | Memphis Grizzlies @ Los Angeles Clippers | Brandon Ingram Under 5.5 | bovada | 1.61 | 1.56 | +3.4% | exact | open |  |  |  |
+| 1132 | Sat 26 Dec 9:40 PM CST | Memphis Grizzlies @ Los Angeles Clippers | Brandon Ingram Over 19.5 | prophetx | 2.16 | 2.07 | +4.0% | exact | open |  |  |  |
+| 1131 | Sat 26 Dec 9:40 PM CST | Memphis Grizzlies @ Los Angeles Clippers | Over 232.5 | polymarket_us | 3.85 | 3.69 | +4.3% | consensus | open |  |  |  |
+| 1130 | Sat 26 Dec 9:40 PM CST | Memphis Grizzlies @ Los Angeles Clippers | Kris Murray Under 4.5 | bovada | 2.40 | 2.25 | +6.5% | converted | open |  |  |  |
+| 1129 | Sat 26 Dec 9:00 PM CST | Vancouver Canucks @ Calgary Flames | Jonathan Lekkerimäki Over 0.5 | novig | 2.16 | 2.12 | +2.1% | exact | open |  |  |  |
+| 1128 | Sat 26 Dec 9:00 PM CST | Vegas Golden Knights @ San Jose Sharks | Trevor Connelly Under 0.5 | novig | 2.18 | 2.12 | +3.0% | exact | open |  |  |  |
+| 1127 | Sat 26 Dec 9:00 PM CST | Vegas Golden Knights @ San Jose Sharks | Mitch Marner Under 0.5 | novig | 3.10 | 3.01 | +3.2% | exact | open |  |  |  |
+| 1126 | Sat 26 Dec 7:10 PM CST | Detroit Pistons @ Chicago Bulls | Detroit Pistons +7.5 | polymarket_us | 1.27 | 1.24 | +2.0% | consensus | open |  |  |  |
+| 1125 | Sat 26 Dec 7:10 PM CST | Phoenix Suns @ Dallas Mavericks | Dallas Mavericks -1.5 | polymarket_us | 1.85 | 1.81 | +2.1% | exact | open |  |  |  |
+| 1124 | Sat 26 Dec 7:10 PM CST | Detroit Pistons @ Chicago Bulls | Under 216.5 | polymarket_us | 3.45 | 3.37 | +2.3% | consensus | open |  |  |  |
+| 1123 | Sat 26 Dec 7:10 PM CST | Phoenix Suns @ Dallas Mavericks | Phoenix Suns +12.5 | polymarket_us | 1.28 | 1.25 | +2.6% | consensus | open |  |  |  |
+| 1122 | Sat 26 Dec 7:10 PM CST | Phoenix Suns @ Dallas Mavericks | Khaman Maluach Over 6.5 | prophetx | 1.90 | 1.85 | +2.7% | exact | open |  |  |  |
+| 1121 | Sat 26 Dec 7:10 PM CST | Detroit Pistons @ Chicago Bulls | Paul Reed Jr Over 10.5 | prophetx | 2.08 | 2.02 | +2.9% | exact | open |  |  |  |
+| 1120 | Sat 26 Dec 7:10 PM CST | Phoenix Suns @ Dallas Mavericks | Dejounte Murray Over 3.5 | prophetx | 1.74 | 1.69 | +3.1% | exact | open |  |  |  |
+| 1119 | Sat 26 Dec 7:10 PM CST | Detroit Pistons @ Chicago Bulls | Daniss Jenkins Under 2.5 | prophetx | 1.63 | 1.58 | +3.1% | exact | open |  |  |  |
+| 1118 | Sat 26 Dec 7:10 PM CST | Phoenix Suns @ Dallas Mavericks | Khaman Maluach Over 8.5 | prophetx | 2.17 | 2.09 | +3.8% | exact | open |  |  |  |
+| 1117 | Sat 26 Dec 7:10 PM CST | Detroit Pistons @ Chicago Bulls | Norman Powell Over 22.5 | novig | 2.51 | 2.41 | +4.2% | exact | open |  |  |  |
+| 1116 | Sat 26 Dec 7:10 PM CST | Detroit Pistons @ Chicago Bulls | Josh Giddey Under 7.5 | bovada | 1.77 | 1.68 | +5.2% | exact | open |  |  |  |
+| 1115 | Sat 26 Dec 7:10 PM CST | Detroit Pistons @ Chicago Bulls | Kevin Huerter Under 15.5 | bovada | 2.15 | 2.04 | +5.2% | consensus | open |  |  |  |
+| 1114 | Sat 26 Dec 7:10 PM CST | Detroit Pistons @ Chicago Bulls | Duncan Robinson Over 14.5 | bovada | 2.50 | 2.30 | +8.7% | converted | open |  |  |  |
+| 1113 | Sat 26 Dec 7:00 PM CST | Washington Commanders @ Minnesota Vikings | Chig Okonkwo No | polymarket_us | 1.20 | 1.17 | +2.3% | exact | open |  |  |  |
+| 1112 | Sat 26 Dec 7:00 PM CST | Washington Commanders @ Minnesota Vikings | Jordan Addison No | polymarket_us | 1.45 | 1.42 | +2.5% | exact | open |  |  |  |
+| 1111 | Sat 26 Dec 7:00 PM CST | Washington Commanders @ Minnesota Vikings | Jayden Daniels No | novig | 1.20 | 1.17 | +2.5% | exact | open |  |  |  |
+| 1110 | Sat 26 Dec 7:00 PM CST | Washington Commanders @ Minnesota Vikings | Washington Commanders +14.5 | polymarket_us | 1.38 | 1.34 | +2.6% | exact | open |  |  |  |
+| 1109 | Sat 26 Dec 7:00 PM CST | Washington Commanders @ Minnesota Vikings | Under 54.5 | polymarket_us | 1.22 | 1.19 | +2.8% | consensus | open |  |  |  |
+| 1108 | Sat 26 Dec 7:00 PM CST | Washington Commanders @ Minnesota Vikings | Aaron Jones Over 2.5 | novig | 2.13 | 2.08 | +2.8% | exact | open |  |  |  |
+| 1107 | Sat 26 Dec 7:00 PM CST | Washington Commanders @ Minnesota Vikings | Stefon Diggs No | polymarket_us | 1.32 | 1.28 | +3.1% | exact | open |  |  |  |
+| 1106 | Sat 26 Dec 7:00 PM CST | Washington Commanders @ Minnesota Vikings | Antonio Williams No | polymarket_us | 1.25 | 1.21 | +3.6% | exact | open |  |  |  |
+| 1105 | Sat 26 Dec 7:00 PM CST | Washington Commanders @ Minnesota Vikings | Austin Ekeler Over 7.5 | prophetx | 2.09 | 2.00 | +4.3% | exact | open |  |  |  |
+| 1104 | Sat 26 Dec 7:00 PM CST | Washington Commanders @ Minnesota Vikings | Jacory Croskey-Merritt Under 3.5 | prophetx | 1.97 | 1.87 | +5.1% | exact | open |  |  |  |
+| 1103 | Sat 26 Dec 7:00 PM CST | Washington Commanders @ Minnesota Vikings | Stefon Diggs Under 39.5 | novig | 2.21 | 2.09 | +5.9% | exact | open |  |  |  |
+| 1102 | Sat 26 Dec 6:30 PM CST | Minnesota Golden Gophers @ UCF Knights | Under 31.5 | polymarket_us | 4.76 | 4.66 | +2.1% | consensus | open |  |  |  |
+| 1101 | Sat 26 Dec 6:30 PM CST | Minnesota Golden Gophers @ UCF Knights | Minnesota Golden Gophers +1.5 | polymarket_us | 2.41 | 2.34 | +2.9% | exact | open |  |  |  |
+| 1100 | Sat 26 Dec 6:30 PM CST | Minnesota Golden Gophers @ UCF Knights | Over 55.5 | polymarket_us | 6.25 | 5.99 | +4.3% | consensus | open |  |  |  |
+| 1099 | Sat 26 Dec 6:10 PM CST | Toronto Raptors @ Orlando Magic | Jalen Suggs Over 1.5 | novig | 1.66 | 1.63 | +2.0% | exact | open |  |  |  |
+| 1098 | Sat 26 Dec 6:10 PM CST | Toronto Raptors @ Orlando Magic | Under 208.5 | polymarket_us | 3.12 | 3.04 | +2.6% | consensus | open |  |  |  |
+| 1097 | Sat 26 Dec 6:00 PM CST | Winnipeg Jets @ Minnesota Wild | Mark Scheifele Over 0.5 | novig | 1.55 | 1.51 | +2.7% | exact | open |  |  |  |
+| 1096 | Sat 26 Dec 6:00 PM CST | Pittsburgh Penguins @ Carolina Hurricanes | Nikolaj Ehlers Under 0.5 | novig | 2.31 | 2.24 | +3.0% | exact | open |  |  |  |
+| 1095 | Sat 26 Dec 6:00 PM CST | Detroit Red Wings @ Nashville Predators | Lucas Raymond Under 0.5 | novig | 2.46 | 2.34 | +4.8% | exact | open |  |  |  |
+| 1094 | Wed 30 Dec 10:30 AM CST | Louisville Cardinals @ Auburn Tigers | Louisville Cardinals | polymarket_us | 3.77 | 3.62 | +4.2% | consensus | open |  |  |  |
+| 1093 | Mon 28 Dec 1:00 PM CST | Army Black Knights @ Virginia Tech Hokies | Virginia Tech Hokies | polymarket_us | 1.94 | 1.90 | +2.2% | exact | open |  |  |  |
+| 1092 | Sat 26 Dec 6:00 PM CST | Winnipeg Jets @ Minnesota Wild | Winnipeg Jets +1.5 | prophetx | 1.80 | 1.76 | +2.1% | exact | open |  |  |  |
 | 1091 | Thu 24 Dec 7:15 PM CST | Houston Texans @ Philadelphia Eagles | Tank Dell No | polymarket_us | 1.23 | 1.20 | +2.4% | exact | open |  |  |  |
 | 1090 | Thu 24 Dec 7:15 PM CST | Houston Texans @ Philadelphia Eagles | Philadelphia Eagles +6.5 | polymarket_us | 2.11 | 2.06 | +2.6% | exact | open |  |  |  |
 | 1089 | Thu 24 Dec 7:15 PM CST | Houston Texans @ Philadelphia Eagles | Woody Marks Under 38.5 | bovada | 2.05 | 1.99 | +2.8% | exact | open |  |  |  |
