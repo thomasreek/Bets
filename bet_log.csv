@@ -246,4 +246,4 @@ id,placed,sport,event,selection,book,stake,odds,fair_odds,start,status,notes,clo
 245,2026-12-26,basketball_nba,Detroit Pistons @ Chicago Bulls,Josh Giddey Under 7.5,bovada,10.4,1.7692,1.6823,2026-12-27T01:10:00Z,lost,player_rebounds; Pinnacle exact,,
 246,2026-12-26,basketball_nba,Detroit Pistons @ Chicago Bulls,Duncan Robinson Over 14.5,bovada,5.34,2.5,2.3003,2026-12-27T01:10:00Z,won,player_points; ladder from Pinnacle 13.5,,
 247,2026-12-26,basketball_nba,Detroit Pistons @ Chicago Bulls,Kevin Huerter Under 15.5,bovada,6.96,2.1494,2.0429,2026-12-27T01:10:00Z,won,player_points_rebounds_assists; fair from consensus,,
-248,2026-12-26,basketball_nba,Memphis Grizzlies @ Los Angeles Clippers,Kris Murray Under 4.5,bovada,5.72,2.4003,2.2527,2026-12-27T03:40:00Z,open,player_points; ladder from Pinnacle 5.5,,
+248,2026-12-26,basketball_nba,Memphis Grizzlies @ Los Angeles Clippers,Kris Murray Under 4.5,bovada,5.72,2.4003,2.2527,2026-12-27T03:40:00Z,won,player_points; ladder from Pinnacle 5.5,,
