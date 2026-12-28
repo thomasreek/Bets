@@ -1141,3 +1141,6 @@ id,logged,sport_key,event,start,market,line,selection,book,odds,fair_odds,ev,sou
 1140,2026-12-28T20:47:10Z,americanfootball_ncaaf,Ohio Bobcats @ North Dakota State Bison,2027-01-02T21:30:00Z,h2h,null,North Dakota State Bison,polymarket_us,1.3,1.2631,0.0292,"pinnacle, others 79%(24)",20.0,open,,,,,
 1141,2026-12-28T20:47:10Z,americanfootball_nfl,Seattle Seahawks @ Carolina Panthers,2027-01-03T18:00:00Z,totals,45.5,Over 45.5,prophetx,2.0471,2.0055,0.0208,"pinnacle, others 50%(20)",7.64,open,,,,,
 1142,2026-12-28T20:47:10Z,americanfootball_nfl,Detroit Lions @ Chicago Bears,2027-01-03T21:25:00Z,h2h,null,Chicago Bears,polymarket_us,1.56,1.5125,0.0314,consensus(27),14.29,open,,,,,
+1143,2026-12-28T22:54:35Z,basketball_ncaab,Marist Red Foxes @ Mt. St. Mary's Mountaineers,2026-12-30T00:00:00Z,h2h,null,Mt. St. Mary's Mountaineers,polymarket_us,2.13,2.0865,0.0209,consensus(15),7.08,open,,,,,
+1144,2026-12-28T22:54:35Z,basketball_ncaab,Princeton Tigers @ Saint Mary's Gaels,2026-12-30T03:00:00Z,totals,152.5,Under 152.5,novig,2.0961,2.0041,0.0459,consensus(10),7.3,open,,,,,
+1145,2026-12-28T22:54:35Z,basketball_ncaab,Yale Bulldogs @ San Francisco Dons,2026-12-30T03:00:00Z,h2h,null,San Francisco Dons,polymarket_us,1.47,1.4209,0.0346,consensus(13),17.02,open,,,,,
