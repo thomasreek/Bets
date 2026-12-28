@@ -6,24 +6,24 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 1134 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 819 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| **All** | 1142 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 825 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
 | Converted / ladder | 110 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 205 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 627 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Other-books average | 207 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
+| Main lines | 635 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
 | Props | 507 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 769 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 298 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
+| Edge under 4% | 776 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge 4-8% | 299 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
 | Edge 8%+ | 67 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
-| americanfootball_ncaaf | 72 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| americanfootball_nfl | 175 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_ncaaf | 74 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_nfl | 178 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_euroleague | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_nba | 457 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_ncaab | 340 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
+| basketball_ncaab | 341 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
 | basketball_wncaab | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | boxing_boxing | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| icehockey_nhl | 56 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
+| icehockey_nhl | 58 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
 | mma_mixed_martial_arts | 4 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_efl_champ | 3 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_england_league1 | 3 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
@@ -36,15 +36,23 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 | book: betus | 25 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: bovada | 140 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
 | book: kalshi | 10 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: mybookieag | 11 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: mybookieag | 12 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: novig | 480 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
-| book: polymarket_us | 257 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: prophetx | 211 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
+| book: polymarket_us | 262 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: prophetx | 213 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1142 | Sun 3 Jan 3:25 PM CST | Detroit Lions @ Chicago Bears | Chicago Bears | polymarket_us | 1.56 | 1.51 | +3.1% | consensus | open |  |  |  |
+| 1141 | Sun 3 Jan 12:00 PM CST | Seattle Seahawks @ Carolina Panthers | Over 45.5 | prophetx | 2.05 | 2.01 | +2.1% | exact | open |  |  |  |
+| 1140 | Sat 2 Jan 3:30 PM CST | Ohio Bobcats @ North Dakota State Bison | North Dakota State Bison | polymarket_us | 1.30 | 1.26 | +2.9% | exact | open |  |  |  |
+| 1139 | Thu 31 Dec 7:15 PM CST | Baltimore Ravens @ Cincinnati Bengals | Baltimore Ravens | polymarket_us | 4.65 | 4.45 | +4.5% | exact | open |  |  |  |
+| 1138 | Thu 31 Dec 1:00 PM CST | SMU Mustangs @ UCLA Bruins | SMU Mustangs | polymarket_us | 3.70 | 3.62 | +2.1% | exact | open |  |  |  |
+| 1137 | Tue 29 Dec 6:00 PM CST | Northern Iowa Panthers @ Belmont Bruins | Belmont Bruins | polymarket_us | 1.41 | 1.37 | +3.0% | consensus | open |  |  |  |
+| 1136 | Mon 28 Dec 6:10 PM CST | Detroit Red Wings @ Buffalo Sabres | Over 6.5 | prophetx | 2.13 | 2.08 | +2.1% | exact | open |  |  |  |
+| 1135 | Mon 28 Dec 6:10 PM CST | Edmonton Oilers @ Washington Capitals | Edmonton Oilers +1.5 | mybookieag | 1.61 | 1.57 | +2.4% | exact | open |  |  |  |
 | 1134 | Sat 26 Dec 9:40 PM CST | Memphis Grizzlies @ Los Angeles Clippers | Aaron Gordon Under 5.5 | bovada | 1.87 | 1.82 | +2.6% | exact | open |  |  |  |
 | 1133 | Sat 26 Dec 9:40 PM CST | Memphis Grizzlies @ Los Angeles Clippers | Brandon Ingram Under 5.5 | bovada | 1.61 | 1.56 | +3.4% | exact | open |  |  |  |
 | 1132 | Sat 26 Dec 9:40 PM CST | Memphis Grizzlies @ Los Angeles Clippers | Brandon Ingram Over 19.5 | prophetx | 2.16 | 2.07 | +4.0% | exact | open |  |  |  |
