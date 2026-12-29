@@ -12,7 +12,7 @@ Expected profit is what the bets were worth at the fair price when placed. Over 
 
 ## Closing line value
 
-Beat Pinnacle's closing price on **144 of 198** bets, average CLV **+1.8%**.
+Beat Pinnacle's closing price on **145 of 199** bets, average CLV **+1.8%**.
 
 CLV compares each bet's price with Pinnacle's fair price just before the game. A positive average over 30-50+ bets is the clearest sign the edges are real; results take hundreds of bets to show it.
 
@@ -20,7 +20,7 @@ CLV compares each bet's price with Pinnacle's fair price just before the game. A
 
 | # | Game time (Houston) | Event | Bet | Book | Stake | Odds | To win | Edge | CLV | Result | Profit |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 255 | Mon 28 Dec 7:15 PM CST | New York Giants @ Detroit Lions | New York Giants +14.5 | novig | $22.28 | 1.359 (-278) | $8.00 | +3.4% |  | ✅ Won | $8.00 |
+| 255 | Mon 28 Dec 7:15 PM CST | New York Giants @ Detroit Lions | New York Giants +14.5 | novig | $22.28 | 1.359 (-278) | $8.00 | +3.4% | +1.7% | ✅ Won | $8.00 |
 | 254 | Mon 28 Dec 7:10 PM CST | Cleveland Cavaliers @ Boston Celtics | Jayson Tatum Under 2.5 | bovada | $4.33 | 2.850 (+185) | $8.01 | +8.0% |  | ✅ Won | $8.01 |
 | 253 | Mon 28 Dec 7:10 PM CST | Cleveland Cavaliers @ Boston Celtics | Payton Pritchard Over 2.5 | bovada | $8.80 | 1.909 (-110) | $8.00 | +5.3% |  | ✅ Won | $8.00 |
 | 252 | Mon 28 Dec 7:10 PM CST | Cleveland Cavaliers @ Boston Celtics | Evan Mobley Over 15.5 | bovada | $7.27 | 2.100 (+110) | $8.00 | +6.0% |  | ✅ Won | $8.00 |
