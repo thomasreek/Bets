@@ -6,24 +6,24 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 1203 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 863 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
-| Converted / ladder | 114 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 226 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 674 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Props | 529 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 824 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 310 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
-| Edge 8%+ | 69 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| **All** | 1301 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 926 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| Converted / ladder | 128 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
+| Other-books average | 247 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
+| Main lines | 710 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Props | 591 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| Edge under 4% | 883 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge 4-8% | 343 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
+| Edge 8%+ | 75 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
-| americanfootball_ncaaf | 79 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| americanfootball_nfl | 190 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_ncaaf | 82 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_nfl | 191 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_euroleague | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_nba | 478 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_ncaab | 358 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
+| basketball_nba | 547 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| basketball_ncaab | 378 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
 | basketball_wncaab | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | boxing_boxing | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| icehockey_nhl | 60 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
+| icehockey_nhl | 65 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
 | mma_mixed_martial_arts | 4 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_efl_champ | 5 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_england_league1 | 3 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
@@ -34,17 +34,116 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 | soccer_uefa_champs_league | 2 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 | soccer_uefa_europa_league | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: betus | 27 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: bovada | 146 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
+| book: bovada | 164 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
+| book: draftkings | 7 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: kalshi | 11 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: mybookieag | 13 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: novig | 499 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
-| book: polymarket_us | 283 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: prophetx | 224 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
+| book: novig | 532 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
+| book: polymarket_us | 299 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: prophetx | 248 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1301 | Tue 29 Dec 9:40 PM CST | Houston Rockets @ Los Angeles Lakers | Houston Rockets +10.5 | polymarket_us | 1.27 | 1.24 | +2.3% | consensus | open |  |  |  |
+| 1300 | Tue 29 Dec 9:40 PM CST | Houston Rockets @ Los Angeles Lakers | Walker Kessler Over 11.5 | novig | 2.37 | 2.31 | +2.5% | exact | open |  |  |  |
+| 1299 | Tue 29 Dec 9:40 PM CST | Houston Rockets @ Los Angeles Lakers | Kevin Durant Under 1.5 | bovada | 2.15 | 2.09 | +3.0% | exact | open |  |  |  |
+| 1298 | Tue 29 Dec 9:40 PM CST | Houston Rockets @ Los Angeles Lakers | Austin Reaves Over 25.5 | novig | 2.12 | 2.05 | +3.3% | exact | open |  |  |  |
+| 1297 | Tue 29 Dec 9:40 PM CST | Houston Rockets @ Los Angeles Lakers | Alperen Sengun Over 6.5 | prophetx | 2.00 | 1.92 | +4.0% | exact | open |  |  |  |
+| 1296 | Tue 29 Dec 9:40 PM CST | Houston Rockets @ Los Angeles Lakers | Luka Doncic Under 6.5 | bovada | 1.67 | 1.59 | +5.2% | converted | open |  |  |  |
+| 1295 | Tue 29 Dec 9:40 PM CST | Houston Rockets @ Los Angeles Lakers | Alperen Sengun Under 37.5 | bovada | 2.00 | 1.89 | +5.6% | exact | open |  |  |  |
+| 1294 | Tue 29 Dec 9:40 PM CST | Houston Rockets @ Los Angeles Lakers | Alperen Sengun Under 22.5 | draftkings | 1.82 | 1.70 | +7.0% | converted | open |  |  |  |
+| 1293 | Tue 29 Dec 9:40 PM CST | Houston Rockets @ Los Angeles Lakers | Jabari Smith Jr Under 12.5 | novig | 2.40 | 2.21 | +8.5% | converted | open |  |  |  |
+| 1292 | Tue 29 Dec 9:10 PM CST | Philadelphia 76ers @ Sacramento Kings | Darius Acuff Jr. Under 33.5 | novig | 2.12 | 2.07 | +2.0% | exact | open |  |  |  |
+| 1291 | Tue 29 Dec 9:10 PM CST | Philadelphia 76ers @ Sacramento Kings | LeBron James Under 31.5 | bovada | 2.15 | 2.10 | +2.4% | exact | open |  |  |  |
+| 1290 | Tue 29 Dec 9:10 PM CST | Brooklyn Nets @ Portland Trail Blazers | Day'Ron Sharpe Over 8.5 | bovada | 2.20 | 2.15 | +2.5% | exact | open |  |  |  |
+| 1289 | Tue 29 Dec 9:10 PM CST | Philadelphia 76ers @ Sacramento Kings | Domantas Sabonis Over 12.5 | prophetx | 2.31 | 2.24 | +2.7% | exact | open |  |  |  |
+| 1288 | Tue 29 Dec 9:10 PM CST | Toronto Maple Leafs @ Anaheim Ducks | Beckett Sennecke Under 0.5 | draftkings | 2.60 | 2.53 | +2.7% | exact | open |  |  |  |
+| 1287 | Tue 29 Dec 9:10 PM CST | Philadelphia 76ers @ Sacramento Kings | Sacramento Kings +21.5 | polymarket_us | 1.22 | 1.18 | +3.3% | consensus | open |  |  |  |
+| 1286 | Tue 29 Dec 9:10 PM CST | Philadelphia 76ers @ Sacramento Kings | Over 233.5 | polymarket_us | 2.94 | 2.84 | +3.5% | consensus | open |  |  |  |
+| 1285 | Tue 29 Dec 9:10 PM CST | Brooklyn Nets @ Portland Trail Blazers | Jrue Holiday Over 12.5 | prophetx | 2.24 | 2.13 | +5.1% | consensus | open |  |  |  |
+| 1284 | Tue 29 Dec 9:10 PM CST | Brooklyn Nets @ Portland Trail Blazers | Deni Avdija Over 24.5 | novig | 2.46 | 2.32 | +6.0% | converted | open |  |  |  |
+| 1283 | Tue 29 Dec 9:10 PM CST | Brooklyn Nets @ Portland Trail Blazers | Ja Morant Under 16.5 | novig | 2.13 | 2.01 | +6.3% | converted | open |  |  |  |
+| 1282 | Tue 29 Dec 9:10 PM CST | Philadelphia 76ers @ Sacramento Kings | Maxime Raynaud Over 6.5 | prophetx | 2.07 | 1.92 | +7.6% | exact | open |  |  |  |
+| 1281 | Tue 29 Dec 9:10 PM CST | Philadelphia 76ers @ Sacramento Kings | Tyrese Maxey Under 27.5 | bovada | 1.95 | 1.81 | +7.6% | converted | open |  |  |  |
+| 1280 | Tue 29 Dec 9:10 PM CST | Philadelphia 76ers @ Sacramento Kings | LeBron James Under 20.5 | draftkings | 1.83 | 1.66 | +10.2% | converted | open |  |  |  |
+| 1279 | Tue 29 Dec 9:00 PM CST | Air Force Falcons @ Utah Utes | Utah Utes -10.5 | prophetx | 1.80 | 1.76 | +2.2% | exact | open |  |  |  |
+| 1278 | Tue 29 Dec 9:00 PM CST | Air Force Falcons @ Utah Utes | Over 161.5 | prophetx | 1.91 | 1.85 | +2.9% | exact | open |  |  |  |
+| 1277 | Tue 29 Dec 8:10 PM CST | New Jersey Devils @ Utah Mammoth | Dylan Guenther Over 0.5 | draftkings | 1.77 | 1.70 | +3.8% | exact | open |  |  |  |
+| 1276 | Tue 29 Dec 8:00 PM CST | Houston Cougars @ Oregon Ducks | Oregon Ducks +3.5 | polymarket_us | 1.31 | 1.28 | +2.0% | consensus | open |  |  |  |
+| 1275 | Tue 29 Dec 8:00 PM CST | Houston Cougars @ Oregon Ducks | Over 61.5 | polymarket_us | 2.22 | 2.17 | +2.1% | exact | open |  |  |  |
+| 1274 | Tue 29 Dec 8:00 PM CST | Fresno St Bulldogs @ UC Irvine Anteaters | UC Irvine Anteaters -9.5 | novig | 1.78 | 1.74 | +2.1% | exact | open |  |  |  |
+| 1273 | Tue 29 Dec 8:00 PM CST | Houston Cougars @ Oregon Ducks | Keisean Henderson Over 53.5 | prophetx | 2.14 | 2.00 | +6.8% | consensus | open |  |  |  |
+| 1272 | Tue 29 Dec 7:30 PM CST | South Dakota Coyotes @ Iowa Hawkeyes | Over 133.5 | prophetx | 2.07 | 1.98 | +4.5% | exact | open |  |  |  |
+| 1271 | Tue 29 Dec 7:10 PM CST | Miami Heat @ Dallas Mavericks | Over 248.5 | polymarket_us | 7.14 | 6.98 | +2.3% | consensus | open |  |  |  |
+| 1270 | Tue 29 Dec 7:10 PM CST | San Antonio Spurs @ Memphis Grizzlies | Memphis Grizzlies +4.5 | polymarket_us | 1.96 | 1.92 | +2.3% | exact | open |  |  |  |
+| 1269 | Tue 29 Dec 7:10 PM CST | San Antonio Spurs @ Memphis Grizzlies | Under 213.5 | polymarket_us | 2.70 | 2.63 | +2.5% | consensus | open |  |  |  |
+| 1268 | Tue 29 Dec 7:10 PM CST | Miami Heat @ Dallas Mavericks | Dallas Mavericks +12.5 | polymarket_us | 1.27 | 1.24 | +2.5% | consensus | open |  |  |  |
+| 1267 | Tue 29 Dec 7:10 PM CST | Miami Heat @ Dallas Mavericks | Bam Adebayo Under 3.5 | novig | 1.82 | 1.78 | +2.7% | exact | open |  |  |  |
+| 1266 | Tue 29 Dec 7:10 PM CST | Milwaukee Bucks @ Oklahoma City Thunder | Isaiah Hartenstein Under 3.5 | novig | 1.95 | 1.90 | +2.8% | exact | open |  |  |  |
+| 1265 | Tue 29 Dec 7:10 PM CST | Miami Heat @ Dallas Mavericks | Davion Mitchell Over 7.5 | novig | 2.01 | 1.95 | +2.8% | exact | open |  |  |  |
+| 1264 | Tue 29 Dec 7:10 PM CST | Milwaukee Bucks @ Oklahoma City Thunder | Brayden Burries Under 1.5 | prophetx | 1.93 | 1.87 | +3.2% | exact | open |  |  |  |
+| 1263 | Tue 29 Dec 7:10 PM CST | Milwaukee Bucks @ Oklahoma City Thunder | Kenrich Williams Under 4.5 | novig | 1.95 | 1.89 | +3.2% | exact | open |  |  |  |
+| 1262 | Tue 29 Dec 7:10 PM CST | San Antonio Spurs @ Memphis Grizzlies | Stephon Castle Over 29.5 | novig | 2.12 | 2.05 | +3.3% | exact | open |  |  |  |
+| 1261 | Tue 29 Dec 7:10 PM CST | Milwaukee Bucks @ Oklahoma City Thunder | Aday Mara Under 8.5 | prophetx | 1.84 | 1.78 | +3.3% | exact | open |  |  |  |
+| 1260 | Tue 29 Dec 7:10 PM CST | Miami Heat @ Dallas Mavericks | Cooper Flagg Over 9.5 | novig | 2.16 | 2.09 | +3.7% | exact | open |  |  |  |
+| 1259 | Tue 29 Dec 7:10 PM CST | Milwaukee Bucks @ Oklahoma City Thunder | Alex Caruso Under 1.5 | prophetx | 1.87 | 1.80 | +3.8% | exact | open |  |  |  |
+| 1258 | Tue 29 Dec 7:10 PM CST | Milwaukee Bucks @ Oklahoma City Thunder | Alex Caruso Under 8.5 | novig | 2.18 | 2.10 | +4.0% | exact | open |  |  |  |
+| 1257 | Tue 29 Dec 7:10 PM CST | Vegas Golden Knights @ Chicago Blackhawks | Frank Nazar Under 0.5 | draftkings | 2.20 | 2.11 | +4.0% | exact | open |  |  |  |
+| 1256 | Tue 29 Dec 7:10 PM CST | Miami Heat @ Dallas Mavericks | Zaccharie Risacher Over 11.5 | novig | 2.01 | 1.90 | +5.6% | converted | open |  |  |  |
+| 1255 | Tue 29 Dec 7:10 PM CST | Miami Heat @ Dallas Mavericks | Naji Marshall Over 2.5 | bovada | 3.05 | 2.87 | +6.1% | exact | open |  |  |  |
+| 1254 | Tue 29 Dec 7:10 PM CST | San Antonio Spurs @ Memphis Grizzlies | Victor Wembanyama Under 30.5 | draftkings | 1.89 | 1.78 | +6.4% | exact | open |  |  |  |
+| 1253 | Tue 29 Dec 7:10 PM CST | Milwaukee Bucks @ Oklahoma City Thunder | Kasparas Jakucionis Over 16.5 | novig | 2.31 | 2.17 | +6.5% | consensus | open |  |  |  |
+| 1252 | Tue 29 Dec 7:10 PM CST | San Antonio Spurs @ Memphis Grizzlies | Isaiah Stewart Under 3.5 | bovada | 2.70 | 2.53 | +6.6% | converted | open |  |  |  |
+| 1251 | Tue 29 Dec 7:10 PM CST | Milwaukee Bucks @ Oklahoma City Thunder | Kel'el Ware Under 27.5 | bovada | 2.00 | 1.87 | +6.7% | consensus | open |  |  |  |
+| 1250 | Tue 29 Dec 7:10 PM CST | Miami Heat @ Dallas Mavericks | Daniel Gafford Under 12.5 | bovada | 1.77 | 1.66 | +6.9% | converted | open |  |  |  |
+| 1249 | Tue 29 Dec 7:10 PM CST | San Antonio Spurs @ Memphis Grizzlies | Tobias Harris Under 9.5 | bovada | 2.35 | 2.16 | +8.6% | consensus | open |  |  |  |
+| 1248 | Tue 29 Dec 7:10 PM CST | San Antonio Spurs @ Memphis Grizzlies | Cam Spencer Under 5.5 | bovada | 3.15 | 2.86 | +10.0% | converted | open |  |  |  |
+| 1247 | Tue 29 Dec 7:00 PM CST | UIC Flames @ Murray St Racers | Murray St Racers -10.5 | prophetx | 1.78 | 1.74 | +2.1% | exact | open |  |  |  |
+| 1246 | Tue 29 Dec 7:00 PM CST | Prairie View Panthers @ Texas A&M Aggies | Over 163.5 | novig | 1.95 | 1.91 | +2.2% | exact | open |  |  |  |
+| 1245 | Tue 29 Dec 7:00 PM CST | Pennsylvania Quakers @ Michigan St Spartans | Under 153.5 | prophetx | 1.97 | 1.92 | +2.3% | exact | open |  |  |  |
+| 1244 | Tue 29 Dec 7:00 PM CST | New Hampshire Wildcats @ Iowa State Cyclones | Under 136.5 | novig | 2.01 | 1.94 | +3.3% | exact | open |  |  |  |
+| 1243 | Tue 29 Dec 7:00 PM CST | UTSA Roadrunners @ Minnesota Golden Gophers | Minnesota Golden Gophers -31.5 | prophetx | 4.73 | 4.43 | +6.7% | consensus | open |  |  |  |
+| 1242 | Tue 29 Dec 6:30 PM CST | Northwestern St Demons @ Stephen F. Austin Lumberjacks | Northwestern St Demons +1.5 | prophetx | 4.03 | 3.91 | +3.0% | consensus | open |  |  |  |
+| 1241 | Tue 29 Dec 6:10 PM CST | Orlando Magic @ Charlotte Hornets | Charlotte Hornets +8.5 | polymarket_us | 1.35 | 1.32 | +2.1% | consensus | open |  |  |  |
+| 1240 | Tue 29 Dec 6:10 PM CST | Orlando Magic @ Charlotte Hornets | Under 201.5 | polymarket_us | 2.38 | 2.33 | +2.1% | exact | open |  |  |  |
+| 1239 | Tue 29 Dec 6:10 PM CST | Orlando Magic @ Charlotte Hornets | Wendell Carter Jr Over 10.5 | prophetx | 2.00 | 1.95 | +2.2% | exact | open |  |  |  |
+| 1238 | Tue 29 Dec 6:10 PM CST | Los Angeles Clippers @ Indiana Pacers | Brandon Ingram Over 3.5 | novig | 1.84 | 1.80 | +2.2% | exact | open |  |  |  |
+| 1237 | Tue 29 Dec 6:10 PM CST | Los Angeles Clippers @ Indiana Pacers | Pascal Siakam Over 22.5 | novig | 2.21 | 2.16 | +2.4% | exact | open |  |  |  |
+| 1236 | Tue 29 Dec 6:10 PM CST | Orlando Magic @ Charlotte Hornets | Orlando Magic +11.5 | polymarket_us | 1.27 | 1.24 | +2.6% | consensus | open |  |  |  |
+| 1235 | Tue 29 Dec 6:10 PM CST | Chicago Bulls @ Atlanta Hawks | Caleb Wilson Over 1.5 | prophetx | 2.16 | 2.09 | +3.4% | exact | open |  |  |  |
+| 1234 | Tue 29 Dec 6:10 PM CST | Chicago Bulls @ Atlanta Hawks | Luguentz Dort Over 1.5 | bovada | 1.74 | 1.68 | +3.4% | exact | open |  |  |  |
+| 1233 | Tue 29 Dec 6:10 PM CST | Orlando Magic @ Charlotte Hornets | Anthony Black Over 4.5 | prophetx | 2.15 | 2.07 | +3.5% | exact | open |  |  |  |
+| 1232 | Tue 29 Dec 6:10 PM CST | Chicago Bulls @ Atlanta Hawks | Josh Giddey Over 1.5 | novig | 2.55 | 2.46 | +3.7% | exact | open |  |  |  |
+| 1231 | Tue 29 Dec 6:10 PM CST | Los Angeles Clippers @ Indiana Pacers | Aaron Gordon Over 14.5 | novig | 2.21 | 2.13 | +3.8% | exact | open |  |  |  |
+| 1230 | Tue 29 Dec 6:10 PM CST | Orlando Magic @ Charlotte Hornets | Nikola Vucevic Under 6.5 | prophetx | 2.13 | 2.05 | +3.8% | exact | open |  |  |  |
+| 1229 | Tue 29 Dec 6:10 PM CST | Orlando Magic @ Charlotte Hornets | Desmond Bane Over 3.5 | novig | 2.03 | 1.95 | +3.8% | exact | open |  |  |  |
+| 1228 | Tue 29 Dec 6:10 PM CST | Orlando Magic @ Charlotte Hornets | Brandon Miller Over 2.5 | novig | 1.72 | 1.65 | +3.9% | exact | open |  |  |  |
+| 1227 | Tue 29 Dec 6:10 PM CST | Orlando Magic @ Charlotte Hornets | Jalen Suggs Under 5.5 | draftkings | 1.85 | 1.78 | +3.9% | exact | open |  |  |  |
+| 1226 | Tue 29 Dec 6:10 PM CST | Orlando Magic @ Charlotte Hornets | Jalen Suggs Over 16.5 | novig | 2.21 | 2.12 | +4.4% | exact | open |  |  |  |
+| 1225 | Tue 29 Dec 6:10 PM CST | Columbus Blue Jackets @ Montréal Canadiens | Luca Del Bel Belluz Over 0.5 | novig | 2.48 | 2.37 | +5.0% | exact | open |  |  |  |
+| 1224 | Tue 29 Dec 6:10 PM CST | Los Angeles Clippers @ Indiana Pacers | Under 204.5 | polymarket_us | 6.67 | 6.33 | +5.4% | consensus | open |  |  |  |
+| 1223 | Tue 29 Dec 6:10 PM CST | Los Angeles Clippers @ Indiana Pacers | Aaron Nesmith Under 20.5 | bovada | 2.05 | 1.94 | +5.9% | consensus | open |  |  |  |
+| 1222 | Tue 29 Dec 6:10 PM CST | Los Angeles Clippers @ Indiana Pacers | Kelly Oubre Jr. Under 1.5 | novig | 1.93 | 1.81 | +6.5% | exact | open |  |  |  |
+| 1221 | Tue 29 Dec 6:10 PM CST | Orlando Magic @ Charlotte Hornets | Moussa Diabate Over 8.5 | novig | 2.34 | 2.18 | +7.3% | exact | open |  |  |  |
+| 1220 | Tue 29 Dec 6:10 PM CST | Los Angeles Clippers @ Indiana Pacers | Brandon Ingram Over 20.5 | novig | 2.62 | 2.44 | +7.3% | exact | open |  |  |  |
+| 1219 | Tue 29 Dec 6:10 PM CST | Orlando Magic @ Charlotte Hornets | Desmond Bane Under 2.5 | bovada | 3.05 | 2.83 | +7.8% | converted | open |  |  |  |
+| 1218 | Tue 29 Dec 6:10 PM CST | Chicago Bulls @ Atlanta Hawks | Isaac Okoro Under 0.5 | bovada | 3.15 | 2.91 | +8.3% | consensus | open |  |  |  |
+| 1217 | Tue 29 Dec 6:10 PM CST | Los Angeles Clippers @ Indiana Pacers | Kelly Oubre Jr. Under 12.5 | bovada | 2.20 | 2.00 | +10.0% | exact | open |  |  |  |
+| 1216 | Tue 29 Dec 6:00 PM CST | Siena Saints @ Fairfield Stags | Over 173.5 | bovada | 2.70 | 2.65 | +2.0% | consensus | open |  |  |  |
+| 1215 | Tue 29 Dec 6:00 PM CST | Siena Saints @ Fairfield Stags | Under 169.5 | novig | 1.91 | 1.87 | +2.1% | exact | open |  |  |  |
+| 1214 | Tue 29 Dec 6:00 PM CST | Quinnipiac Bobcats @ Rider Broncs | Rider Broncs +8.5 | novig | 1.77 | 1.72 | +2.8% | exact | open |  |  |  |
+| 1213 | Tue 29 Dec 6:00 PM CST | Norfolk St Spartans @ Tennessee Volunteers | Over 139.5 | novig | 2.08 | 2.01 | +3.2% | exact | open |  |  |  |
+| 1212 | Tue 29 Dec 5:30 PM CST | Radford Highlanders @ Maryland Terrapins | Over 142.5 | prophetx | 2.08 | 1.98 | +4.7% | exact | open |  |  |  |
+| 1211 | Sun 3 Jan 12:00 PM CST | New Orleans Saints @ Atlanta Falcons | New Orleans Saints | polymarket_us | 1.68 | 1.64 | +2.1% | exact | open |  |  |  |
+| 1210 | Wed 30 Dec 7:00 PM CST | Colorado St Rams @ Wisconsin Badgers | Colorado St Rams | polymarket_us | 5.56 | 5.41 | +2.7% | consensus | open |  |  |  |
+| 1209 | Tue 29 Dec 7:10 PM CST | San Antonio Spurs @ Memphis Grizzlies | Memphis Grizzlies | polymarket_us | 2.74 | 2.66 | +3.2% | exact | open |  |  |  |
+| 1208 | Tue 29 Dec 7:00 PM CST | New Orleans Privateers @ Kansas Jayhawks | Over 155.5 | prophetx | 2.14 | 2.02 | +5.6% | exact | open |  |  |  |
+| 1207 | Tue 29 Dec 6:30 PM CST | Northwestern St Demons @ Stephen F. Austin Lumberjacks | Over 138.5 | prophetx | 2.10 | 1.99 | +5.4% | exact | open |  |  |  |
+| 1206 | Tue 29 Dec 6:10 PM CST | Detroit Red Wings @ New York Rangers | Under 6.5 | novig | 1.78 | 1.68 | +5.8% | converted | open |  |  |  |
+| 1205 | Tue 29 Dec 6:00 PM CST | Quinnipiac Bobcats @ Rider Broncs | Under 141.5 | prophetx | 2.07 | 2.02 | +2.2% | exact | open |  |  |  |
+| 1204 | Tue 29 Dec 6:00 PM CST | North Florida Ospreys @ Georgia Bulldogs | Under 168.5 | prophetx | 2.14 | 2.01 | +6.2% | converted | open |  |  |  |
 | 1203 | Fri 1 Jan 11:00 AM CST | Iowa Hawkeyes @ Notre Dame Fighting Irish | Iowa Hawkeyes +9.5 | prophetx | 2.16 | 2.08 | +3.8% | consensus | open |  |  |  |
 | 1202 | Wed 30 Dec 8:00 PM CST | Morehead St Eagles @ Tenn-Martin Skyhawks | Tenn-Martin Skyhawks | kalshi | 1.20 | 1.18 | +2.1% | consensus | open |  |  |  |
 | 1201 | Wed 30 Dec 5:00 PM CST | Akron Zips @ Massachusetts Minutemen | Massachusetts Minutemen | polymarket_us | 3.03 | 2.97 | +2.2% | consensus | open |  |  |  |
