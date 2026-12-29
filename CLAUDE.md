@@ -42,6 +42,7 @@ List the bets that clear the bars in one table, soonest tip-off first, with thes
 - **Edge:** the scan's EV after fees (fair chance × net decimal odds − 1).
 - **Take it down to:** the worst price that still clears the bar, in American odds and as %. Net decimal odds needed = (1 + bar) × fair odds. For books with a fee on winnings (Novig 3%; ProphetX 2.5% × price, about 1.25% at even money), convert back to the displayed price with `displayed_odds_for_net` in `betfinder/scanner.py` (for a flat fee: displayed = 1 + (net − 1) / (1 − fee)). Read exact fair odds from `paper_log.csv`, not the rounded scan output.
 - **Stake to win $8:** at the current price, after fees.
+- **BetUS minimum bet is $5.** When the stake to win $8 at BetUS is under $5 (longshots), still list the bet, but show the stake as $5 and what $5 wins, e.g. "$5.00 (min; wins $35)".
 - When logging a bet from a slip, use the slip's actual payout ("To Pay" / stake), not the displayed percentage.
 - The bar used: the table above, 5% for converted lines (`converted` in the source), and 3% for sports without their own bar.
 - After the table, say which bets were converted or consensus-priced, which have almost no room between the current price and the minimum, the total at risk, and the passes worth naming.
