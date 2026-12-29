@@ -6,21 +6,21 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 1145 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 825 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
-| Converted / ladder | 110 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 210 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 638 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Props | 507 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 778 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 300 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
-| Edge 8%+ | 67 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| **All** | 1180 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 846 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| Converted / ladder | 112 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
+| Other-books average | 222 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
+| Main lines | 651 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Props | 529 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| Edge under 4% | 805 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge 4-8% | 306 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
+| Edge 8%+ | 69 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
-| americanfootball_ncaaf | 74 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| americanfootball_nfl | 178 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_ncaaf | 76 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_nfl | 187 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_euroleague | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_nba | 457 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_ncaab | 344 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
+| basketball_nba | 475 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| basketball_ncaab | 350 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
 | basketball_wncaab | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | boxing_boxing | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | icehockey_nhl | 58 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
@@ -34,17 +34,52 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 | soccer_uefa_champs_league | 2 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 | soccer_uefa_europa_league | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: betus | 25 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: bovada | 140 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
+| book: bovada | 146 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
 | book: kalshi | 10 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: mybookieag | 12 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: novig | 481 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
-| book: polymarket_us | 264 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: prophetx | 213 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
+| book: novig | 495 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
+| book: polymarket_us | 274 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: prophetx | 218 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1180 | Sun 3 Jan 3:25 PM CST | Detroit Lions @ Chicago Bears | Over 51.5 | prophetx | 2.08 | 2.04 | +2.0% | consensus | open |  |  |  |
+| 1179 | Sun 3 Jan 12:00 PM CST | New York Giants @ Dallas Cowboys | New York Giants +2.5 | novig | 2.16 | 2.11 | +2.6% | consensus | open |  |  |  |
+| 1178 | Sat 2 Jan 6:30 PM CST | Iowa State Cyclones @ LSU Tigers | LSU Tigers | polymarket_us | 1.43 | 1.40 | +2.1% | exact | open |  |  |  |
+| 1177 | Thu 31 Dec 2:45 PM CST | USC Trojans @ Ole Miss Rebels | USC Trojans -1.5 | prophetx | 2.16 | 2.10 | +2.5% | consensus | open |  |  |  |
+| 1176 | Tue 29 Dec 9:00 PM CST | Pepperdine Waves @ Loyola Marymount Lions | Loyola Marymount Lions | polymarket_us | 2.13 | 2.08 | +2.4% | consensus | open |  |  |  |
+| 1175 | Tue 29 Dec 9:00 PM CST | Princeton Tigers @ Saint Mary's Gaels | Saint Mary's Gaels -14.5 | novig | 2.01 | 1.96 | +2.7% | consensus | open |  |  |  |
+| 1174 | Tue 29 Dec 9:00 PM CST | Pepperdine Waves @ Loyola Marymount Lions | Loyola Marymount Lions +1.5 | novig | 2.05 | 1.97 | +4.1% | consensus | open |  |  |  |
+| 1173 | Tue 29 Dec 8:00 PM CST | Valparaiso Beacons @ Bradley Braves | Bradley Braves | polymarket_us | 3.03 | 2.94 | +3.1% | consensus | open |  |  |  |
+| 1172 | Tue 29 Dec 7:10 PM CST | Milwaukee Bucks @ Oklahoma City Thunder | Oklahoma City Thunder | polymarket_us | 1.22 | 1.18 | +3.1% | consensus | open |  |  |  |
+| 1171 | Tue 29 Dec 6:00 PM CST | Quinnipiac Bobcats @ Rider Broncs | Quinnipiac Bobcats | polymarket_us | 1.52 | 1.49 | +2.2% | consensus | open |  |  |  |
+| 1170 | Tue 29 Dec 5:00 PM CST | South Carolina St Bulldogs @ South Carolina Gamecocks | Over 140.5 | novig | 2.05 | 2.00 | +2.1% | consensus | open |  |  |  |
+| 1169 | Mon 28 Dec 7:15 PM CST | New York Giants @ Detroit Lions | Malik Nabers No | polymarket_us | 1.59 | 1.56 | +2.1% | exact | open |  |  |  |
+| 1168 | Mon 28 Dec 7:15 PM CST | New York Giants @ Detroit Lions | J.J. McCarthy Under 12.5 | novig | 2.26 | 2.20 | +2.8% | exact | open |  |  |  |
+| 1167 | Mon 28 Dec 7:15 PM CST | New York Giants @ Detroit Lions | Amon-Ra St. Brown No | polymarket_us | 1.96 | 1.90 | +3.0% | exact | open |  |  |  |
+| 1166 | Mon 28 Dec 7:15 PM CST | New York Giants @ Detroit Lions | New York Giants +14.5 | polymarket_us | 1.36 | 1.31 | +3.4% | exact | open |  |  |  |
+| 1165 | Mon 28 Dec 7:15 PM CST | New York Giants @ Detroit Lions | Jared Goff Under 257.5 | novig | 2.03 | 1.96 | +3.4% | exact | open |  |  |  |
+| 1164 | Mon 28 Dec 7:15 PM CST | New York Giants @ Detroit Lions | Tyrone Tracy Jr. No | novig | 1.25 | 1.20 | +3.9% | exact | open |  |  |  |
+| 1163 | Mon 28 Dec 7:15 PM CST | New York Giants @ Detroit Lions | Malachi Fields No | polymarket_us | 1.23 | 1.18 | +4.0% | exact | open |  |  |  |
+| 1162 | Mon 28 Dec 7:10 PM CST | Cleveland Cavaliers @ Boston Celtics | Mitchell Robinson Under 4.5 | bovada | 2.20 | 2.15 | +2.2% | exact | open |  |  |  |
+| 1161 | Mon 28 Dec 7:10 PM CST | Cleveland Cavaliers @ Boston Celtics | Neemias Queta Over 11.5 | novig | 2.18 | 2.13 | +2.4% | exact | open |  |  |  |
+| 1160 | Mon 28 Dec 7:10 PM CST | Cleveland Cavaliers @ Boston Celtics | Under 211.5 | polymarket_us | 4.00 | 3.91 | +2.4% | consensus | open |  |  |  |
+| 1159 | Mon 28 Dec 7:10 PM CST | Cleveland Cavaliers @ Boston Celtics | Donovan Mitchell Over 2.5 | novig | 2.05 | 1.99 | +3.0% | exact | open |  |  |  |
+| 1158 | Mon 28 Dec 7:10 PM CST | Cleveland Cavaliers @ Boston Celtics | Derrick White Over 14.5 | prophetx | 2.04 | 1.98 | +3.1% | exact | open |  |  |  |
+| 1157 | Mon 28 Dec 7:10 PM CST | Cleveland Cavaliers @ Boston Celtics | James Harden Over 6.5 | prophetx | 2.09 | 2.02 | +3.4% | exact | open |  |  |  |
+| 1156 | Mon 28 Dec 7:10 PM CST | Cleveland Cavaliers @ Boston Celtics | Sam Merrill Over 9.5 | novig | 2.16 | 2.07 | +4.7% | exact | open |  |  |  |
+| 1155 | Mon 28 Dec 7:10 PM CST | Cleveland Cavaliers @ Boston Celtics | Payton Pritchard Over 2.5 | bovada | 1.91 | 1.81 | +5.3% | exact | open |  |  |  |
+| 1154 | Mon 28 Dec 7:10 PM CST | Cleveland Cavaliers @ Boston Celtics | Evan Mobley Over 15.5 | bovada | 2.10 | 1.98 | +5.9% | exact | open |  |  |  |
+| 1153 | Mon 28 Dec 7:10 PM CST | Cleveland Cavaliers @ Boston Celtics | Neemias Queta Under 7.5 | bovada | 2.25 | 2.10 | +7.1% | exact | open |  |  |  |
+| 1152 | Mon 28 Dec 7:10 PM CST | Cleveland Cavaliers @ Boston Celtics | Jayson Tatum Under 2.5 | bovada | 2.85 | 2.64 | +8.0% | converted | open |  |  |  |
+| 1151 | Mon 28 Dec 6:40 PM CST | New Orleans Pelicans @ Toronto Raptors | Yves Missi Over 5.5 | novig | 2.62 | 2.57 | +2.0% | exact | open |  |  |  |
+| 1150 | Mon 28 Dec 6:40 PM CST | New Orleans Pelicans @ Toronto Raptors | Saddiq Bey Over 11.5 | prophetx | 2.33 | 2.25 | +3.4% | exact | open |  |  |  |
+| 1149 | Mon 28 Dec 6:40 PM CST | New Orleans Pelicans @ Toronto Raptors | Collin Murray-Boyles Under 2.5 | novig | 2.10 | 2.02 | +3.6% | exact | open |  |  |  |
+| 1148 | Mon 28 Dec 6:40 PM CST | New Orleans Pelicans @ Toronto Raptors | Jakob Poeltl Under 7.5 | novig | 1.93 | 1.86 | +4.0% | exact | open |  |  |  |
+| 1147 | Mon 28 Dec 6:40 PM CST | New Orleans Pelicans @ Toronto Raptors | Ja'Kobe Walter Under 3.5 | novig | 2.13 | 2.01 | +6.3% | consensus | open |  |  |  |
+| 1146 | Mon 28 Dec 6:40 PM CST | New Orleans Pelicans @ Toronto Raptors | Collin Murray-Boyles Under 5.5 | bovada | 3.15 | 2.72 | +15.8% | converted | open |  |  |  |
 | 1145 | Tue 29 Dec 9:00 PM CST | Yale Bulldogs @ San Francisco Dons | San Francisco Dons | polymarket_us | 1.47 | 1.42 | +3.5% | consensus | open |  |  |  |
 | 1144 | Tue 29 Dec 9:00 PM CST | Princeton Tigers @ Saint Mary's Gaels | Under 152.5 | novig | 2.10 | 2.00 | +4.6% | consensus | open |  |  |  |
 | 1143 | Tue 29 Dec 6:00 PM CST | Marist Red Foxes @ Mt. St. Mary's Mountaineers | Mt. St. Mary's Mountaineers | polymarket_us | 2.13 | 2.09 | +2.1% | consensus | open |  |  |  |
