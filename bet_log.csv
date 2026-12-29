@@ -253,4 +253,4 @@ id,placed,sport,event,selection,book,stake,odds,fair_odds,start,status,notes,clo
 252,2026-12-29,basketball_nba,Cleveland Cavaliers @ Boston Celtics,Evan Mobley Over 15.5,bovada,7.27,2.1004,1.9823,2026-12-29T01:10:00Z,open,player_points; Pinnacle exact,,
 253,2026-12-29,basketball_nba,Cleveland Cavaliers @ Boston Celtics,Payton Pritchard Over 2.5,bovada,8.8,1.9091,1.8134,2026-12-29T01:10:00Z,open,player_rebounds; Pinnacle exact,,
 254,2026-12-29,basketball_nba,Cleveland Cavaliers @ Boston Celtics,Jayson Tatum Under 2.5,bovada,4.33,2.8499,2.6386,2026-12-29T01:10:00Z,open,player_threes; ladder from Pinnacle 3.5,,
-255,2026-12-29,americanfootball_nfl,New York Giants @ Detroit Lions,New York Giants +14.5,novig,22.28,1.3591,1.3149,2026-12-29T01:15:00Z,open,alternate spread; Pinnacle exact,,
+255,2026-12-29,americanfootball_nfl,New York Giants @ Detroit Lions,New York Giants +14.5,novig,22.28,1.3591,1.3149,2026-12-29T01:15:00Z,won,alternate spread; Pinnacle exact,,
