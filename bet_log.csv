@@ -254,7 +254,7 @@ id,placed,sport,event,selection,book,stake,odds,fair_odds,start,status,notes,clo
 253,2026-12-29,basketball_nba,Cleveland Cavaliers @ Boston Celtics,Payton Pritchard Over 2.5,bovada,8.8,1.9091,1.8134,2026-12-29T01:10:00Z,won,player_rebounds; Pinnacle exact [no close],,
 254,2026-12-29,basketball_nba,Cleveland Cavaliers @ Boston Celtics,Jayson Tatum Under 2.5,bovada,4.33,2.8499,2.6386,2026-12-29T01:10:00Z,won,player_threes; ladder from Pinnacle 3.5 [no close],,
 255,2026-12-29,americanfootball_nfl,New York Giants @ Detroit Lions,New York Giants +14.5,novig,22.28,1.3591,1.3149,2026-12-29T01:15:00Z,won,alternate spread; Pinnacle exact,1.336,0.0173
-256,2026-12-29,americanfootball_ncaaf,East Carolina Pirates @ South Carolina Gamecocks,South Carolina Gamecocks -17.5,novig,6.23,2.2857,2.1605,2026-12-29T19:00:00Z,lost,converted from Pinnacle -16.5,,
-257,2026-12-30,basketball_ncaab,Northwestern St Demons @ Stephen F. Austin Lumberjacks,Over 138.5,prophetx,7.11,2.128,1.9888,2026-12-30T00:30:00Z,won,Pinnacle exact,,
-258,2026-12-30,basketball_ncaab,New Orleans Privateers @ Kansas Jayhawks,Over 154.5,novig,7.58,2.0567,1.9188,2026-12-30T01:00:00Z,lost,alt total; Pinnacle exact,,
-259,2026-12-30,basketball_ncaab,South Dakota Coyotes @ Iowa Hawkeyes,Over 133.5,prophetx,7.36,2.087,1.9775,2026-12-30T01:30:00Z,lost,Pinnacle exact,,
+256,2026-12-29,americanfootball_ncaaf,East Carolina Pirates @ South Carolina Gamecocks,South Carolina Gamecocks -17.5,novig,6.23,2.2857,2.1605,2026-12-29T19:00:00Z,lost,converted from Pinnacle -16.5,2.1596,0.0584
+257,2026-12-30,basketball_ncaab,Northwestern St Demons @ Stephen F. Austin Lumberjacks,Over 138.5,prophetx,7.11,2.128,1.9888,2026-12-30T00:30:00Z,won,Pinnacle exact,2.1397,-0.0055
+258,2026-12-30,basketball_ncaab,New Orleans Privateers @ Kansas Jayhawks,Over 154.5,novig,7.58,2.0567,1.9188,2026-12-30T01:00:00Z,lost,alt total; Pinnacle exact,2.1011,-0.0212
+259,2026-12-30,basketball_ncaab,South Dakota Coyotes @ Iowa Hawkeyes,Over 133.5,prophetx,7.36,2.087,1.9775,2026-12-30T01:30:00Z,lost,Pinnacle exact,2.1138,-0.0127

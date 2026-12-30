@@ -12,7 +12,7 @@ Expected profit is what the bets were worth at the fair price when placed. Over 
 
 ## Closing line value
 
-Beat Pinnacle's closing price on **145 of 199** bets, average CLV **+1.8%**.
+Beat Pinnacle's closing price on **146 of 203** bets, average CLV **+1.8%**.
 
 CLV compares each bet's price with Pinnacle's fair price just before the game. A positive average over 30-50+ bets is the clearest sign the edges are real; results take hundreds of bets to show it.
 
@@ -20,10 +20,10 @@ CLV compares each bet's price with Pinnacle's fair price just before the game. A
 
 | # | Game time (Houston) | Event | Bet | Book | Stake | Odds | To win | Edge | CLV | Result | Profit |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 259 | Tue 29 Dec 7:30 PM CST | South Dakota Coyotes @ Iowa Hawkeyes | Over 133.5 | prophetx | $7.36 | 2.087 (+109) | $8.00 | +5.5% |  | ❌ Lost | -$7.36 |
-| 258 | Tue 29 Dec 7:00 PM CST | New Orleans Privateers @ Kansas Jayhawks | Over 154.5 | novig | $7.58 | 2.057 (+106) | $8.01 | +7.2% |  | ❌ Lost | -$7.58 |
-| 257 | Tue 29 Dec 6:30 PM CST | Northwestern St Demons @ Stephen F. Austin Lumberjacks | Over 138.5 | prophetx | $7.11 | 2.128 (+113) | $8.02 | +7.0% |  | ✅ Won | $8.02 |
-| 256 | Tue 29 Dec 1:00 PM CST | East Carolina Pirates @ South Carolina Gamecocks | South Carolina Gamecocks -17.5 | novig | $6.23 | 2.286 (+129) | $8.01 | +5.8% |  | ❌ Lost | -$6.23 |
+| 259 | Tue 29 Dec 7:30 PM CST | South Dakota Coyotes @ Iowa Hawkeyes | Over 133.5 | prophetx | $7.36 | 2.087 (+109) | $8.00 | +5.5% | -1.3% | ❌ Lost | -$7.36 |
+| 258 | Tue 29 Dec 7:00 PM CST | New Orleans Privateers @ Kansas Jayhawks | Over 154.5 | novig | $7.58 | 2.057 (+106) | $8.01 | +7.2% | -2.1% | ❌ Lost | -$7.58 |
+| 257 | Tue 29 Dec 6:30 PM CST | Northwestern St Demons @ Stephen F. Austin Lumberjacks | Over 138.5 | prophetx | $7.11 | 2.128 (+113) | $8.02 | +7.0% | -0.5% | ✅ Won | $8.02 |
+| 256 | Tue 29 Dec 1:00 PM CST | East Carolina Pirates @ South Carolina Gamecocks | South Carolina Gamecocks -17.5 | novig | $6.23 | 2.286 (+129) | $8.01 | +5.8% | +5.8% | ❌ Lost | -$6.23 |
 | 255 | Mon 28 Dec 7:15 PM CST | New York Giants @ Detroit Lions | New York Giants +14.5 | novig | $22.28 | 1.359 (-278) | $8.00 | +3.4% | +1.7% | ✅ Won | $8.00 |
 | 254 | Mon 28 Dec 7:10 PM CST | Cleveland Cavaliers @ Boston Celtics | Jayson Tatum Under 2.5 | bovada | $4.33 | 2.850 (+185) | $8.01 | +8.0% |  | ✅ Won | $8.01 |
 | 253 | Mon 28 Dec 7:10 PM CST | Cleveland Cavaliers @ Boston Celtics | Payton Pritchard Over 2.5 | bovada | $8.80 | 1.909 (-110) | $8.00 | +5.3% |  | ✅ Won | $8.00 |
