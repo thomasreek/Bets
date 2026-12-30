@@ -6,17 +6,17 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 1301 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| **All** | 1302 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
 | Pinnacle exact line | 926 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
 | Converted / ladder | 128 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 247 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 710 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Other-books average | 248 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
+| Main lines | 711 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
 | Props | 591 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Edge under 4% | 883 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 343 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
+| Edge 4-8% | 344 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
 | Edge 8%+ | 75 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
-| americanfootball_ncaaf | 82 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_ncaaf | 83 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | americanfootball_nfl | 191 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_euroleague | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_nba | 547 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
@@ -39,13 +39,14 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 | book: kalshi | 11 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: mybookieag | 13 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: novig | 532 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
-| book: polymarket_us | 299 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: polymarket_us | 300 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: prophetx | 248 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1302 | Wed 30 Dec 6:30 PM CST | Miami Hurricanes @ Utah Utes | Under 52.5 | polymarket_us | 3.45 | 3.25 | +6.2% | consensus | open |  |  |  |
 | 1301 | Tue 29 Dec 9:40 PM CST | Houston Rockets @ Los Angeles Lakers | Houston Rockets +10.5 | polymarket_us | 1.27 | 1.24 | +2.3% | consensus | open |  |  |  |
 | 1300 | Tue 29 Dec 9:40 PM CST | Houston Rockets @ Los Angeles Lakers | Walker Kessler Over 11.5 | novig | 2.37 | 2.31 | +2.5% | exact | open |  |  |  |
 | 1299 | Tue 29 Dec 9:40 PM CST | Houston Rockets @ Los Angeles Lakers | Kevin Durant Under 1.5 | bovada | 2.15 | 2.09 | +3.0% | exact | open |  |  |  |

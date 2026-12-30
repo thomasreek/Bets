@@ -1300,3 +1300,4 @@ id,logged,sport_key,event,start,market,line,selection,book,odds,fair_odds,ev,sou
 1299,2026-12-29T23:21:19Z,basketball_nba,Houston Rockets @ Los Angeles Lakers,2026-12-30T03:40:00Z,player_threes,"[""Kevin Durant"", 1.5]",Kevin Durant Under 1.5,bovada,2.15,2.0867,0.0303,"pinnacle, others 47%(11)",6.96,open,,,,,
 1300,2026-12-29T23:21:19Z,basketball_nba,Houston Rockets @ Los Angeles Lakers,2026-12-30T03:40:00Z,player_rebounds,"[""Walker Kessler"", 11.5]",Walker Kessler Over 11.5,novig,2.3677,2.309,0.0254,pinnacle,5.85,open,,,,,
 1301,2026-12-29T23:21:19Z,basketball_nba,Houston Rockets @ Los Angeles Lakers,2026-12-30T03:40:00Z,spreads,-10.5,Houston Rockets +10.5,polymarket_us,1.27,1.2416,0.0228,consensus(9),20.0,open,,,,,
+1302,2026-12-30T22:08:55Z,americanfootball_ncaaf,Miami Hurricanes @ Utah Utes,2026-12-31T00:30:00Z,totals,52.5,Under 52.5,polymarket_us,3.45,3.2479,0.0622,consensus(8),3.27,open,,,,,
