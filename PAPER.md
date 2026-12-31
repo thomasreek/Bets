@@ -6,24 +6,24 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 
 | Group | Bets | W-L-P | Expected wins | Profit | ROI | Expected profit | CLV vs Pinnacle (beat) | CLV vs other books (beat) |
 |---|---|---|---|---|---|---|---|---|
-| **All** | 1302 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Pinnacle exact line | 926 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
-| Converted / ladder | 128 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
-| Other-books average | 248 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
-| Main lines | 711 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
-| Props | 591 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| Edge under 4% | 883 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
-| Edge 4-8% | 344 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
-| Edge 8%+ | 75 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| **All** | 1360 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Pinnacle exact line | 958 | 14-9-0 | 12.1 | $+40.75 | +21.1% | $+6.28 | +0.6% (15/25) | -0.2% (11/25) |
+| Converted / ladder | 131 | 1-0-0 | 0.4 | $+7.99 | +194.0% | $+0.24 |  |  |
+| Other-books average | 271 | 1-1-0 | 1.6 | $-14.00 | -35.0% | $+0.92 |  |  |
+| Main lines | 760 | 16-10-0 | 14.0 | $+34.75 | +14.6% | $+7.44 | +0.6% (15/25) | -0.2% (11/25) |
+| Props | 600 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| Edge under 4% | 926 | 13-7-0 | 11.1 | $+33.91 | +17.5% | $+5.36 | +0.6% (13/20) | -0.5% (8/20) |
+| Edge 4-8% | 358 | 3-3-0 | 3.0 | $+0.84 | +1.9% | $+2.07 | +0.8% (2/5) | +0.9% (3/5) |
+| Edge 8%+ | 76 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | Taken for real | 15 | 3-4-0 | 3.7 | $-6.99 | -12.2% | $+2.52 | +1.3% (4/7) | +1.0% (5/7) |
-| americanfootball_ncaaf | 83 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| americanfootball_nfl | 191 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_ncaaf | 91 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| americanfootball_nfl | 197 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | basketball_euroleague | 1 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_nba | 547 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| basketball_ncaab | 378 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
+| basketball_nba | 568 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| basketball_ncaab | 400 | 16-8-0 | 13.1 | $+47.01 | +20.9% | $+6.94 | +1.2% (15/23) | +0.2% (11/23) |
 | basketball_wncaab | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | boxing_boxing | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| icehockey_nhl | 65 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
+| icehockey_nhl | 66 | 0-1-0 | 0.4 | $-4.49 | -100.0% | $+0.13 | -11.6% (0/1) | -10.7% (0/1) |
 | mma_mixed_martial_arts | 4 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_efl_champ | 5 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | soccer_england_league1 | 3 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
@@ -34,18 +34,76 @@ Every bet a scan flags, sized to win $8, logged at the price the scan saw. No re
 | soccer_uefa_champs_league | 2 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 | soccer_uefa_europa_league | 2 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: betus | 27 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: bovada | 164 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
+| book: bovada | 169 | 0-1-0 | 0.8 | $-20.00 | -100.0% | $+0.48 |  |  |
 | book: draftkings | 7 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: kalshi | 11 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: kalshi | 13 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
 | book: mybookieag | 13 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: novig | 532 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
-| book: polymarket_us | 300 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
-| book: prophetx | 248 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
+| book: novig | 544 | 16-8-0 | 12.7 | $+62.52 | +29.8% | $+6.59 | +0.7% (15/24) | -0.2% (11/24) |
+| book: polymarket_us | 328 | 0-0-0 |  | $+0.00 | +0.0% | $+0.00 |  |  |
+| book: prophetx | 259 | 0-1-0 | 0.5 | $-7.77 | -100.0% | $+0.37 | -0.4% (0/1) | -0.3% (0/1) |
 
 ## Bets
 
 | # | Game time (Houston) | Event | Bet | Book | Odds | Fair | Edge | Source | Result | CLV Pin | CLV others | Taken |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1360 | Thu 31 Dec 8:10 PM CST | New York Knicks @ Phoenix Suns | Phoenix Suns +12.5 | polymarket_us | 1.27 | 1.24 | +2.1% | consensus | open |  |  |  |
+| 1359 | Thu 31 Dec 8:10 PM CST | New York Knicks @ Phoenix Suns | Under 210.5 | polymarket_us | 2.56 | 2.40 | +6.5% | converted | open |  |  |  |
+| 1358 | Thu 31 Dec 8:10 PM CST | New York Knicks @ Phoenix Suns | Miles Bridges Over 2.5 | novig | 3.07 | 2.86 | +7.2% | consensus | open |  |  |  |
+| 1357 | Thu 31 Dec 7:30 PM CST | Tennessee St Tigers @ Southern Indiana Screaming Eagles | Over 150.5 | kalshi | 2.05 | 2.01 | +2.1% | exact | open |  |  |  |
+| 1356 | Thu 31 Dec 7:16 PM CST | Baltimore Ravens @ Cincinnati Bengals | Cincinnati Bengals -1.5 | polymarket_us | 1.23 | 1.21 | +2.0% | consensus | open |  |  |  |
+| 1355 | Thu 31 Dec 7:16 PM CST | Baltimore Ravens @ Cincinnati Bengals | Baltimore Ravens +17.5 | polymarket_us | 1.47 | 1.44 | +2.0% | exact | open |  |  |  |
+| 1354 | Thu 31 Dec 7:16 PM CST | Baltimore Ravens @ Cincinnati Bengals | Under 44.5 | polymarket_us | 3.57 | 3.44 | +3.7% | exact | open |  |  |  |
+| 1353 | Thu 31 Dec 7:16 PM CST | Baltimore Ravens @ Cincinnati Bengals | Jacoby Brissett Under 7.5 | novig | 2.05 | 1.88 | +8.7% | exact | open |  |  |  |
+| 1352 | Thu 31 Dec 7:10 PM CST | Miami Heat @ Oklahoma City Thunder | Miami Heat +12.5 | polymarket_us | 1.27 | 1.24 | +2.4% | consensus | open |  |  |  |
+| 1351 | Thu 31 Dec 7:10 PM CST | Miami Heat @ Oklahoma City Thunder | Davion Mitchell Over 8.5 | bovada | 2.40 | 2.24 | +7.1% | consensus | open |  |  |  |
+| 1350 | Thu 31 Dec 7:00 PM CST | Cornell Big Red @ Gonzaga Bulldogs | Gonzaga Bulldogs -33 | prophetx | 2.13 | 2.06 | +3.4% | exact | open |  |  |  |
+| 1349 | Thu 31 Dec 6:30 PM CST | Baylor Bears @ Missouri Tigers | Under 40.5 | polymarket_us | 2.44 | 2.31 | +5.5% | converted | open |  |  |  |
+| 1348 | Thu 31 Dec 6:00 PM CST | UConn Huskies @ Butler Bulldogs | Under 143.5 | novig | 1.99 | 1.93 | +2.9% | exact | open |  |  |  |
+| 1347 | Thu 31 Dec 5:00 PM CST | Western Kentucky Hilltoppers @ Kennesaw St Owls | Over 160.5 | kalshi | 2.29 | 2.23 | +2.4% | exact | open |  |  |  |
+| 1346 | Thu 31 Dec 5:00 PM CST | UC Irvine Anteaters @ Long Beach St 49ers | Long Beach St 49ers +10.5 | bovada | 1.91 | 1.86 | +2.9% | exact | open |  |  |  |
+| 1345 | Thu 31 Dec 5:00 PM CST | UC Irvine Anteaters @ Long Beach St 49ers | Under 136.5 | bovada | 3.20 | 3.11 | +3.0% | consensus | open |  |  |  |
+| 1344 | Thu 31 Dec 4:00 PM CST | Southern Utah Thunderbirds @ Eastern Washington Eagles | Over 151.5 | prophetx | 2.14 | 2.09 | +2.4% | exact | open |  |  |  |
+| 1343 | Thu 31 Dec 4:00 PM CST | Southern Utah Thunderbirds @ Eastern Washington Eagles | Southern Utah Thunderbirds +6.5 | prophetx | 1.80 | 1.75 | +2.6% | exact | open |  |  |  |
+| 1342 | Thu 31 Dec 3:10 PM CST | Denver Nuggets @ Minnesota Timberwolves | Over 245.5 | polymarket_us | 5.00 | 4.89 | +2.2% | consensus | open |  |  |  |
+| 1341 | Thu 31 Dec 3:10 PM CST | Denver Nuggets @ Minnesota Timberwolves | Minnesota Timberwolves +4.5 | polymarket_us | 1.72 | 1.67 | +2.8% | exact | open |  |  |  |
+| 1340 | Thu 31 Dec 3:10 PM CST | Denver Nuggets @ Minnesota Timberwolves | Nikola Jokic Over 45.5 | novig | 2.16 | 2.02 | +7.3% | consensus | open |  |  |  |
+| 1339 | Thu 31 Dec 3:00 PM CST | Northern Arizona Lumberjacks @ Weber State Wildcats | Under 153.5 | novig | 1.87 | 1.83 | +2.1% | exact | open |  |  |  |
+| 1338 | Thu 31 Dec 3:00 PM CST | Florida Int'l Golden Panthers @ New Mexico St Aggies | New Mexico St Aggies -1.5 | prophetx | 1.94 | 1.89 | +2.5% | exact | open |  |  |  |
+| 1337 | Thu 31 Dec 3:00 PM CST | Portland St Vikings @ Montana St Bobcats | Over 149.5 | prophetx | 1.91 | 1.85 | +3.2% | exact | open |  |  |  |
+| 1336 | Thu 31 Dec 2:45 PM CST | USC Trojans @ Ole Miss Rebels | Over 55.5 | polymarket_us | 1.28 | 1.25 | +2.2% | consensus | open |  |  |  |
+| 1335 | Thu 31 Dec 2:45 PM CST | USC Trojans @ Ole Miss Rebels | Under 62.5 | polymarket_us | 3.03 | 2.96 | +2.3% | consensus | open |  |  |  |
+| 1334 | Thu 31 Dec 2:30 PM CST | Missouri St Bears @ Sam Houston St Bearkats | Sam Houston St Bearkats -15.5 | novig | 1.95 | 1.90 | +2.4% | exact | open |  |  |  |
+| 1333 | Thu 31 Dec 2:10 PM CST | Los Angeles Clippers @ Cleveland Cavaliers | Cleveland Cavaliers -25.5 | polymarket_us | 6.67 | 6.53 | +2.2% | consensus | open |  |  |  |
+| 1332 | Thu 31 Dec 2:10 PM CST | Milwaukee Bucks @ Atlanta Hawks | Milwaukee Bucks +15.5 | polymarket_us | 1.56 | 1.53 | +2.3% | consensus | open |  |  |  |
+| 1331 | Thu 31 Dec 2:10 PM CST | Los Angeles Clippers @ Cleveland Cavaliers | Over 234.5 | polymarket_us | 2.70 | 2.63 | +2.8% | consensus | open |  |  |  |
+| 1330 | Thu 31 Dec 2:10 PM CST | Orlando Magic @ Indiana Pacers | Indiana Pacers -1.5 | polymarket_us | 1.92 | 1.87 | +2.8% | exact | open |  |  |  |
+| 1329 | Thu 31 Dec 2:10 PM CST | Los Angeles Clippers @ Cleveland Cavaliers | Los Angeles Clippers +7.5 | polymarket_us | 2.86 | 2.72 | +5.3% | converted | open |  |  |  |
+| 1328 | Thu 31 Dec 2:10 PM CST | Milwaukee Bucks @ Atlanta Hawks | A.J. Green Under 9.5 | bovada | 2.15 | 2.02 | +6.2% | consensus | open |  |  |  |
+| 1327 | Thu 31 Dec 2:10 PM CST | Milwaukee Bucks @ Atlanta Hawks | A.J. Green Over 3.5 | bovada | 2.80 | 2.62 | +7.0% | consensus | open |  |  |  |
+| 1326 | Thu 31 Dec 2:00 PM CST | Louisiana Ragin' Cajuns @ Georgia Southern Eagles | Louisiana Ragin' Cajuns +2.5 | novig | 1.82 | 1.78 | +2.3% | exact | open |  |  |  |
+| 1325 | Thu 31 Dec 1:10 PM CST | Washington Capitals @ Columbus Blue Jackets | Luca Del Bel Belluz Over 0.5 | novig | 2.65 | 2.50 | +6.1% | consensus | open |  |  |  |
+| 1324 | Thu 31 Dec 1:00 PM CST | North Carolina A&T Aggies @ Elon Phoenix | Elon Phoenix -5.5 | novig | 1.87 | 1.83 | +2.5% | exact | open |  |  |  |
+| 1323 | Thu 31 Dec 1:00 PM CST | SMU Mustangs @ UCLA Bruins | Over 34.5 | polymarket_us | 1.20 | 1.17 | +2.5% | consensus | open |  |  |  |
+| 1322 | Thu 31 Dec 1:00 PM CST | Arkansas St Red Wolves @ James Madison Dukes | Under 165.5 | novig | 1.84 | 1.80 | +2.6% | exact | open |  |  |  |
+| 1321 | Thu 31 Dec 1:00 PM CST | SMU Mustangs @ UCLA Bruins | UCLA Bruins -23.5 | polymarket_us | 4.88 | 4.72 | +3.4% | consensus | open |  |  |  |
+| 1320 | Thu 31 Dec 12:10 PM CST | San Antonio Spurs @ Charlotte Hornets | Under 194.5 | polymarket_us | 4.35 | 4.24 | +2.5% | consensus | open |  |  |  |
+| 1319 | Thu 31 Dec 12:10 PM CST | San Antonio Spurs @ Charlotte Hornets | Victor Wembanyama Under 27.5 | novig | 2.31 | 2.17 | +6.5% | consensus | open |  |  |  |
+| 1318 | Thu 31 Dec 12:10 PM CST | San Antonio Spurs @ Charlotte Hornets | Tobias Harris Over 5.5 | novig | 2.62 | 2.43 | +8.0% | consensus | open |  |  |  |
+| 1317 | Thu 31 Dec 12:00 PM CST | Troy Trojans @ Appalachian St Mountaineers | Over 134.5 | prophetx | 1.88 | 1.84 | +2.1% | exact | open |  |  |  |
+| 1316 | Thu 31 Dec 11:00 AM CST | Florida Gators @ Nebraska Cornhuskers | Nebraska Cornhuskers +13.5 | polymarket_us | 1.27 | 1.24 | +2.2% | consensus | open |  |  |  |
+| 1315 | Thu 31 Dec 11:00 AM CST | Florida Gators @ Nebraska Cornhuskers | Under 46.5 | polymarket_us | 2.13 | 2.08 | +2.6% | exact | open |  |  |  |
+| 1314 | Sun 3 Jan 7:21 PM CST | Denver Broncos @ New England Patriots | New England Patriots | polymarket_us | 2.38 | 2.33 | +2.1% | exact | open |  |  |  |
+| 1313 | Sun 3 Jan 12:01 PM CST | Indianapolis Colts @ Cleveland Browns | Indianapolis Colts | polymarket_us | 3.50 | 3.41 | +2.7% | exact | open |  |  |  |
+| 1312 | Fri 1 Jan 3:00 PM CST | BYU Cougars @ Georgia Bulldogs | Georgia Bulldogs -17.5 | prophetx | 2.04 | 1.99 | +2.1% | exact | open |  |  |  |
+| 1311 | Thu 31 Dec 7:00 PM CST | North Texas Mean Green @ Wichita St Shockers | North Texas Mean Green | polymarket_us | 5.56 | 5.39 | +3.2% | exact | open |  |  |  |
+| 1310 | Thu 31 Dec 4:00 PM CST | Southern Utah Thunderbirds @ Eastern Washington Eagles | Southern Utah Thunderbirds | prophetx | 3.13 | 3.06 | +2.4% | exact | open |  |  |  |
+| 1309 | Thu 31 Dec 3:30 PM CST | SE Missouri St Redhawks @ Eastern Illinois Panthers | Eastern Illinois Panthers | prophetx | 2.74 | 2.69 | +2.1% | exact | open |  |  |  |
+| 1308 | Thu 31 Dec 2:10 PM CST | Orlando Magic @ Indiana Pacers | Indiana Pacers | polymarket_us | 1.85 | 1.79 | +3.1% | exact | open |  |  |  |
+| 1307 | Thu 31 Dec 2:10 PM CST | Los Angeles Clippers @ Cleveland Cavaliers | Los Angeles Clippers | polymarket_us | 5.81 | 5.55 | +4.7% | exact | open |  |  |  |
+| 1306 | Thu 31 Dec 2:10 PM CST | Milwaukee Bucks @ Atlanta Hawks | Milwaukee Bucks | polymarket_us | 5.05 | 4.82 | +4.7% | exact | open |  |  |  |
+| 1305 | Thu 31 Dec 2:00 PM CST | West Georgia Wolves @ Lipscomb Bisons | Over 165.5 | prophetx | 2.22 | 2.08 | +6.5% | consensus | open |  |  |  |
+| 1304 | Thu 31 Dec 1:00 PM CST | Arkansas St Red Wolves @ James Madison Dukes | James Madison Dukes | polymarket_us | 1.75 | 1.71 | +2.3% | exact | open |  |  |  |
+| 1303 | Thu 31 Dec 12:00 PM CST | Monmouth Hawks @ Stony Brook Seawolves | Monmouth Hawks | prophetx | 4.08 | 3.98 | +2.5% | exact | open |  |  |  |
 | 1302 | Wed 30 Dec 6:30 PM CST | Miami Hurricanes @ Utah Utes | Under 52.5 | polymarket_us | 3.45 | 3.25 | +6.2% | consensus | open |  |  |  |
 | 1301 | Tue 29 Dec 9:40 PM CST | Houston Rockets @ Los Angeles Lakers | Houston Rockets +10.5 | polymarket_us | 1.27 | 1.24 | +2.3% | consensus | open |  |  |  |
 | 1300 | Tue 29 Dec 9:40 PM CST | Houston Rockets @ Los Angeles Lakers | Walker Kessler Over 11.5 | novig | 2.37 | 2.31 | +2.5% | exact | open |  |  |  |
