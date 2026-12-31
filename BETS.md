@@ -20,8 +20,8 @@ CLV compares each bet's price with Pinnacle's fair price just before the game. A
 
 | # | Game time (Houston) | Event | Bet | Book | Stake | Odds | To win | Edge | CLV | Result | Profit |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 266 | Thu 31 Dec 7:16 PM CST | Baltimore Ravens @ Cincinnati Bengals | Jacoby Brissett Under 7.5 | novig | $7.73 | 2.048 (+105) | $8.10 | +0.0% |  | ⏳ Open |  |
-| 265 | Thu 31 Dec 7:10 PM CST | Miami Heat @ Oklahoma City Thunder | Davion Mitchell Over 8.5 | bovada | $5.72 | 2.400 (+140) | $8.01 | +0.0% |  | ⏳ Open |  |
+| 266 | Thu 31 Dec 7:16 PM CST | Baltimore Ravens @ Cincinnati Bengals | Jacoby Brissett Under 7.5 | novig | $7.73 | 2.048 (+105) | $8.10 | +8.8% |  | ⏳ Open |  |
+| 265 | Thu 31 Dec 7:10 PM CST | Miami Heat @ Oklahoma City Thunder | Davion Mitchell Over 8.5 | bovada | $5.72 | 2.400 (+140) | $8.01 | +7.1% |  | ⏳ Open |  |
 | 264 | Thu 31 Dec 3:10 PM CST | Denver Nuggets @ Minnesota Timberwolves | Nikola Jokic Over 45.5 | novig | $6.90 | 2.162 (+116) | $8.02 | +7.2% |  | ⏳ Open |  |
 | 263 | Thu 31 Dec 2:10 PM CST | Milwaukee Bucks @ Atlanta Hawks | A.J. Green Under 9.5 | bovada | $6.96 | 2.149 (+115) | $8.00 | +6.1% |  | ⏳ Open |  |
 | 262 | Thu 31 Dec 2:10 PM CST | Milwaukee Bucks @ Atlanta Hawks | A.J. Green Over 3.5 | bovada | $4.45 | 2.800 (+180) | $8.01 | +7.0% |  | ⏳ Open |  |
