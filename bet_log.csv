@@ -258,3 +258,10 @@ id,placed,sport,event,selection,book,stake,odds,fair_odds,start,status,notes,clo
 257,2026-12-30,basketball_ncaab,Northwestern St Demons @ Stephen F. Austin Lumberjacks,Over 138.5,prophetx,7.11,2.128,1.9888,2026-12-30T00:30:00Z,won,Pinnacle exact,2.1397,-0.0055
 258,2026-12-30,basketball_ncaab,New Orleans Privateers @ Kansas Jayhawks,Over 154.5,novig,7.58,2.0567,1.9188,2026-12-30T01:00:00Z,lost,alt total; Pinnacle exact,2.1011,-0.0212
 259,2026-12-30,basketball_ncaab,South Dakota Coyotes @ Iowa Hawkeyes,Over 133.5,prophetx,7.36,2.087,1.9775,2026-12-30T01:30:00Z,lost,Pinnacle exact,2.1138,-0.0127
+260,2026-12-31,basketball_nba,San Antonio Spurs @ Charlotte Hornets,Tobias Harris Over 5.5,novig,4.95,2.6162,2.427,2026-12-31T18:10:00Z,open,player_rebounds; fair from consensus,,
+261,2026-12-31,basketball_nba,San Antonio Spurs @ Charlotte Hornets,Victor Wembanyama Under 27.5,novig,6.1,2.3115,2.1695,2026-12-31T18:10:00Z,open,player_points; fair from consensus,,
+262,2026-12-31,basketball_nba,Milwaukee Bucks @ Atlanta Hawks,A.J. Green Over 3.5,bovada,4.45,2.8,2.6169,2026-12-31T20:10:00Z,open,player_threes; fair from consensus,,
+263,2026-12-31,basketball_nba,Milwaukee Bucks @ Atlanta Hawks,A.J. Green Under 9.5,bovada,6.96,2.1494,2.025,2026-12-31T20:10:00Z,open,player_points; fair from consensus,,
+264,2026-12-31,basketball_nba,Denver Nuggets @ Minnesota Timberwolves,Nikola Jokic Over 45.5,novig,6.9,2.1623,2.0176,2026-12-31T21:10:00Z,open,player_points_rebounds_assists; fair from consensus,,
+265,2026-12-31,basketball_nba,Miami Heat @ Oklahoma City Thunder,Davion Mitchell Over 8.5,bovada,5.72,2.4003,2.4,2027-01-01T01:10:00Z,open,player_assists; fair from consensus,,
+266,2026-12-31,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,Jacoby Brissett Under 7.5,novig,7.73,2.0479,2.0476,2027-01-01T01:16:00Z,open,player_rush_yds; Pinnacle exact,,
