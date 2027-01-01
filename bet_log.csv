@@ -265,3 +265,4 @@ id,placed,sport,event,selection,book,stake,odds,fair_odds,start,status,notes,clo
 264,2026-12-31,basketball_nba,Denver Nuggets @ Minnesota Timberwolves,Nikola Jokic Over 45.5,novig,6.9,2.1623,2.0176,2026-12-31T21:10:00Z,lost,player_points_rebounds_assists; fair from consensus,,
 265,2026-12-31,basketball_nba,Miami Heat @ Oklahoma City Thunder,Davion Mitchell Over 8.5,bovada,5.72,2.4003,2.2413,2027-01-01T01:10:00Z,lost,player_assists; fair from consensus,,
 266,2026-12-31,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,Jacoby Brissett Under 7.5,novig,7.73,2.0479,1.8831,2027-01-01T01:16:00Z,won,player_rush_yds; Pinnacle exact,,
+267,2027-01-01,americanfootball_ncaaf,Iowa Hawkeyes @ Notre Dame Fighting Irish,Iowa Hawkeyes +9.5,prophetx,7.01,2.1469,2.0851,2027-01-01T17:00:00Z,open,alternate spread; Pinnacle exact,,
