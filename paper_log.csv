@@ -1365,3 +1365,4 @@ id,logged,sport_key,event,start,market,line,selection,book,odds,fair_odds,ev,sou
 1364,2027-01-01T14:50:59Z,basketball_ncaab,UIC Flames @ Belmont Bruins,2027-01-01T22:00:00Z,h2h,null,Belmont Bruins,polymarket_us,2.17,2.1161,0.0255,"pinnacle, others 47%(28)",6.84,open,,,,,
 1365,2027-01-01T14:50:59Z,basketball_nba,San Antonio Spurs @ Washington Wizards,2027-01-01T22:10:00Z,h2h,null,Washington Wizards,polymarket_us,6.94,6.6772,0.0394,"pinnacle, others 14%(40)",1.35,open,,,,,
 1366,2027-01-01T14:50:59Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,totals,138.5,Under 138.5,prophetx,2.0471,1.9778,0.0351,"pinnacle, others 49%(8)",7.64,open,,,,,
+1367,2027-01-01T14:52:37Z,americanfootball_ncaaf,Iowa Hawkeyes @ Notre Dame Fighting Irish,2027-01-01T17:00:00Z,totals,37.5,Under 37.5,polymarket_us,3.33,3.2273,0.0318,consensus(9),3.43,open,,,,,
